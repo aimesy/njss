@@ -21,7 +21,7 @@
     "Parcel #": "Tax lot 2 in Block 16605",
     "Plaintiff": "SCHUYLER SAVINGS BANK",
     "Property Note": "",
-    "Sales Date": "12/1/2026",
+    "Sales Date": "1/5/2027",
     "Sheriff #": "F-26000837"
   },
   "first_seen": "2026-10-12",
@@ -30,7 +30,7 @@
     "defendant": "JANET M. CRAVO, ET ALS",
     "listing_status": null,
     "plaintiff": "SCHUYLER SAVINGS BANK",
-    "sale_date": "2026-12-01"
+    "sale_date": "2027-01-05"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -38,7 +38,7 @@
   "parcel": "Tax lot 2 in Block 16605",
   "plaintiff": "SCHUYLER SAVINGS BANK",
   "property_note": null,
-  "sale_date": "2026-12-01",
+  "sale_date": "2027-01-05",
   "sheriff_number": "F-26000837",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=17",
   "status_history": [
@@ -56,6 +56,10 @@
     },
     {
       "date": "2026-12-01",
+      "status": "Adjourned - Plaintiff"
+    },
+    {
+      "date": "2027-01-05",
       "status": "Adjourned - Plaintiff"
     }
   ],

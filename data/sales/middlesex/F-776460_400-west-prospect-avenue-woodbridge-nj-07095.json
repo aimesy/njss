@@ -37,12 +37,12 @@
   "listing": {
     "address": "400 WEST PROSPECT AVENUE WOODBRIDGE NJ 07095",
     "defendant": "DOUGLAS MICHAEL SOLVESEN; ET ALS",
-    "listing_status": "Scheduled - Foreclosure",
+    "listing_status": "Bankruptcy",
     "plaintiff": "TOWD POINT MORTGAGE TRUST 2020-4, U.S. BANK NATIONAL ASSOCIATION, AS INDENTURE TRUSTEE",
     "sale_date": "2026-12-02"
   },
-  "listing_status": "Scheduled - Foreclosure",
-  "on_open_list": true,
+  "listing_status": "Bankruptcy",
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Middlesex County, NJ)",
   "parcel": "LOT 63 BLOCK 578.10 FKA BLOCK 578J",
   "plaintiff": "TOWD POINT MORTGAGE TRUST 2020-4, U.S. BANK NATIONAL ASSOCIATION, AS INDENTURE TRUSTEE",
@@ -51,6 +51,10 @@
   "sheriff_number": "F-776460",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=73",
   "status_history": [
+    {
+      "date": "2026-12-02",
+      "status": "Bankruptcy"
+    },
     {
       "date": "2026-12-02",
       "status": "Scheduled - Foreclosure"

@@ -36,12 +36,12 @@
   "listing": {
     "address": "25 SHELLY ROAD OLD BRIDGE NJ 08857",
     "defendant": "WILLIAM C. POPOV, ET ALS.",
-    "listing_status": "Adjourned - Court",
+    "listing_status": "Settled",
     "plaintiff": "PLAINS COMMERCE BANK",
     "sale_date": "2026-12-02"
   },
-  "listing_status": "Adjourned - Court",
-  "on_open_list": true,
+  "listing_status": "Settled",
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Middlesex County, NJ)",
   "parcel": "LOT 41 BLOCK 6400",
   "plaintiff": "PLAINS COMMERCE BANK",
@@ -50,6 +50,10 @@
   "sheriff_number": "F-26001330",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=73",
   "status_history": [
+    {
+      "date": "2026-12-02",
+      "status": "Settled"
+    },
     {
       "date": "2026-12-02",
       "status": "Adjourned - Court"

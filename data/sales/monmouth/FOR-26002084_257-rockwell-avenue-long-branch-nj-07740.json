@@ -31,11 +31,11 @@
   "listing": {
     "address": "257 Rockwell Avenue Long Branch NJ 07740",
     "defendant": "Brian J. Canberg, et al.",
-    "listing_status": "Scheduled",
+    "listing_status": "Bankrupt",
     "plaintiff": "US Bank Trust National Association, not in its Individual Capacity but Solely as Owner Trustee for RCF 2 Acquisition Trust",
     "sale_date": "2026-12-07"
   },
-  "listing_status": "Scheduled",
+  "listing_status": "Bankrupt",
   "on_open_list": true,
   "page_title": "Sales Listing Detail (Monmouth County, NJ)",
   "parcel": "Lot and Block: Lot 4.01, Block 377 Tax Map of City of Long Branch",
@@ -45,6 +45,10 @@
   "sheriff_number": "FOR-26002084",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=8",
   "status_history": [
+    {
+      "date": "2026-12-07",
+      "status": "Bankrupt"
+    },
     {
       "date": "2026-12-07",
       "status": "Scheduled"

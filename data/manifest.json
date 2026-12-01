@@ -5,7 +5,7 @@
       "records": 782
     },
     "Bergen County, NJ": {
-      "open": 128,
+      "open": 124,
       "records": 514
     },
     "Burlington County, NJ": {
@@ -17,7 +17,7 @@
       "records": 850
     },
     "Cape May County, NJ": {
-      "open": 31,
+      "open": 32,
       "records": 117
     },
     "Cumberland County, NJ": {
@@ -29,7 +29,7 @@
       "records": 427
     },
     "Gloucester County, NJ": {
-      "open": 158,
+      "open": 159,
       "records": 439
     },
     "Hudson County, NJ": {
@@ -41,7 +41,7 @@
       "records": 49
     },
     "Middlesex County, NJ": {
-      "open": 210,
+      "open": 205,
       "records": 701
     },
     "Monmouth County, NJ": {
@@ -65,66 +65,66 @@
       "records": 418
     }
   },
-  "generated_at": "2026-11-29T19:27:01+00:00",
+  "generated_at": "2026-12-01T00:20:50+00:00",
   "last_run": {
     "counties": {
       "Atlantic County, NJ": {
         "county_id": 25,
-        "details_fetched": 1,
-        "listing_reloads": 0,
-        "open_listed": 69,
-        "records_written": 0,
-        "source_last_updated": "11/29/2026 2:25:00 PM",
+        "details_fetched": 37,
+        "listing_reloads": 1,
+        "open_listed": 70,
+        "records_written": 16,
+        "source_last_updated": "11/30/2026 7:05:00 PM",
         "tracked": 702
       },
       "Bergen County, NJ": {
         "county_id": 7,
-        "details_fetched": 0,
+        "details_fetched": 46,
         "listing_reloads": 0,
-        "open_listed": 128,
-        "records_written": 0,
-        "source_last_updated": "11/29/2026 2:00:00 PM",
+        "open_listed": 124,
+        "records_written": 16,
+        "source_last_updated": "11/30/2026 7:00:00 PM",
         "tracked": 469
       },
       "Burlington County, NJ": {
         "county_id": 3,
-        "details_fetched": 0,
+        "details_fetched": 20,
         "listing_reloads": 0,
         "open_listed": 72,
-        "records_written": 0,
-        "source_last_updated": "11/29/2026 1:34:00 PM",
+        "records_written": 6,
+        "source_last_updated": "11/30/2026 6:53:00 PM",
         "tracked": 72
       },
       "Camden County, NJ": {
         "county_id": 1,
-        "details_fetched": 0,
-        "listing_reloads": 0,
+        "details_fetched": 36,
+        "listing_reloads": 1,
         "open_listed": 162,
-        "records_written": 0,
-        "source_last_updated": "11/29/2026 2:20:00 PM",
+        "records_written": 3,
+        "source_last_updated": "11/30/2026 7:02:00 PM",
         "tracked": 790
       },
       "Cape May County, NJ": {
         "county_id": 52,
-        "details_fetched": 0,
+        "details_fetched": 17,
         "listing_reloads": 0,
-        "open_listed": 31,
-        "records_written": 0,
-        "source_last_updated": "11/29/2026 2:00:00 PM",
+        "open_listed": 32,
+        "records_written": 2,
+        "source_last_updated": "11/30/2026 7:00:00 PM",
         "tracked": 108
       },
       "Cumberland County, NJ": {
         "county_id": 6,
-        "details_fetched": 0,
+        "details_fetched": 15,
         "listing_reloads": 0,
         "open_listed": 56,
-        "records_written": 0,
-        "source_last_updated": "11/29/2026 2:00:00 PM",
+        "records_written": 4,
+        "source_last_updated": "11/30/2026 6:00:00 PM",
         "tracked": 243
       },
       "Essex County, NJ": {
         "county_id": 2,
-        "details_fetched": 0,
+        "details_fetched": 49,
         "listing_reloads": 0,
         "open_listed": 171,
         "records_written": 0,
@@ -133,25 +133,25 @@
       },
       "Gloucester County, NJ": {
         "county_id": 19,
-        "details_fetched": 0,
+        "details_fetched": 95,
         "listing_reloads": 0,
-        "open_listed": 158,
-        "records_written": 0,
-        "source_last_updated": "11/29/2026 1:50:00 PM",
+        "open_listed": 159,
+        "records_written": 4,
+        "source_last_updated": "11/30/2026 6:50:00 PM",
         "tracked": 410
       },
       "Hudson County, NJ": {
         "county_id": 10,
-        "details_fetched": 0,
+        "details_fetched": 16,
         "listing_reloads": 0,
         "open_listed": 63,
-        "records_written": 0,
-        "source_last_updated": "11/29/2026 2:00:00 PM",
+        "records_written": 1,
+        "source_last_updated": "11/30/2026 7:00:00 PM",
         "tracked": 249
       },
       "Hunterdon County, NJ": {
         "county_id": 32,
-        "details_fetched": 0,
+        "details_fetched": 6,
         "listing_reloads": 0,
         "open_listed": 24,
         "records_written": 0,
@@ -160,29 +160,29 @@
       },
       "Middlesex County, NJ": {
         "county_id": 73,
-        "details_fetched": 0,
+        "details_fetched": 105,
         "listing_reloads": 0,
-        "open_listed": 210,
-        "records_written": 0,
-        "source_last_updated": "11/29/2026 2:22:00 PM",
+        "open_listed": 205,
+        "records_written": 19,
+        "source_last_updated": "11/30/2026 7:12:00 PM",
         "tracked": 678
       },
       "Monmouth County, NJ": {
         "county_id": 8,
-        "details_fetched": 0,
+        "details_fetched": 26,
         "listing_reloads": 0,
         "open_listed": 88,
-        "records_written": 0,
-        "source_last_updated": "11/29/2026 2:00:00 PM",
+        "records_written": 5,
+        "source_last_updated": "11/30/2026 7:00:00 PM",
         "tracked": 782
       },
       "Morris County, NJ": {
         "county_id": 9,
-        "details_fetched": 0,
+        "details_fetched": 77,
         "listing_reloads": 0,
         "open_listed": 106,
-        "records_written": 0,
-        "source_last_updated": "11/29/2026 2:20:00 PM",
+        "records_written": 3,
+        "source_last_updated": "11/30/2026 7:10:00 PM",
         "tracked": 145
       },
       "Ocean County, NJ": {
@@ -196,37 +196,58 @@
       },
       "Passaic County, NJ": {
         "county_id": 17,
-        "details_fetched": 0,
+        "details_fetched": 59,
         "listing_reloads": 0,
         "open_listed": 106,
-        "records_written": 0,
-        "source_last_updated": "11/29/2026 2:20:00 PM",
+        "records_written": 3,
+        "source_last_updated": "11/30/2026 7:10:00 PM",
         "tracked": 337
       },
       "Salem County, NJ": {
         "county_id": 20,
-        "details_fetched": 0,
+        "details_fetched": 15,
         "listing_reloads": 0,
         "open_listed": 25,
-        "records_written": 0,
-        "source_last_updated": "11/29/2026 2:23:00 PM",
+        "records_written": 2,
+        "source_last_updated": "11/30/2026 7:13:00 PM",
         "tracked": 118
       },
       "Union County, NJ": {
         "county_id": 15,
-        "details_fetched": 0,
+        "details_fetched": 33,
         "listing_reloads": 0,
         "open_listed": 74,
-        "records_written": 0,
-        "source_last_updated": "11/29/2026 2:24:00 PM",
+        "records_written": 10,
+        "source_last_updated": "11/30/2026 7:19:00 PM",
         "tracked": 384
       }
     },
-    "detail_failures": [],
-    "details_fetched": 1,
-    "records_written": 0
+    "detail_failures": [
+      "25/F-26001180_127-crystal-lake-drive-egg-harbor-township-nj-08",
+      "25/F-26000879_130-giulia-lane-galloway-township-nj-08205",
+      "25/F-25000962_5806-boardwalk-ventnor-city-nj-08406",
+      "25/F-26001041_416-north-kentucky-avenue-atlantic-city-nj-08401",
+      "25/F-26000293_100-mill-road-absecon-nj-08201",
+      "25/F-26001306_612-fairway-lane-unit-1221-timeshare-estate-no-2",
+      "25/F-26001183_641-fairway-lane-unit-1120-timeshare-estate-no-2",
+      "25/F-26001184_555-fairway-lane-unit-1534-timeshare-estate-no-4",
+      "25/F-26001186_501-fairway-lane-unit-1610-timeshare-estate-no-4",
+      "25/F-26001190_588-fairway-lane-unit-1437-timeshare-estate-no-2",
+      "25/F-26001192_533-fairway-lane-unit-1512-timeshare-estate-no-3",
+      "25/F-25000728_6042-hickory-street-mays-landing-nj-08330",
+      "25/F-18001921_1006-scarborough-drive-egg-harbor-township-nj-08",
+      "25/F-26000564_4-lees-lane-egg-harbor-township-nj-08234",
+      "25/F-26001199_16-west-orchard-street-hammonton-nj-08037",
+      "25/F-26001287_518-south-leipzig-avenue-mays-landing-nj-08330",
+      "25/F-26001173_653-725-laurel-avenue-hammonton-nj-08037",
+      "25/F-26001173_780-laurel-avenue-hammonton-nj-08037",
+      "25/F-26001173_750-laurel-avenue-hammonton-nj-08037",
+      "25/F-26001173_575-laurel-avenue-rear-hammonton-nj-08037"
+    ],
+    "details_fetched": 652,
+    "records_written": 94
   },
-  "open": 1543,
+  "open": 1536,
   "records": 6421,
   "source": "https://salesweb.civilview.com"
 }

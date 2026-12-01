@@ -36,11 +36,11 @@
   "listing": {
     "address": "104 HICKORY STREET CARTERET NJ 07008",
     "defendant": "GREGORY A. ALFORD AKA GREGORY ALFORD, ET ALS.",
-    "listing_status": "Scheduled - Foreclosure",
+    "listing_status": "Cancelled",
     "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR RCF 2 ACQUISITION TRUST",
     "sale_date": "2026-12-02"
   },
-  "listing_status": "Scheduled - Foreclosure",
+  "listing_status": "Cancelled",
   "on_open_list": true,
   "page_title": "Sales Listing Detail (Middlesex County, NJ)",
   "parcel": "LOT 15 F/K/A 11 BLOCK 4002 F/K/A 323",
@@ -50,6 +50,10 @@
   "sheriff_number": "F-25001537",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=73",
   "status_history": [
+    {
+      "date": "2026-12-02",
+      "status": "Cancelled"
+    },
     {
       "date": "2026-12-02",
       "status": "Scheduled - Foreclosure"
