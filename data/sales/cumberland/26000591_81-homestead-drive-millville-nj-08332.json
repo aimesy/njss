@@ -4,7 +4,7 @@
   "county": "Cumberland County, NJ",
   "county_id": 6,
   "court_case_number": "F01100925",
-  "current_status": "Scheduled",
+  "current_status": "Bankruptcy - Sale on Hold",
   "deed": null,
   "deed_address": "LOT 5 BLOCK 244",
   "defendant": "JAMISON L CARDONA ET AL",
@@ -63,6 +63,10 @@
     {
       "date": "2026-12-02",
       "status": "Scheduled"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "Bankruptcy - Sale on Hold"
     }
   ],
   "upset_amount": 546434.96,

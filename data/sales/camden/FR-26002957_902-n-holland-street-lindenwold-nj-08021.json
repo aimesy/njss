@@ -1,0 +1,49 @@
+{
+  "address": "902 N. HOLLAND STREET LINDENWOLD NJ 08021",
+  "attorney": "MCCALLA, RAYMER, LEIBERT, PIERCE, LLC",
+  "attorney_phone": "732-902-5399",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F01347725",
+  "current_status": "Scheduled",
+  "defendant": "RENA N. BUTLER; MR. RENA N. BUTLER, HUSBAND OF RENA N. BUTLER; NATIONAL LOAN RECOVERIES LLC AND UNITED STATES OF AMERICA,",
+  "extracted": {},
+  "fields": {
+    "Address": "902 N. HOLLAND STREET\nLINDENWOLD NJ 08021",
+    "Approx. Upset*": "$88,482.65",
+    "Attorney": "MCCALLA, RAYMER, LEIBERT, PIERCE, LLC",
+    "Attorney Phone": "732-902-5399",
+    "Court Case #": "F01347725",
+    "Defendant": "RENA N. BUTLER; MR. RENA N. BUTLER, HUSBAND OF RENA N. BUTLER; NATIONAL LOAN RECOVERIES LLC AND UNITED STATES OF AMERICA,",
+    "Parcel #": "Lot 15 fka 00006 A, Block 33 fka 00033",
+    "Plaintiff": "SERVIS ONE,INC DBA BSI FINANCIAL SERVICES,",
+    "Property Note": "CCMUA in the amount of $186.00, open and due 11/15/2026.\nCCMUA in the amount of $1,302.00, open plus penalty; owed in arrears.",
+    "Sales Date": "1/20/2027",
+    "Sheriff #": "FR-26002957"
+  },
+  "first_seen": "2026-12-02",
+  "listing": {
+    "address": "902 N. HOLLAND STREET LINDENWOLD NJ 08021",
+    "defendant": "RENA N. BUTLER; MR. RENA N. BUTLER, HUSBAND OF RENA N. BUTLER; NATIONAL LOAN RECOVERIES LLC AND UNITED STATES OF AMERICA,",
+    "listing_status": null,
+    "plaintiff": "SERVIS ONE,INC DBA BSI FINANCIAL SERVICES,",
+    "sale_date": "2027-01-20"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": "Lot 15 fka 00006 A, Block 33 fka 00033",
+  "plaintiff": "SERVIS ONE,INC DBA BSI FINANCIAL SERVICES,",
+  "property_note": "CCMUA in the amount of $186.00, open and due 11/15/2026.\nCCMUA in the amount of $1,302.00, open plus penalty; owed in arrears.",
+  "sale_date": "2027-01-20",
+  "sheriff_number": "FR-26002957",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2027-01-20",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 88482.65,
+  "upset_amount_label": "Approx. Upset*"
+}

@@ -1,0 +1,49 @@
+{
+  "address": "2006 A AVENUE ATCO NJ 08004",
+  "attorney": "CAPEHART & SCATCHARD, P.A.",
+  "attorney_phone": "856-914-2045",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F00556226",
+  "current_status": "Scheduled",
+  "defendant": "RICHARD CROFT, JR., STATE OF NEW JERSEY, AND CYNTHIA J. CROFT,",
+  "extracted": {},
+  "fields": {
+    "Address": "2006 A AVENUE\nATCO NJ 08004",
+    "Approx. Upset*": "$184,428.38",
+    "Attorney": "CAPEHART & SCATCHARD, P.A.",
+    "Attorney Phone": "856-914-2045",
+    "Court Case #": "F00556226",
+    "Defendant": "RICHARD CROFT, JR., STATE OF NEW JERSEY, AND CYNTHIA J. CROFT,",
+    "Parcel #": "Block 23 12; Lot 1 .",
+    "Plaintiff": "MAC-HANK, LLC,",
+    "Property Note": "Prior lien(s): SUBJECT TO UNPAID TAXES AND OTHER MUNICIPAL LIENS.",
+    "Sales Date": "1/20/2027",
+    "Sheriff #": "FR-26002955"
+  },
+  "first_seen": "2026-12-02",
+  "listing": {
+    "address": "2006 A AVENUE ATCO NJ 08004",
+    "defendant": "RICHARD CROFT, JR., STATE OF NEW JERSEY, AND CYNTHIA J. CROFT,",
+    "listing_status": null,
+    "plaintiff": "MAC-HANK, LLC,",
+    "sale_date": "2027-01-20"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": "Block 23 12; Lot 1 .",
+  "plaintiff": "MAC-HANK, LLC,",
+  "property_note": "Prior lien(s): SUBJECT TO UNPAID TAXES AND OTHER MUNICIPAL LIENS.",
+  "sale_date": "2027-01-20",
+  "sheriff_number": "FR-26002955",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2027-01-20",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 184428.38,
+  "upset_amount_label": "Approx. Upset*"
+}

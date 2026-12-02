@@ -36,12 +36,12 @@
   "listing": {
     "address": "50 PROSPECT AVENUE EDISON NJ 08817",
     "defendant": "MERRILL SITOWSKY, ET ALS.",
-    "listing_status": "Adjourned - Plaintiff",
+    "listing_status": "Bankruptcy",
     "plaintiff": "WELLS FARGO BANK, N.A.",
     "sale_date": "2026-12-02"
   },
-  "listing_status": "Adjourned - Plaintiff",
-  "on_open_list": true,
+  "listing_status": "Bankruptcy",
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Middlesex County, NJ)",
   "parcel": "LOT 26 BLOCK 161.05 F/K/A 161-E",
   "plaintiff": "WELLS FARGO BANK, N.A.",
@@ -50,6 +50,10 @@
   "sheriff_number": "F-26001682",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=73",
   "status_history": [
+    {
+      "date": "2026-12-02",
+      "status": "Bankruptcy"
+    },
     {
       "date": "2026-12-02",
       "status": "Adjourned - Plaintiff"

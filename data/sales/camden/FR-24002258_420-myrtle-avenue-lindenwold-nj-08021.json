@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "F00309524",
-  "current_status": "Scheduled",
+  "current_status": "Plaintiff Adjournment",
   "defendant": "ERNEST YOUNG, ET AL",
   "extracted": {},
   "fields": {
@@ -18,7 +18,7 @@
     "Parcel #": "Tax Lot No. 7.01, Block 87",
     "Plaintiff": "COLONIAL SAVINGS, F.A.",
     "Property Note": "",
-    "Sales Date": "12/2/2026",
+    "Sales Date": "1/6/2027",
     "Sheriff #": "FR-24002258"
   },
   "first_seen": "2026-10-15",
@@ -27,7 +27,7 @@
     "defendant": "ERNEST YOUNG, ET AL",
     "listing_status": null,
     "plaintiff": "COLONIAL SAVINGS, F.A.",
-    "sale_date": "2026-12-02"
+    "sale_date": "2027-01-06"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -35,7 +35,7 @@
   "parcel": "Tax Lot No. 7.01, Block 87",
   "plaintiff": "COLONIAL SAVINGS, F.A.",
   "property_note": null,
-  "sale_date": "2026-12-02",
+  "sale_date": "2027-01-06",
   "sheriff_number": "FR-24002258",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
@@ -58,6 +58,10 @@
     {
       "date": "2026-12-02",
       "status": "Scheduled"
+    },
+    {
+      "date": "2027-01-06",
+      "status": "Plaintiff Adjournment"
     }
   ],
   "upset_amount": 142177.93,

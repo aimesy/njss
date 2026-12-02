@@ -36,12 +36,12 @@
   "listing": {
     "address": "108 LONGFELLOW STREET CARTERET NJ 07008",
     "defendant": "ROBERT F. HICKS, ET ALS.",
-    "listing_status": "Scheduled - Foreclosure",
+    "listing_status": "Bankruptcy",
     "plaintiff": "HSBC BANK USA, NATIONAL ASSOCIATION, AS TRUSTEE FOR NOMURA HOME EQUITY LOAN, INC., ASSET-BACKED CERTIFICATES, SERIES 2006-FM2",
     "sale_date": "2026-12-02"
   },
-  "listing_status": "Scheduled - Foreclosure",
-  "on_open_list": true,
+  "listing_status": "Bankruptcy",
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Middlesex County, NJ)",
   "parcel": "LOT 6 BLOCK 6401 FKA 211",
   "plaintiff": "HSBC BANK USA, NATIONAL ASSOCIATION, AS TRUSTEE FOR NOMURA HOME EQUITY LOAN, INC., ASSET-BACKED CERTIFICATES, SERIES 2006-FM2",
@@ -50,6 +50,10 @@
   "sheriff_number": "F-26002775",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=73",
   "status_history": [
+    {
+      "date": "2026-12-02",
+      "status": "Bankruptcy"
+    },
     {
       "date": "2026-12-02",
       "status": "Scheduled - Foreclosure"

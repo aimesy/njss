@@ -4,7 +4,7 @@
   "county": "Cumberland County, NJ",
   "county_id": 6,
   "court_case_number": "F00748815",
-  "current_status": "Plaintiff Adjourned to",
+  "current_status": "Cancelled - No Commission",
   "deed": null,
   "deed_address": "LOT 115 BLOCK 115",
   "defendant": "GEORGE L JACKSON ET AL",
@@ -55,6 +55,10 @@
     {
       "date": "2026-12-02",
       "status": "Plaintiff Adjourned to"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "Cancelled - No Commission"
     }
   ],
   "upset_amount": 71471.23,

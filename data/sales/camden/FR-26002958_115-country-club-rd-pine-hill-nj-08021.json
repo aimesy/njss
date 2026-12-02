@@ -1,0 +1,49 @@
+{
+  "address": "115 COUNTRY CLUB RD PINE HILL NJ 08021",
+  "attorney": "FRIEDMAN VARTOLO LLP",
+  "attorney_phone": "212-471-5100",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F00684426",
+  "current_status": "Scheduled",
+  "defendant": "908-6 AVE. LIMITED LIABILITY COMPANY;",
+  "extracted": {},
+  "fields": {
+    "Address": "115 COUNTRY CLUB RD\nPINE HILL NJ 08021",
+    "Approx. Upset*": "$191,709.49",
+    "Attorney": "FRIEDMAN VARTOLO LLP",
+    "Attorney Phone": "212-471-5100",
+    "Court Case #": "F00684426",
+    "Defendant": "908-6 AVE. LIMITED LIABILITY COMPANY;",
+    "Parcel #": "Tax Lot(s): 9, in Block: 141",
+    "Plaintiff": "PACIFIC ASSET HOLDING, LLC,",
+    "Property Note": "Indicate lien information, if any, to be advertised pursuant to the Supreme Court decision of 10/28/99 Summit Bank vs, Dennis Thiel (A-58-98),\nSheriff, kindly advertise the following:\nTax Certificate\nRecorded: June 05, 2025\nHolder: Jax, as Cust for Atlantic Tax\nAmount: $775.63\nBook: 12836\nPage: 1700\nInstrument Number: Cert No. 25-00531\nTax Certificate\nRecorded: July 02, 2026\nHolder: East Region Tax Auction, LLC\nAmount: $663,26\nBook: 13123\nPage: 1107\nInstrument Number: Cert No. 26-00115",
+    "Sales Date": "1/20/2027",
+    "Sheriff #": "FR-26002958"
+  },
+  "first_seen": "2026-12-02",
+  "listing": {
+    "address": "115 COUNTRY CLUB RD PINE HILL NJ 08021",
+    "defendant": "908-6 AVE. LIMITED LIABILITY COMPANY;",
+    "listing_status": null,
+    "plaintiff": "PACIFIC ASSET HOLDING, LLC,",
+    "sale_date": "2027-01-20"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": "Tax Lot(s): 9, in Block: 141",
+  "plaintiff": "PACIFIC ASSET HOLDING, LLC,",
+  "property_note": "Indicate lien information, if any, to be advertised pursuant to the Supreme Court decision of 10/28/99 Summit Bank vs, Dennis Thiel (A-58-98),\nSheriff, kindly advertise the following:\nTax Certificate\nRecorded: June 05, 2025\nHolder: Jax, as Cust for Atlantic Tax\nAmount: $775.63\nBook: 12836\nPage: 1700\nInstrument Number: Cert No. 25-00531\nTax Certificate\nRecorded: July 02, 2026\nHolder: East Region Tax Auction, LLC\nAmount: $663,26\nBook: 13123\nPage: 1107\nInstrument Number: Cert No. 26-00115",
+  "sale_date": "2027-01-20",
+  "sheriff_number": "FR-26002958",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2027-01-20",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 191709.49,
+  "upset_amount_label": "Approx. Upset*"
+}

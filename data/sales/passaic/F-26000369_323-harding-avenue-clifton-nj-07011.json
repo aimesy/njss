@@ -23,7 +23,7 @@
     "Parcel #": "Tax lot 13 in Block 20.03",
     "Plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FSB, NOT IN ITS INDIVIDUAL CAPACITY, BUT SOLELY AS OWNER TRUSTEE OF CSMC 2019-RPL11 TRUST",
     "Property Note": "",
-    "Sales Date": "12/1/2026",
+    "Sales Date": "12/15/2026",
     "Sheriff #": "F-26000369"
   },
   "first_seen": "2026-10-12",
@@ -32,7 +32,7 @@
     "defendant": "ALICJA GROCHOWINA, ET ALS.",
     "listing_status": null,
     "plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FSB, NOT IN ITS INDIVIDUAL CAPACITY, BUT SOLELY AS OWNER TRUSTEE OF CSMC 2019-RPL11 TRUST",
-    "sale_date": "2026-12-01"
+    "sale_date": "2026-12-15"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -40,7 +40,7 @@
   "parcel": "Tax lot 13 in Block 20.03",
   "plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FSB, NOT IN ITS INDIVIDUAL CAPACITY, BUT SOLELY AS OWNER TRUSTEE OF CSMC 2019-RPL11 TRUST",
   "property_note": null,
-  "sale_date": "2026-12-01",
+  "sale_date": "2026-12-15",
   "sheriff_number": "F-26000369",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=17",
   "status_history": [
@@ -66,6 +66,10 @@
     },
     {
       "date": "2026-12-01",
+      "status": "Adjourned - Court"
+    },
+    {
+      "date": "2026-12-15",
       "status": "Adjourned - Court"
     }
   ],

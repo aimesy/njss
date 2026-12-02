@@ -1,0 +1,49 @@
+{
+  "address": "90 CHEWS LANDING RD CLEMENTON NJ 08021",
+  "attorney": "RAS CITRON LLC",
+  "attorney_phone": "(973) 575-0707",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F00723726",
+  "current_status": "Scheduled",
+  "defendant": "LUCAS DOROBA,",
+  "extracted": {},
+  "fields": {
+    "Address": "90 CHEWS LANDING RD\nCLEMENTON NJ 08021",
+    "Approx. Upset*": "$308,707.12",
+    "Attorney": "RAS CITRON LLC",
+    "Attorney Phone": "(973) 575-0707",
+    "Court Case #": "F00723726",
+    "Defendant": "LUCAS DOROBA,",
+    "Parcel #": "Tax LOT 19 BLOCK 240",
+    "Plaintiff": "SELENE FINANCE, LP,",
+    "Property Note": "2026 Qtr 4 Due: 1 1/01/2026 $1,394.22 OPEN\n2027 Qtr 1 Due: 02/01/2027 $2,328.22 OPEN\n2027 Qtr 2 Due: 05/01/2027 $2,328.22 OPEN\nSewer: Lindenwold Boro 2001 Egg Harbor Rd. Lindenwold, NJ 08021 856-783-2121 Acct: 3060 0 01/01/2027 03/31/202350.00 OPEN AND DUE 01/01/2027 $300.00 OPEN PLUS PENALTY\nCCMUA: CCMUA 1645 Fen-y Ave. Camden, NJ 08104 856-541-3700 Acct: 220033575 10/01/2026 12/31/202693.00 OPEN AND DUE 1 1/15/2026 $390.61 OPEN PLUS PENALTY\nGeneral Remark: SUBJECT TO TAX SALE 10/27/2026. SUBJECT TO ADDITIONAL FEES",
+    "Sales Date": "1/20/2027",
+    "Sheriff #": "FR-26002963"
+  },
+  "first_seen": "2026-12-02",
+  "listing": {
+    "address": "90 CHEWS LANDING RD CLEMENTON NJ 08021",
+    "defendant": "LUCAS DOROBA,",
+    "listing_status": null,
+    "plaintiff": "SELENE FINANCE, LP,",
+    "sale_date": "2027-01-20"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": "Tax LOT 19 BLOCK 240",
+  "plaintiff": "SELENE FINANCE, LP,",
+  "property_note": "2026 Qtr 4 Due: 1 1/01/2026 $1,394.22 OPEN\n2027 Qtr 1 Due: 02/01/2027 $2,328.22 OPEN\n2027 Qtr 2 Due: 05/01/2027 $2,328.22 OPEN\nSewer: Lindenwold Boro 2001 Egg Harbor Rd. Lindenwold, NJ 08021 856-783-2121 Acct: 3060 0 01/01/2027 03/31/202350.00 OPEN AND DUE 01/01/2027 $300.00 OPEN PLUS PENALTY\nCCMUA: CCMUA 1645 Fen-y Ave. Camden, NJ 08104 856-541-3700 Acct: 220033575 10/01/2026 12/31/202693.00 OPEN AND DUE 1 1/15/2026 $390.61 OPEN PLUS PENALTY\nGeneral Remark: SUBJECT TO TAX SALE 10/27/2026. SUBJECT TO ADDITIONAL FEES",
+  "sale_date": "2027-01-20",
+  "sheriff_number": "FR-26002963",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2027-01-20",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 308707.12,
+  "upset_amount_label": "Approx. Upset*"
+}

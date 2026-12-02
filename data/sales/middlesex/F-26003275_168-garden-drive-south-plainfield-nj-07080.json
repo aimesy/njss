@@ -1,0 +1,56 @@
+{
+  "address": "168 GARDEN DRIVE SOUTH PLAINFIELD NJ 07080",
+  "attorney": "POWERS KIRN LLC",
+  "attorney_file_number": null,
+  "attorney_phone": "(856) 327-5852",
+  "county": "Middlesex County, NJ",
+  "county_id": 73,
+  "court_case_number": "F00618526",
+  "current_status": "Scheduled - Foreclosure",
+  "defendant": "PAUL CARLISLE, ET ALS.",
+  "description": null,
+  "extracted": {},
+  "fields": {
+    "Approx. Judgment*": "$310,095.16",
+    "Attorney": "POWERS KIRN LLC",
+    "Attorney File #": "",
+    "Attorney Phone": "(856) 327-5852",
+    "Court Case #": "F00618526",
+    "Defendant": "PAUL CARLISLE, ET ALS.",
+    "Description": "",
+    "Minimum Bid": "",
+    "Parcel #": "LOT 11 BLOCK 173",
+    "Plaintiff": "PENNYMAC LOAN SERVICES, LLC",
+    "Property Address": "168 GARDEN DRIVE\nSOUTH PLAINFIELD NJ 07080",
+    "Property Note": "",
+    "Sale Date": "3/3/2027",
+    "Sheriff #": "F-26003275"
+  },
+  "first_seen": "2026-12-02",
+  "judgment_amount": 310095.16,
+  "judgment_amount_label": "Approx. Judgment*",
+  "listing": {
+    "address": "168 GARDEN DRIVE SOUTH PLAINFIELD NJ 07080",
+    "defendant": "PAUL CARLISLE, ET ALS.",
+    "listing_status": "Scheduled - Foreclosure",
+    "plaintiff": "PENNYMAC LOAN SERVICES, LLC",
+    "sale_date": "2027-03-03"
+  },
+  "listing_status": "Scheduled - Foreclosure",
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Middlesex County, NJ)",
+  "parcel": "LOT 11 BLOCK 173",
+  "plaintiff": "PENNYMAC LOAN SERVICES, LLC",
+  "property_note": null,
+  "sale_date": "2027-03-03",
+  "sheriff_number": "F-26003275",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=73",
+  "status_history": [
+    {
+      "date": "2027-03-03",
+      "status": "Scheduled - Foreclosure"
+    }
+  ],
+  "upset_amount": null,
+  "upset_amount_label": "Minimum Bid"
+}

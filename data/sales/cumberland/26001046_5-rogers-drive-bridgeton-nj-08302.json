@@ -4,7 +4,7 @@
   "county": "Cumberland County, NJ",
   "county_id": 6,
   "court_case_number": "F01378825",
-  "current_status": "Defendant Adjourned to",
+  "current_status": "Settled",
   "deed": null,
   "deed_address": "LOT 11 BLOCK 19.02",
   "defendant": "PATRICIA A MORGAN ET AL",
@@ -55,6 +55,10 @@
     {
       "date": "2026-12-02",
       "status": "Defendant Adjourned to"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "Settled"
     }
   ],
   "upset_amount": 51362.14,
