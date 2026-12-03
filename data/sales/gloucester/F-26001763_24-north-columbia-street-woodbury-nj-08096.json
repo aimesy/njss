@@ -4,7 +4,7 @@
   "county": "Gloucester County, NJ",
   "county_id": 19,
   "court_case_number": "F-006924-26",
-  "current_status": "Scheduled",
+  "current_status": "Bankruptcy Hold",
   "defendant": "FRANCIS COLLINS, CAROL COLLINS, UNITED STATES OF AMERICA",
   "description": "LOCATED IN THE CITY OF WOODBURY, COUNTY OF GLOUCESTER, IN THE STATE OF NEW JERSEY\nAPPROXIMATE DIMENSIONS: 89.60' x 60'\nNEAREST CROSS STREET: DELAWARE STREET\nPLAINTIFF'S ESTIMATED UPSET BID: $165,205.49 IN ACCORDANCE WITH THE REQUIREMENTS OF SECTION 12 OF P.L. 1995, C. 244 (C.2A:50-64) AS AMENDED\nOCCUPANCY STATUS: OWNER OCCUPIED\nWOODBURY CITY HOLDS A CLAIM IN THE AMOUNT OF $209.00 PLUS PENALTY FOR SEWER; $152.35 PLUS PENALTY FOR WATER AS OF 10/30/2026.\nTHE FULL LEGAL DESCRIPTION CAN BE FOUND IN THE OFFICE OF THE CLERK OF GLOUCESTER COUNTY IN MORTGAGE BOOK 14877 PAGE 64.\nSUPERIOR INTERESTS (IF ANY): ANY AND ALL EASEMENTS, COVENANTS, RESTRICTIONS AND RESERVATIONS OF RECORD; ANNY SET OF FACTS WHICH AN ACCURATE SURVEY AND INSPECTION WOULD DISLCOSE; ALL UNPAID MUNICIPAL TAXEES, ASSESSMENTS AND LEINS; ANY UNPAID ASSESSMENT AND ANY OUTSTANDING TAX SALE CERTIFICATE; RIGHTS OF ANY PARTY IN POSSESSION/ RIGHTS PROTECTED BY THE NJ ANTI-EVICTION ACT; ALL LOCAL, COUNTY, STATE AND FEDERAL ORDINANCES AND REGULATIONS; ANY CONDOMINIUM ASSOCIATION LIEN GRANTED PRIORITY BY N.J.S.A 46:8B-21B; ANY OUTSTANDING CONDOMINIUM, PUD OR HOMEOWNER ASSOCIATION DUES OR FEES; RIGHTS OF THE UNITED STATES OF AMERICA; IF ANY; THE PROPERTY IS SOLD IN ITS “AS IS” CONDITION; PURCHASER SHALL BE RESPONSIBLE FOR SHERIFF’S COSTS, COMMISSION, DEED RECORDING FEES AND REALTY TRANSFER FEES.",
   "extracted": {
@@ -20,7 +20,7 @@
     "Parcel #": "LOT: 3 BLOCK: 31.02",
     "Plaintiff": "PENNYMAC LOAN SERVICES, LLC",
     "Property Note": "",
-    "Sales Date": "3/17/2027",
+    "Sales Date": "11/20/2028",
     "Sheriff #": "F-26001763"
   },
   "first_seen": "2026-12-02",
@@ -29,23 +29,27 @@
   "listing": {
     "address": "24 NORTH COLUMBIA STREET WOODBURY NJ 08096",
     "defendant": "FRANCIS COLLINS, CAROL COLLINS, UNITED STATES OF AMERICA",
-    "listing_status": "Scheduled",
+    "listing_status": "Bankruptcy Hold",
     "plaintiff": "PENNYMAC LOAN SERVICES, LLC",
-    "sale_date": "2027-03-17"
+    "sale_date": "2028-11-20"
   },
-  "listing_status": "Scheduled",
+  "listing_status": "Bankruptcy Hold",
   "on_open_list": true,
   "page_title": "Sales Listing Detail (Gloucester County, NJ)",
   "parcel": "LOT: 3 BLOCK: 31.02",
   "plaintiff": "PENNYMAC LOAN SERVICES, LLC",
   "property_note": null,
-  "sale_date": "2027-03-17",
+  "sale_date": "2028-11-20",
   "sheriff_number": "F-26001763",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=19",
   "status_history": [
     {
       "date": "2027-03-17",
       "status": "Scheduled"
+    },
+    {
+      "date": "2028-11-20",
+      "status": "Bankruptcy Hold"
     }
   ]
 }

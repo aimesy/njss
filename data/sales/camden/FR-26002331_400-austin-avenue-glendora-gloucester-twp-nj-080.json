@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "F01401725",
-  "current_status": "Defendant Adjournment",
+  "current_status": "Plaintiff Buy Back",
   "defendant": "EBONY JENNINGS, ET AL.",
   "extracted": {},
   "fields": {
@@ -30,7 +30,7 @@
     "sale_date": "2026-12-02"
   },
   "listing_status": null,
-  "on_open_list": true,
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Camden County, NJ)",
   "parcel": "Tax Lot:13 Tax Block: 801",
   "plaintiff": "NEW JERSEY HOUSING AND MORTGAGE FINANCE AGENCY",
@@ -46,6 +46,10 @@
     {
       "date": "2026-12-02",
       "status": "Defendant Adjournment"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "Plaintiff Buy Back"
     }
   ],
   "upset_amount": 181634.52,

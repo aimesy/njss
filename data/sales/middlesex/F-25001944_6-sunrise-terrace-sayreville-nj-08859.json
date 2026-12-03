@@ -23,7 +23,7 @@
     "Plaintiff": "JPMORGAN CHASE BANK, NATIONAL ASSOCIATION",
     "Property Address": "6 SUNRISE TERRACE\nSAYREVILLE NJ 08859",
     "Property Note": "",
-    "Sale Date": "10/1/2025",
+    "Sale Date": "12/2/2026",
     "Sheriff #": "F-25001944"
   },
   "first_seen": "2026-10-12",
@@ -32,20 +32,24 @@
   "listing": {
     "address": "6 SUNRISE TERRACE SAYREVILLE NJ 08859",
     "defendant": "FRANCES E. DAVILLO AKA FRANCES DAVILLO, ET ALS.",
-    "listing_status": "Bankruptcy",
+    "listing_status": "Cancelled",
     "plaintiff": "JPMORGAN CHASE BANK, NATIONAL ASSOCIATION",
-    "sale_date": "2025-10-01"
+    "sale_date": "2026-12-02"
   },
-  "listing_status": "Bankruptcy",
+  "listing_status": "Cancelled",
   "on_open_list": false,
   "page_title": "Sales Listing Detail (Middlesex County, NJ)",
   "parcel": "LOT 312 BLOCK 442.18",
   "plaintiff": "JPMORGAN CHASE BANK, NATIONAL ASSOCIATION",
   "property_note": null,
-  "sale_date": "2025-10-01",
+  "sale_date": "2026-12-02",
   "sheriff_number": "F-25001944",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=73",
   "status_history": [
+    {
+      "date": "2026-12-02",
+      "status": "Cancelled"
+    },
     {
       "date": "2025-10-01",
       "status": "Bankruptcy"

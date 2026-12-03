@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "F00196226",
-  "current_status": "Scheduled",
+  "current_status": "Plaintiff Buy Back",
   "defendant": "ATHERA E. GRANT A/K/A ATHERA ELIZABETH GRANT HIS/HER HEIRS, DEVISEES AND PERSONAL REPRESENTATIVES AND HIS, HERS THEIR OR ANY OF THEIR SUCCESSORS IN RIGHT, TITLE AND INTEREST; TAVEARS ANTON WEECH, JR.; MR. WEECH SPOUSE OF TAVEARS ANTON WEECH, JR.; UNITED STATES OF AMERICA ON BEHALF OF THE SECRETARY OF HOUSING AND URBAN DEVELOPMENT,",
   "extracted": {},
   "fields": {
@@ -30,7 +30,7 @@
     "sale_date": "2026-12-02"
   },
   "listing_status": null,
-  "on_open_list": true,
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Camden County, NJ)",
   "parcel": "Tax LOT 17 BLOCK 17001",
   "plaintiff": "NEWREZ LLC,",
@@ -42,6 +42,10 @@
     {
       "date": "2026-12-02",
       "status": "Scheduled"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "Plaintiff Buy Back"
     }
   ],
   "upset_amount": 151350.97,

@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "F00163326",
-  "current_status": "Court Adjournment",
+  "current_status": "Plaintiff Buy Back",
   "defendant": "THOMAS WALLACE, JR., HIS UNKNOWN HEIRS, DEVISEES AND PERSONAL REPRESENTATIVES AND HIS, THEIRS OR ANY OF THEIR SUCCESSORS IN RIGHT, TITLE AND INTEREST; MAEOZIA SAMUEL A/K/A MAEOZIA WALLACE, INDIVIDUALLY AND AS ADMINISTRATRIX OF THE ESTATE OF THOMAS WALLACE JR.; ERIC WALLACE; DARRELL WALLACE; FIRST HARVEST CREDIT UNION; STATE OF NEW JERSEY AND UNITED STATES OF AMERICA,",
   "extracted": {},
   "fields": {
@@ -30,7 +30,7 @@
     "sale_date": "2026-12-02"
   },
   "listing_status": null,
-  "on_open_list": true,
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Camden County, NJ)",
   "parcel": "Lot 1, Block 908",
   "plaintiff": "SERVIS ONE, INC. DBA BSI FINANCIAL SERVICES,",
@@ -54,6 +54,10 @@
     {
       "date": "2026-12-02",
       "status": "Court Adjournment"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "Plaintiff Buy Back"
     }
   ],
   "upset_amount": 249479.75,

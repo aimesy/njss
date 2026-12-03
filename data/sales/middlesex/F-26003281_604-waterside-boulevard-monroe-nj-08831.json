@@ -1,0 +1,56 @@
+{
+  "address": "604 WATERSIDE BOULEVARD MONROE NJ 08831",
+  "attorney": "FRIEDMAN VARTOLO LLP",
+  "attorney_file_number": null,
+  "attorney_phone": "(716) 253-6291",
+  "county": "Middlesex County, NJ",
+  "county_id": 73,
+  "court_case_number": "F00501126",
+  "current_status": "Scheduled - Foreclosure",
+  "defendant": "MICHAEL LAWRENCE, ET ALS.",
+  "description": null,
+  "extracted": {},
+  "fields": {
+    "Approx. Judgment*": "$158,380.42",
+    "Attorney": "FRIEDMAN VARTOLO LLP",
+    "Attorney File #": "",
+    "Attorney Phone": "(716) 253-6291",
+    "Court Case #": "F00501126",
+    "Defendant": "MICHAEL LAWRENCE, ET ALS.",
+    "Description": "",
+    "Minimum Bid": "",
+    "Parcel #": "LOT 9.6 BLOCK 27, QUAL. C604",
+    "Plaintiff": "SELF HELP FEDERAL CREDIT UNION",
+    "Property Address": "604 WATERSIDE BOULEVARD\nMONROE NJ 08831",
+    "Property Note": "",
+    "Sale Date": "3/3/2027",
+    "Sheriff #": "F-26003281"
+  },
+  "first_seen": "2026-12-03",
+  "judgment_amount": 158380.42,
+  "judgment_amount_label": "Approx. Judgment*",
+  "listing": {
+    "address": "604 WATERSIDE BOULEVARD MONROE NJ 08831",
+    "defendant": "MICHAEL LAWRENCE, ET ALS.",
+    "listing_status": "Scheduled - Foreclosure",
+    "plaintiff": "SELF HELP FEDERAL CREDIT UNION",
+    "sale_date": "2027-03-03"
+  },
+  "listing_status": "Scheduled - Foreclosure",
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Middlesex County, NJ)",
+  "parcel": "LOT 9.6 BLOCK 27, QUAL. C604",
+  "plaintiff": "SELF HELP FEDERAL CREDIT UNION",
+  "property_note": null,
+  "sale_date": "2027-03-03",
+  "sheriff_number": "F-26003281",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=73",
+  "status_history": [
+    {
+      "date": "2027-03-03",
+      "status": "Scheduled - Foreclosure"
+    }
+  ],
+  "upset_amount": null,
+  "upset_amount_label": "Minimum Bid"
+}

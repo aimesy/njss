@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "F00123626",
-  "current_status": "Defendant Adjournment",
+  "current_status": "Purchased",
   "defendant": "SHARION WATERS; U.S. BANK NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY, BUT SOLELY ASTRUSTEE OF NRZ RECOVERY TRUST; PNC BANK, NATIONAL ASSOCIATION; STATE OF NEW JERSEY; UNITED STATES OF AMERICA; SERVHL UNDERLYING TRUST 2019-1;",
   "extracted": {},
   "fields": {
@@ -30,7 +30,7 @@
     "sale_date": "2026-12-02"
   },
   "listing_status": null,
-  "on_open_list": true,
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Camden County, NJ)",
   "parcel": "Lot: 22; Block: 405",
   "plaintiff": "CITIGROUP MORTGAGE LOAN TRUST 2022-RPL1",
@@ -50,6 +50,10 @@
     {
       "date": "2026-12-02",
       "status": "Defendant Adjournment"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "Purchased"
     }
   ],
   "upset_amount": 102443.81,

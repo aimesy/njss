@@ -6,7 +6,7 @@
   "county": "Middlesex County, NJ",
   "county_id": 73,
   "court_case_number": "F00473125",
-  "current_status": "Scheduled - Foreclosure",
+  "current_status": "Cancelled",
   "defendant": "JASMIN TEJEIRO, ET ALS.",
   "description": null,
   "extracted": {},
@@ -37,7 +37,7 @@
     "sale_date": "2026-12-02"
   },
   "listing_status": "Cancelled",
-  "on_open_list": true,
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Middlesex County, NJ)",
   "parcel": "LOT 10.02 BLOCK 406.03",
   "plaintiff": "MIDFIRST BANK",
@@ -49,10 +49,6 @@
     {
       "date": "2026-12-02",
       "status": "Cancelled"
-    },
-    {
-      "date": "2026-12-02",
-      "status": "Scheduled - Foreclosure"
     }
   ],
   "upset_amount": null,

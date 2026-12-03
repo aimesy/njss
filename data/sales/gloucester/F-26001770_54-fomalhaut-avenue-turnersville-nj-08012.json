@@ -1,0 +1,51 @@
+{
+  "address": "54 FOMALHAUT AVENUE TURNERSVILLE NJ 08012",
+  "attorney": "PLUESE, BECKER, SALTZMAN & THOMAS, LLC",
+  "county": "Gloucester County, NJ",
+  "county_id": 19,
+  "court_case_number": "F-004487-26",
+  "current_status": "Scheduled",
+  "defendant": "JEFFREY MINCHIN, et al.",
+  "description": "PROPERTY IS LOCATED IN THE COUNTY OF GLOUCESTER, TOWNSHIP OF WASHINGTON (TURNERSVILLE), AND STATE OF NEW JERSEY.\nAPPROXIMATE DIMENSIONS: 30' x 118'\nNEAREST CROSS STREET: FOMALHAUT COURT\nTHE PLAINTIFF'S UPSET BID PRESENTLY APPROXIMATES $190,000.00\nOCCUPANCY STATUS: UNKNOWN",
+  "extracted": {
+    "occupancy": "UNKNOWN"
+  },
+  "fields": {
+    "Address": "54 FOMALHAUT AVENUE\nTURNERSVILLE NJ 08012",
+    "Approximate Judgment": "$176,394.34",
+    "Attorney": "PLUESE, BECKER, SALTZMAN & THOMAS, LLC",
+    "Court Case #": "F-004487-26",
+    "Defendant": "JEFFREY MINCHIN, et al.",
+    "Description": "PROPERTY IS LOCATED IN THE COUNTY OF GLOUCESTER, TOWNSHIP OF WASHINGTON (TURNERSVILLE), AND STATE OF NEW JERSEY.\nAPPROXIMATE DIMENSIONS: 30' x 118'\nNEAREST CROSS STREET: FOMALHAUT COURT\nTHE PLAINTIFF'S UPSET BID PRESENTLY APPROXIMATES $190,000.00\nOCCUPANCY STATUS: UNKNOWN",
+    "Parcel #": "LOT 60, BLOCK 82.10",
+    "Plaintiff": "NEW JERSEY HOUSING AND MORTGAGE FINANCE AGENCY",
+    "Property Note": "",
+    "Sales Date": "3/17/2027",
+    "Sheriff #": "F-26001770"
+  },
+  "first_seen": "2026-12-03",
+  "judgment_amount": 176394.34,
+  "judgment_amount_label": "Approximate Judgment",
+  "listing": {
+    "address": "54 FOMALHAUT AVENUE TURNERSVILLE NJ 08012",
+    "defendant": "JEFFREY MINCHIN, et al.",
+    "listing_status": "Scheduled",
+    "plaintiff": "NEW JERSEY HOUSING AND MORTGAGE FINANCE AGENCY",
+    "sale_date": "2027-03-17"
+  },
+  "listing_status": "Scheduled",
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Gloucester County, NJ)",
+  "parcel": "LOT 60, BLOCK 82.10",
+  "plaintiff": "NEW JERSEY HOUSING AND MORTGAGE FINANCE AGENCY",
+  "property_note": null,
+  "sale_date": "2027-03-17",
+  "sheriff_number": "F-26001770",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=19",
+  "status_history": [
+    {
+      "date": "2027-03-17",
+      "status": "Scheduled"
+    }
+  ]
+}
