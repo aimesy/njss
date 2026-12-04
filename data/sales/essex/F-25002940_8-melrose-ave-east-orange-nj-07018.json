@@ -24,7 +24,7 @@
     "Parcel #": "",
     "Plaintiff": "LAKEVIEW LOAN SERVICING, LLC,",
     "Property Note": "",
-    "Sales Date": "8/24/2026",
+    "Sales Date": "12/1/2026",
     "Sheriff #": "F-25002940"
   },
   "first_seen": "2026-10-12",
@@ -33,7 +33,7 @@
     "defendant": "ANDREA CROUCH, ET. AL",
     "listing_status": null,
     "plaintiff": "LAKEVIEW LOAN SERVICING, LLC,",
-    "sale_date": "2026-08-24"
+    "sale_date": "2026-12-01"
   },
   "listing_status": null,
   "on_open_list": false,
@@ -41,7 +41,7 @@
   "parcel": null,
   "plaintiff": "LAKEVIEW LOAN SERVICING, LLC,",
   "property_note": null,
-  "sale_date": "2026-08-24",
+  "sale_date": "2026-12-01",
   "sheriff_number": "F-25002940",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=2",
   "status_history": [
@@ -55,6 +55,10 @@
     },
     {
       "date": "2026-08-24",
+      "status": "Bankruptcy"
+    },
+    {
+      "date": "2026-12-01",
       "status": "Open"
     }
   ],

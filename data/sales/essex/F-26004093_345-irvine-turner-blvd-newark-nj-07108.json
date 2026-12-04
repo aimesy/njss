@@ -23,7 +23,7 @@
     "Parcel #": "",
     "Plaintiff": "PENNYMAC LOAN SERVICES, LLC",
     "Property Note": "",
-    "Sales Date": "12/15/2026",
+    "Sales Date": "2/16/2027",
     "Sheriff #": "F-26004093"
   },
   "first_seen": "2026-10-12",
@@ -32,7 +32,7 @@
     "defendant": "TROY NICHOLAS, ET. AL.",
     "listing_status": null,
     "plaintiff": "PENNYMAC LOAN SERVICES, LLC",
-    "sale_date": "2026-12-15"
+    "sale_date": "2027-02-16"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -40,7 +40,7 @@
   "parcel": null,
   "plaintiff": "PENNYMAC LOAN SERVICES, LLC",
   "property_note": null,
-  "sale_date": "2026-12-15",
+  "sale_date": "2027-02-16",
   "sheriff_number": "F-26004093",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=2",
   "status_history": [
@@ -54,6 +54,18 @@
     },
     {
       "date": "2026-12-15",
+      "status": "Adjourned Sheriff"
+    },
+    {
+      "date": "2027-01-12",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2027-02-09",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2027-02-16",
       "status": "Adjourned Sheriff"
     }
   ],

@@ -5,7 +5,7 @@
   "county": "Hudson County, NJ",
   "county_id": 10,
   "court_case_number": "F-000113-25",
-  "current_status": "DEFENDANT 1ST 4 WEEK ADJ",
+  "current_status": "DEFENDANT 2ND 4 WEEK ADJ",
   "defendant": "JANAY ASHLEY ANDERSON, ET AL.",
   "description": "TAX LOT: 54 TAX BLOCK: 29203\nAPPROXIMATE DIMENSIONS: 25.0' X 100.0'\nNEAREST CROSS STREET: OLD BERGEN ROAD\nTHE PLAINTIFF'S UPSET BID PRESENTLY APPROXIMATES $577,000.00\nOCCUPANCY STATUS: UNKNOWN",
   "extracted": {
@@ -24,7 +24,7 @@
     "Judgment": "$538,708.97",
     "Plaintiff": "AMERISAVE MORTGAGE CORPORATION",
     "Property Note": "",
-    "Sales Date": "12/10/2026",
+    "Sales Date": "1/7/2027",
     "Sheriff #": "20064145"
   },
   "first_seen": "2026-10-12",
@@ -35,14 +35,14 @@
     "defendant": "JANAY ASHLEY ANDERSON, ET AL.",
     "listing_status": null,
     "plaintiff": "AMERISAVE MORTGAGE CORPORATION",
-    "sale_date": "2026-12-10"
+    "sale_date": "2027-01-07"
   },
   "listing_status": null,
   "on_open_list": true,
   "page_title": "Sales Listing Detail (Hudson County, NJ)",
   "plaintiff": "AMERISAVE MORTGAGE CORPORATION",
   "property_note": null,
-  "sale_date": "2026-12-10",
+  "sale_date": "2027-01-07",
   "sheriff_number": "20064145",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=10",
   "status_history": [
@@ -53,6 +53,10 @@
     {
       "date": "2026-12-10",
       "status": "DEFENDANT 1ST 4 WEEK ADJ"
+    },
+    {
+      "date": "2027-01-07",
+      "status": "DEFENDANT 2ND 4 WEEK ADJ"
     }
   ],
   "upset_amount": 577000.0,

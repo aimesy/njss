@@ -1,0 +1,56 @@
+{
+  "address": "1400 NEW YORK AVENUE UNION CITY NJ 07087",
+  "attorney": "HILL WALLACK LLP",
+  "attorney_phone": "609-924-0808",
+  "county": "Hudson County, NJ",
+  "county_id": 10,
+  "court_case_number": "F-001715-24",
+  "current_status": "Scheduled",
+  "defendant": "ROGELIO OCAMPO; MARIA OCAMPO; RICCARDO OCAMPO; UNITED STATES OF AMERICA",
+  "description": "Lot: 20, Block: 74\nApproximate Dimensions: 75.19ft x 24.00ft x 75.19ft x 24.00ft\nNearest Cross Street: Approximately 36.38ft to the nearest cross street known as 14th Street\nOccupancy Status: Tenant Occupied\nAPPROXIMATE UPSET AMOUNT IS $826,618.51 FOR THE SHERIFF SALE\nPursuant to a municipal tax search dated October 2, 2026.\nSubject to: 2026 4th quarter taxes due 11/1/2026, $2,438.02 OPEN 2027 1st quarter taxes due 2/1/2027, $2,286.83 OPEN\n2027 2nd quarter taxes due 5/1/2027, $2,286.83 OPEN\nSewer: Acct. Acct. 201741 1, 7/1/2026-9/30/2026, $471.52 OPEN PLUS\nPENALTY; $17,291.28 OPEN PLUS PENALTY; OWED IN ARREARS\nSubject to Final Reading\nSUBJECT TO ADD'L 6% PENALTY FOR BALANCES OVER $10,000.00",
+  "extracted": {
+    "block": "74",
+    "lot": "20",
+    "occupancy": "Tenant Occupied"
+  },
+  "fields": {
+    "Address": "1400 NEW YORK AVENUE\nUNION CITY NJ 07087",
+    "Attorney": "HILL WALLACK LLP",
+    "Attorney Phone": "609-924-0808",
+    "Court Case #": "F-001715-24",
+    "Defendant": "ROGELIO OCAMPO; MARIA OCAMPO; RICCARDO OCAMPO; UNITED STATES OF AMERICA",
+    "Description": "Lot: 20, Block: 74\nApproximate Dimensions: 75.19ft x 24.00ft x 75.19ft x 24.00ft\nNearest Cross Street: Approximately 36.38ft to the nearest cross street known as 14th Street\nOccupancy Status: Tenant Occupied\nAPPROXIMATE UPSET AMOUNT IS $826,618.51 FOR THE SHERIFF SALE\nPursuant to a municipal tax search dated October 2, 2026.\nSubject to: 2026 4th quarter taxes due 11/1/2026, $2,438.02 OPEN 2027 1st quarter taxes due 2/1/2027, $2,286.83 OPEN\n2027 2nd quarter taxes due 5/1/2027, $2,286.83 OPEN\nSewer: Acct. Acct. 201741 1, 7/1/2026-9/30/2026, $471.52 OPEN PLUS\nPENALTY; $17,291.28 OPEN PLUS PENALTY; OWED IN ARREARS\nSubject to Final Reading\nSUBJECT TO ADD'L 6% PENALTY FOR BALANCES OVER $10,000.00",
+    "Good Faith Upset*": "$826,618.51",
+    "Judgment": "$763,800.14",
+    "Plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FSB, AS TRUSTEE FOR DISCOVERY MORTGAGE LOAN TRUST",
+    "Property Note": "",
+    "Sales Date": "1/21/2027",
+    "Sheriff #": "20064999"
+  },
+  "first_seen": "2026-12-04",
+  "judgment_amount": 763800.14,
+  "judgment_amount_label": "Judgment",
+  "listing": {
+    "address": "1400 NEW YORK AVENUE UNION CITY NJ 07087",
+    "defendant": "ROGELIO OCAMPO; MARIA OCAMPO; RICCARDO OCAMPO; UNITED STATES OF AMERICA",
+    "listing_status": null,
+    "plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FSB, AS TRUSTEE FOR DISCOVERY MORTGAGE LOAN TRUST",
+    "sale_date": "2027-01-21"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Hudson County, NJ)",
+  "plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FSB, AS TRUSTEE FOR DISCOVERY MORTGAGE LOAN TRUST",
+  "property_note": null,
+  "sale_date": "2027-01-21",
+  "sheriff_number": "20064999",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=10",
+  "status_history": [
+    {
+      "date": "2027-01-21",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 826618.51,
+  "upset_amount_label": "Good Faith Upset*"
+}

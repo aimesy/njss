@@ -5,7 +5,7 @@
   "county": "Essex County, NJ",
   "county_id": 2,
   "court_case_number": "F01270425",
-  "current_status": "Scheduled",
+  "current_status": "Cancelled",
   "defendant": "LIONEL MICHAEL MATTHEWS; ET AL.",
   "description": "LOT: 8 BLOCK: 1852\nAPPROXIMATE DIMENSIONS: 100.00 X 24.50\nNEAREST CROSS STREET: DICKERSON STREET\nUPSET PRICE: $610,928.01. OCCUPANCY STATUS: OCCUPIED\n**TO THE BEST OF THIS FIRM'S KNOWLEDGE, THE PROPERTY IS NOT AN AFFORDABLE UNIT SUBJECT TO THE FAIR HOUSING ACT.**",
   "extracted": {
@@ -49,6 +49,10 @@
     {
       "date": "2026-12-15",
       "status": "Scheduled"
+    },
+    {
+      "date": "2026-12-15",
+      "status": "Cancelled"
     }
   ],
   "upset_amount": 567588.6,

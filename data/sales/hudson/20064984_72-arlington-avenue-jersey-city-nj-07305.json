@@ -1,0 +1,56 @@
+{
+  "address": "72 ARLINGTON AVENUE JERSEY CITY NJ 07305",
+  "attorney": "JONES AND JONES, ESQS.",
+  "attorney_phone": "201-487-3600",
+  "county": "Hudson County, NJ",
+  "county_id": 10,
+  "court_case_number": "SWC-F-005476-25",
+  "current_status": "Scheduled",
+  "defendant": "KIRKLAND VENTURE 72 LLC AND MOSES SCHWARTZ",
+  "description": "LOT 1; BLOCK 23702\nDIMENSIONS (APPROX.): 6,487 SQUARE FEET\nNEAREST CROSS STREET: WILKINSON AVENUE & ARLINGTON AVENUE\nOCCUPANCY STATUS: OCCUPIED\nAMOUNT DUE FOR TAXES: $26,902.65",
+  "extracted": {
+    "block": "23702",
+    "lot": "1",
+    "occupancy": "OCCUPIED"
+  },
+  "fields": {
+    "Address": "72 ARLINGTON AVENUE\nJERSEY CITY NJ 07305",
+    "Attorney": "JONES AND JONES, ESQS.",
+    "Attorney Phone": "201-487-3600",
+    "Court Case #": "SWC-F-005476-25",
+    "Defendant": "KIRKLAND VENTURE 72 LLC AND MOSES SCHWARTZ",
+    "Description": "LOT 1; BLOCK 23702\nDIMENSIONS (APPROX.): 6,487 SQUARE FEET\nNEAREST CROSS STREET: WILKINSON AVENUE & ARLINGTON AVENUE\nOCCUPANCY STATUS: OCCUPIED\nAMOUNT DUE FOR TAXES: $26,902.65",
+    "Good Faith Upset*": "",
+    "Judgment": "$2,582,659.69",
+    "Plaintiff": "SPENCER SAVINGS BANK, SLA",
+    "Property Note": "",
+    "Sales Date": "1/21/2027",
+    "Sheriff #": "20064984"
+  },
+  "first_seen": "2026-12-04",
+  "judgment_amount": 2582659.69,
+  "judgment_amount_label": "Judgment",
+  "listing": {
+    "address": "72 ARLINGTON AVENUE JERSEY CITY NJ 07305",
+    "defendant": "KIRKLAND VENTURE 72 LLC AND MOSES SCHWARTZ",
+    "listing_status": null,
+    "plaintiff": "SPENCER SAVINGS BANK, SLA",
+    "sale_date": "2027-01-21"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Hudson County, NJ)",
+  "plaintiff": "SPENCER SAVINGS BANK, SLA",
+  "property_note": null,
+  "sale_date": "2027-01-21",
+  "sheriff_number": "20064984",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=10",
+  "status_history": [
+    {
+      "date": "2027-01-21",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": null,
+  "upset_amount_label": "Good Faith Upset*"
+}

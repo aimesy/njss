@@ -1,0 +1,52 @@
+{
+  "address": "73 Hubbardton Road Wayne NJ 07470",
+  "attorney": "Hill Wallack, LLP",
+  "county": "Passaic County, NJ",
+  "county_id": 17,
+  "court_case_number": "F 008387 CTL#163307",
+  "current_status": "Scheduled",
+  "defendant": "ANTHONY WOLKE A/K/A DR. ANTHONY V. WOLKE ETC",
+  "description": "Occupancy Status: Borrower Occupied on the Tax Map of the Township of Wayne\nNearest Cross Street: Approximately 489.68ft to the nearest cross street known as Webster Drive\nApproximate Dimensions: 300.00ft x 58.56ft x 150.00ft x 113.68ft x 153.36ft\nBeing more commonly known as:\n73 Hubbardton Road\nWayne, New Jersey 07470\nThe full legal description can be found in the Office of the Clerk of Passaic County in Deed Book D2049 at Page 147\nAPPROXIMATE UPSET PRICE IS $1,290,401.47 FOR THE SHERIFF'S SALE\nPursuant to a municipal tax search dated October 19, 2026\nSubject to: 2026 4TH QUARTER TAXES DUE 11/1/2026, $7,006.22 OPEN\n2027 1ST QUARTER TAXES DUE 2/1/2027 $6,661.81 OPEN\n2027 2ND QUARTER TAXES DUE 5/1/2027, $6,661.81 OPEN\nWater: Acct. 81140500 0, 6/2/2026 - 9/2/2026, $206.40 OPEN PLUS PENALTY; $982.58 OPEN PLUS PENALTY, OWED IN ARREARS\nSubject to Final Reading\nSewer: Acct. 81140500 0, 6/2/2026 - 9/2/2026, $126.00 OPEN PLUS PENALTY; $637.31 OPEN PLUS PENALTY; OWED IN ARREARS",
+  "extracted": {
+    "occupancy": "Borrower Occupied on the Tax Map of the Township of Wayne",
+    "upset_amount": 1290401.47
+  },
+  "fields": {
+    "Address": "73 Hubbardton Road\nWayne NJ 07470",
+    "Approx. Upset*": "$2,276,453.09",
+    "Attorney": "Hill Wallack, LLP",
+    "Court Case #": "F 008387 CTL#163307",
+    "Defendant": "ANTHONY WOLKE A/K/A DR. ANTHONY V. WOLKE ETC",
+    "Description": "Occupancy Status: Borrower Occupied on the Tax Map of the Township of Wayne\nNearest Cross Street: Approximately 489.68ft to the nearest cross street known as Webster Drive\nApproximate Dimensions: 300.00ft x 58.56ft x 150.00ft x 113.68ft x 153.36ft\nBeing more commonly known as:\n73 Hubbardton Road\nWayne, New Jersey 07470\nThe full legal description can be found in the Office of the Clerk of Passaic County in Deed Book D2049 at Page 147\nAPPROXIMATE UPSET PRICE IS $1,290,401.47 FOR THE SHERIFF'S SALE\nPursuant to a municipal tax search dated October 19, 2026\nSubject to: 2026 4TH QUARTER TAXES DUE 11/1/2026, $7,006.22 OPEN\n2027 1ST QUARTER TAXES DUE 2/1/2027 $6,661.81 OPEN\n2027 2ND QUARTER TAXES DUE 5/1/2027, $6,661.81 OPEN\nWater: Acct. 81140500 0, 6/2/2026 - 9/2/2026, $206.40 OPEN PLUS PENALTY; $982.58 OPEN PLUS PENALTY, OWED IN ARREARS\nSubject to Final Reading\nSewer: Acct. 81140500 0, 6/2/2026 - 9/2/2026, $126.00 OPEN PLUS PENALTY; $637.31 OPEN PLUS PENALTY; OWED IN ARREARS",
+    "Parcel #": "Lot: 22 Block: 2409",
+    "Plaintiff": "CARRINGTON MORTGAGE SERVICES LLC",
+    "Property Note": "",
+    "Sales Date": "3/30/2027",
+    "Sheriff #": "F-26001974"
+  },
+  "first_seen": "2026-12-04",
+  "listing": {
+    "address": "73 Hubbardton Road Wayne NJ 07470",
+    "defendant": "ANTHONY WOLKE A/K/A DR. ANTHONY V. WOLKE ETC",
+    "listing_status": null,
+    "plaintiff": "CARRINGTON MORTGAGE SERVICES LLC",
+    "sale_date": "2027-03-30"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Passaic County, NJ)",
+  "parcel": "Lot: 22 Block: 2409",
+  "plaintiff": "CARRINGTON MORTGAGE SERVICES LLC",
+  "property_note": null,
+  "sale_date": "2027-03-30",
+  "sheriff_number": "F-26001974",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=17",
+  "status_history": [
+    {
+      "date": "2027-03-30",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 2276453.09,
+  "upset_amount_label": "Approx. Upset*"
+}

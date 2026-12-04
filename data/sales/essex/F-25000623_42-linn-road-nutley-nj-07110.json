@@ -1,0 +1,79 @@
+{
+  "address": "42 LINN ROAD NUTLEY NJ 07110",
+  "attorney": "FEIN SUCH KAHN & SHEPARD",
+  "attorney_phone": "973-538-4700",
+  "county": "Essex County, NJ",
+  "county_id": 2,
+  "court_case_number": "F1133323",
+  "current_status": "WRIT EXPIRED",
+  "defendant": "J AND A 5TH AVE, LLC, ET.AL",
+  "description": "TAX LOT NO. 4 IN BLOCK NO. 8601\nDIMENSION OF LOT APPROXIMATELY: 51 X 152 IRR\nNEAREST CROSS STREET: MILTON AVENUE\nGOOD FAITH ESTIMATE OF UPSET PRICE: $522,381.62. THE OCCUPANCY STATUS OF THE PROPERTY BEING FORECLOSED HEREIN IS PRESENTLY UNKNOWN. PRIOR LIENS/ENCUMBRANCES - 2024 TAXES OPEN PLUS PENALTY$13,036.30, 1ST QTR TAXES OPEN $3,259.08, WATER OPEN PLUS PENALTY $685.10, SEWER OPEN PLUS PENALTY $375.72 TOTAL AS OF FEBRUARY 10, 2025: $17,356.20.\nBEGINNING AT A POINT IN THE EASTERLY LINE OF LINN ROAD THEREIN DISTANT 211.76 FEET SOUTHERLY ALONG SAID LINE FROM ITS INTERSECTION WITH THE SOUTHERLY LINE OF MILTON AVENUE; RUNNING THENCE",
+  "extracted": {
+    "block": "NO",
+    "lot": "NO",
+    "upset_amount": 522381.62
+  },
+  "fields": {
+    "Address": "42 LINN ROAD\nNUTLEY NJ 07110",
+    "Approx. Upset*": "$473,523.06",
+    "Attorney": "FEIN SUCH KAHN & SHEPARD",
+    "Attorney Phone": "973-538-4700",
+    "Court Case #": "F1133323",
+    "Defendant": "J AND A 5TH AVE, LLC, ET.AL",
+    "Description": "TAX LOT NO. 4 IN BLOCK NO. 8601\nDIMENSION OF LOT APPROXIMATELY: 51 X 152 IRR\nNEAREST CROSS STREET: MILTON AVENUE\nGOOD FAITH ESTIMATE OF UPSET PRICE: $522,381.62. THE OCCUPANCY STATUS OF THE PROPERTY BEING FORECLOSED HEREIN IS PRESENTLY UNKNOWN. PRIOR LIENS/ENCUMBRANCES - 2024 TAXES OPEN PLUS PENALTY$13,036.30, 1ST QTR TAXES OPEN $3,259.08, WATER OPEN PLUS PENALTY $685.10, SEWER OPEN PLUS PENALTY $375.72 TOTAL AS OF FEBRUARY 10, 2025: $17,356.20.\nBEGINNING AT A POINT IN THE EASTERLY LINE OF LINN ROAD THEREIN DISTANT 211.76 FEET SOUTHERLY ALONG SAID LINE FROM ITS INTERSECTION WITH THE SOUTHERLY LINE OF MILTON AVENUE; RUNNING THENCE",
+    "Parcel #": "",
+    "Plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FSB, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS TRUSTEE OF STARWOOD MORTGAGE RESIDENTIAL TRUST 2021-6",
+    "Property Note": "",
+    "Sales Date": "1/22/2027",
+    "Sheriff #": "F-25000623"
+  },
+  "first_seen": "2026-12-04",
+  "listing": {
+    "address": "42 LINN ROAD NUTLEY NJ 07110",
+    "defendant": "J AND A 5TH AVE, LLC, ET.AL",
+    "listing_status": null,
+    "plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FSB, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS TRUSTEE OF STARWOOD MORTGAGE RESIDENTIAL TRUST 2021-6",
+    "sale_date": "2027-01-22"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Essex County, NJ)",
+  "parcel": null,
+  "plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FSB, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS TRUSTEE OF STARWOOD MORTGAGE RESIDENTIAL TRUST 2021-6",
+  "property_note": null,
+  "sale_date": "2027-01-22",
+  "sheriff_number": "F-25000623",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=2",
+  "status_history": [
+    {
+      "date": "2025-04-01",
+      "status": "Scheduled"
+    },
+    {
+      "date": "2025-04-29",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2025-05-27",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2025-05-27",
+      "status": "Bankruptcy"
+    },
+    {
+      "date": "2025-07-22",
+      "status": "Re-Scheduled"
+    },
+    {
+      "date": "2025-07-22",
+      "status": "Bankruptcy"
+    },
+    {
+      "date": "2027-01-22",
+      "status": "WRIT EXPIRED"
+    }
+  ],
+  "upset_amount": 473523.06,
+  "upset_amount_label": "Approx. Upset*"
+}

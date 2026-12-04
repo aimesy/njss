@@ -31,11 +31,11 @@
   "listing": {
     "address": "8 Players Circle Tinton Falls NJ 07724",
     "defendant": "Meghan Morley, et al.",
-    "listing_status": "Scheduled",
+    "listing_status": "Bankrupt",
     "plaintiff": "Citizens Bank",
     "sale_date": "2026-12-07"
   },
-  "listing_status": "Scheduled",
+  "listing_status": "Bankrupt",
   "on_open_list": true,
   "page_title": "Sales Listing Detail (Monmouth County, NJ)",
   "parcel": "Lot and Block: Lot 10, Block 26.01 Tax Map of Borough of Tinton Falls",
@@ -45,6 +45,10 @@
   "sheriff_number": "FOR-26002065",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=8",
   "status_history": [
+    {
+      "date": "2026-12-07",
+      "status": "Bankrupt"
+    },
     {
       "date": "2026-12-07",
       "status": "Scheduled"

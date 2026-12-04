@@ -1,0 +1,64 @@
+{
+  "address": "203 VAN NOSTRAND AVENUE JERSEY CITY NJ 07305",
+  "attorney": "FRIEDMAN VARTOLO LLP",
+  "attorney_phone": "212-471-5100",
+  "county": "Hudson County, NJ",
+  "county_id": 10,
+  "court_case_number": "F-013450-23",
+  "current_status": "POST BANKRUPTCY SALE DATE",
+  "defendant": "DARRYL H. HARRIS; MRS. DARRYL HARRIS, HIS WIFE; PROFIT PLANNER; STATE OF NEW JERSEY; COUNTY OF CAMDEN; ARROW FINANCIAL SERVICES N/K/A NAVIENT SOLUTIONS, LLC",
+  "description": "TAX LOT(S): 7 FKA 13.A, IN BLOCK: 26401 FKA 1345\nDIMENSIONS (APPROX.): 30 X 68 X 2.50 X 32 X 30 X 32 X 2.50 X 68\nNEAREST CROSS STREET: MARTIN LUTHER KING DRIVE\nGOOD FAITH ESTIMATED UPSET PRICE: $382,684.73\nOCCUPANCY STATUS: NON-OWNER OCCUPIED",
+  "extracted": {
+    "block": "26401",
+    "occupancy": "NON-OWNER OCCUPIED",
+    "upset_amount": 382684.73
+  },
+  "fields": {
+    "Address": "203 VAN NOSTRAND AVENUE\nJERSEY CITY NJ 07305",
+    "Attorney": "FRIEDMAN VARTOLO LLP",
+    "Attorney Phone": "212-471-5100",
+    "Court Case #": "F-013450-23",
+    "Defendant": "DARRYL H. HARRIS; MRS. DARRYL HARRIS, HIS WIFE; PROFIT PLANNER; STATE OF NEW JERSEY; COUNTY OF CAMDEN; ARROW FINANCIAL SERVICES N/K/A NAVIENT SOLUTIONS, LLC",
+    "Description": "TAX LOT(S): 7 FKA 13.A, IN BLOCK: 26401 FKA 1345\nDIMENSIONS (APPROX.): 30 X 68 X 2.50 X 32 X 30 X 32 X 2.50 X 68\nNEAREST CROSS STREET: MARTIN LUTHER KING DRIVE\nGOOD FAITH ESTIMATED UPSET PRICE: $382,684.73\nOCCUPANCY STATUS: NON-OWNER OCCUPIED",
+    "Good Faith Upset*": "$382,684.73",
+    "Judgment": "$314,419.73",
+    "Plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR VRMTG ASSET TRUST",
+    "Property Note": "",
+    "Sales Date": "1/21/2027",
+    "Sheriff #": "20057745"
+  },
+  "first_seen": "2026-12-04",
+  "judgment_amount": 314419.73,
+  "judgment_amount_label": "Judgment",
+  "listing": {
+    "address": "203 VAN NOSTRAND AVENUE JERSEY CITY NJ 07305",
+    "defendant": "DARRYL H. HARRIS; MRS. DARRYL HARRIS, HIS WIFE; PROFIT PLANNER; STATE OF NEW JERSEY; COUNTY OF CAMDEN; ARROW FINANCIAL SERVICES N/K/A NAVIENT SOLUTIONS, LLC",
+    "listing_status": null,
+    "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR VRMTG ASSET TRUST",
+    "sale_date": "2027-01-21"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Hudson County, NJ)",
+  "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR VRMTG ASSET TRUST",
+  "property_note": null,
+  "sale_date": "2027-01-21",
+  "sheriff_number": "20057745",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=10",
+  "status_history": [
+    {
+      "date": "2025-02-20",
+      "status": "Scheduled"
+    },
+    {
+      "date": "2025-03-05",
+      "status": "BANKRUPTCY HOLD"
+    },
+    {
+      "date": "2027-01-21",
+      "status": "POST BANKRUPTCY SALE DATE"
+    }
+  ],
+  "upset_amount": 382684.73,
+  "upset_amount_label": "Good Faith Upset*"
+}

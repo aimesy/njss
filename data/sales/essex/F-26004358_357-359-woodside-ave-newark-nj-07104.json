@@ -5,13 +5,13 @@
   "county": "Essex County, NJ",
   "county_id": 2,
   "court_case_number": "F00021121",
-  "current_status": "Scheduled",
+  "current_status": "Adjourned Sheriff",
   "defendant": "FERNANDO SOLARES; ET. ALS.",
-  "description": "TAX LOT(S): 22 & 23 BLOCK: 777\nDIMENSIONS (APPROX.): 37.6 X 122.6\nNEAREST CROSS STREET: GRAFTON AVENUE\nGOOD FAITH ESTIMATED UPSET PRICE: $601,168.08\nOCCUPANCY STATUS: OWNER OCCUPIED",
+  "description": "TAX LOT(S): 22 & 23 BLOCK: 777\nDIMENSIONS (APPROX.): 37.6 X 122.6\nNEAREST CROSS STREET: GRAFTON AVENUE\nGOOD FAITH ESTIMATED UPSET PRICE: $553,544.01\nOCCUPANCY STATUS: OWNER OCCUPIED",
   "extracted": {
     "block": "777",
     "occupancy": "OWNER OCCUPIED",
-    "upset_amount": 601168.08
+    "upset_amount": 553544.01
   },
   "fields": {
     "Address": "357-359 WOODSIDE AVE\nNEWARK NJ 07104",
@@ -20,11 +20,11 @@
     "Attorney Phone": "212-471-5100",
     "Court Case #": "F00021121",
     "Defendant": "FERNANDO SOLARES; ET. ALS.",
-    "Description": "TAX LOT(S): 22 & 23 BLOCK: 777\nDIMENSIONS (APPROX.): 37.6 X 122.6\nNEAREST CROSS STREET: GRAFTON AVENUE\nGOOD FAITH ESTIMATED UPSET PRICE: $601,168.08\nOCCUPANCY STATUS: OWNER OCCUPIED",
+    "Description": "TAX LOT(S): 22 & 23 BLOCK: 777\nDIMENSIONS (APPROX.): 37.6 X 122.6\nNEAREST CROSS STREET: GRAFTON AVENUE\nGOOD FAITH ESTIMATED UPSET PRICE: $553,544.01\nOCCUPANCY STATUS: OWNER OCCUPIED",
     "Parcel #": "",
     "Plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR RCF 2 ACQUISITION TRUST",
     "Property Note": "",
-    "Sales Date": "12/1/2026",
+    "Sales Date": "2/2/2027",
     "Sheriff #": "F-26004358"
   },
   "first_seen": "2026-10-12",
@@ -33,7 +33,7 @@
     "defendant": "FERNANDO SOLARES; ET. ALS.",
     "listing_status": null,
     "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR RCF 2 ACQUISITION TRUST",
-    "sale_date": "2026-12-01"
+    "sale_date": "2027-02-02"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -41,13 +41,25 @@
   "parcel": null,
   "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR RCF 2 ACQUISITION TRUST",
   "property_note": null,
-  "sale_date": "2026-12-01",
+  "sale_date": "2027-02-02",
   "sheriff_number": "F-26004358",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=2",
   "status_history": [
     {
       "date": "2026-12-01",
       "status": "Scheduled"
+    },
+    {
+      "date": "2026-12-29",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2027-01-26",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2027-02-02",
+      "status": "Adjourned Sheriff"
     }
   ],
   "upset_amount": 472686.63,

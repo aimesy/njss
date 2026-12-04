@@ -18,7 +18,7 @@
     "Parcel #": "Tax Lot(s): 18, in Block: 529.13",
     "Plaintiff": "NEWREZ LLC D/B/A SHELLPOINT MORTGAGE SERVICING",
     "Property Note": "Indicate lien information, if any, to be advertised pursuant to the Supreme Court decision of 10/28/99 — Summit Bank vs. Dennis Thiel (A-58-98).",
-    "Sales Date": "1/6/2027",
+    "Sales Date": "12/1/2026",
     "Sheriff #": "FR-26000036"
   },
   "first_seen": "2026-10-12",
@@ -27,15 +27,15 @@
     "defendant": "DEBORAH FIORAVANTI",
     "listing_status": null,
     "plaintiff": "NEWREZ LLC D/B/A SHELLPOINT MORTGAGE SERVICING",
-    "sale_date": "2027-01-06"
+    "sale_date": "2026-12-01"
   },
   "listing_status": null,
-  "on_open_list": true,
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Camden County, NJ)",
   "parcel": "Tax Lot(s): 18, in Block: 529.13",
   "plaintiff": "NEWREZ LLC D/B/A SHELLPOINT MORTGAGE SERVICING",
   "property_note": "Indicate lien information, if any, to be advertised pursuant to the Supreme Court decision of 10/28/99 — Summit Bank vs. Dennis Thiel (A-58-98).",
-  "sale_date": "2027-01-06",
+  "sale_date": "2026-12-01",
   "sheriff_number": "FR-26000036",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
@@ -54,6 +54,10 @@
     {
       "date": "2026-08-19",
       "status": "Scheduled"
+    },
+    {
+      "date": "2026-12-01",
+      "status": "Bankruptcy"
     },
     {
       "date": "2026-12-02",

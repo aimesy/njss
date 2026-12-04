@@ -1,0 +1,49 @@
+{
+  "address": "116D CHERRY PARKE CHERRY HILL NJ",
+  "attorney": "SIMEONE & RAYNOR LLC",
+  "attorney_phone": "(856) 663-6700",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F261223",
+  "current_status": "Scheduled",
+  "defendant": "JEFFREY MARCOCCIA; AND MRS. MARCOCCIA, WIFE OF JEFFREY MARCOCCIA,",
+  "extracted": {},
+  "fields": {
+    "Address": "116D CHERRY PARKE\nCHERRY HILL NJ",
+    "Approx. Upset*": "$46,452.10",
+    "Attorney": "SIMEONE & RAYNOR LLC",
+    "Attorney Phone": "(856) 663-6700",
+    "Court Case #": "F261223",
+    "Defendant": "JEFFREY MARCOCCIA; AND MRS. MARCOCCIA, WIFE OF JEFFREY MARCOCCIA,",
+    "Parcel #": "Block 395.08, Lot 1-C-116D",
+    "Plaintiff": "CHERRY PARKE CONDOMINIUM ASSOCIATION",
+    "Property Note": "",
+    "Sales Date": "1/20/2027",
+    "Sheriff #": "FR-26002981"
+  },
+  "first_seen": "2026-12-04",
+  "listing": {
+    "address": "116D CHERRY PARKE CHERRY HILL NJ",
+    "defendant": "JEFFREY MARCOCCIA; AND MRS. MARCOCCIA, WIFE OF JEFFREY MARCOCCIA,",
+    "listing_status": null,
+    "plaintiff": "CHERRY PARKE CONDOMINIUM ASSOCIATION",
+    "sale_date": "2027-01-20"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": "Block 395.08, Lot 1-C-116D",
+  "plaintiff": "CHERRY PARKE CONDOMINIUM ASSOCIATION",
+  "property_note": null,
+  "sale_date": "2027-01-20",
+  "sheriff_number": "FR-26002981",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2027-01-20",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 46452.1,
+  "upset_amount_label": "Approx. Upset*"
+}

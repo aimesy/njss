@@ -1,0 +1,76 @@
+{
+  "address": "78-80 HUNTINGTON TER NEWARK NJ 07112",
+  "attorney": "FRIEDMAN VARTOLO LLP",
+  "attorney_phone": "212 471-5100",
+  "county": "Essex County, NJ",
+  "county_id": 2,
+  "court_case_number": "F01071523",
+  "current_status": "WRIT EXPIRED",
+  "defendant": "26 YATES, LLC; ET. ALS.",
+  "description": "LOT: 14 BLOCK: 3606\nDIMENSIONS (APPROX.): 100 X 37.50\nNEAREST CROSS STREET: ECKERT AVENUE\nGOOD FAITH ESTIMATED UPSET PRICE: $1,556,838.62\nOCCUPANCY STATUS: OCCUPIED BY UNKNOWN\nTHIS IS A COMMERICAL PROPERTY NOT SUBJECT TO THE COMMUNITY WEALTH PRESERVATION PROGRAM BILL",
+  "extracted": {
+    "block": "3606",
+    "lot": "14",
+    "occupancy": "OCCUPIED BY UNKNOWN",
+    "upset_amount": 1556838.62
+  },
+  "fields": {
+    "Address": "78-80 HUNTINGTON TER\nNEWARK NJ 07112",
+    "Approx. Upset*": "$1,420,785.15",
+    "Attorney": "FRIEDMAN VARTOLO LLP",
+    "Attorney Phone": "212 471-5100",
+    "Court Case #": "F01071523",
+    "Defendant": "26 YATES, LLC; ET. ALS.",
+    "Description": "LOT: 14 BLOCK: 3606\nDIMENSIONS (APPROX.): 100 X 37.50\nNEAREST CROSS STREET: ECKERT AVENUE\nGOOD FAITH ESTIMATED UPSET PRICE: $1,556,838.62\nOCCUPANCY STATUS: OCCUPIED BY UNKNOWN\nTHIS IS A COMMERICAL PROPERTY NOT SUBJECT TO THE COMMUNITY WEALTH PRESERVATION PROGRAM BILL",
+    "Parcel #": "",
+    "Plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS TRUSTEE OF FIDELITY & GUARANTY LIFE MORTGAGE TRUST 2018-1",
+    "Property Note": "",
+    "Sales Date": "1/24/2027",
+    "Sheriff #": "F-25000902"
+  },
+  "first_seen": "2026-12-04",
+  "listing": {
+    "address": "78-80 HUNTINGTON TER NEWARK NJ 07112",
+    "defendant": "26 YATES, LLC; ET. ALS.",
+    "listing_status": null,
+    "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS TRUSTEE OF FIDELITY & GUARANTY LIFE MORTGAGE TRUST 2018-1",
+    "sale_date": "2027-01-24"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Essex County, NJ)",
+  "parcel": null,
+  "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS TRUSTEE OF FIDELITY & GUARANTY LIFE MORTGAGE TRUST 2018-1",
+  "property_note": null,
+  "sale_date": "2027-01-24",
+  "sheriff_number": "F-25000902",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=2",
+  "status_history": [
+    {
+      "date": "2025-04-29",
+      "status": "Scheduled"
+    },
+    {
+      "date": "2025-05-27",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2025-06-23",
+      "status": "Bankruptcy"
+    },
+    {
+      "date": "2025-06-24",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2025-06-24",
+      "status": "Bankruptcy"
+    },
+    {
+      "date": "2027-01-24",
+      "status": "WRIT EXPIRED"
+    }
+  ],
+  "upset_amount": 1420785.15,
+  "upset_amount_label": "Approx. Upset*"
+}

@@ -5,7 +5,7 @@
   "county": "Essex County, NJ",
   "county_id": 2,
   "court_case_number": "F00659326",
-  "current_status": "Scheduled",
+  "current_status": "Adjourned Sheriff",
   "defendant": "MICHAEL M. TALLARIDA; ET. AL.",
   "description": "TAX LOT(S): 4 F/K/A 24 BLOCK: 7303 F/K/A 130\nDIMENSIONS (APPROX.): 37.50 X 100\nNEAREST CROSS STREET: FLORENCE ST.\nGOOD FAITH ESTIMATED UPSET PRICE: $268,635.63\nOCCUPANCY STATUS: OWNER OCCUPIED",
   "extracted": {
@@ -24,7 +24,7 @@
     "Parcel #": "",
     "Plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION AS TRUSTEE FOR IGLOO SERIES IV TRUST",
     "Property Note": "",
-    "Sales Date": "12/1/2026",
+    "Sales Date": "2/2/2027",
     "Sheriff #": "F-26004340"
   },
   "first_seen": "2026-10-12",
@@ -33,7 +33,7 @@
     "defendant": "MICHAEL M. TALLARIDA; ET. AL.",
     "listing_status": null,
     "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION AS TRUSTEE FOR IGLOO SERIES IV TRUST",
-    "sale_date": "2026-12-01"
+    "sale_date": "2027-02-02"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -41,13 +41,25 @@
   "parcel": null,
   "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION AS TRUSTEE FOR IGLOO SERIES IV TRUST",
   "property_note": null,
-  "sale_date": "2026-12-01",
+  "sale_date": "2027-02-02",
   "sheriff_number": "F-26004340",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=2",
   "status_history": [
     {
       "date": "2026-12-01",
       "status": "Scheduled"
+    },
+    {
+      "date": "2026-12-29",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2027-01-26",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2027-02-02",
+      "status": "Adjourned Sheriff"
     }
   ],
   "upset_amount": 265006.75,

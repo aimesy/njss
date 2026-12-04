@@ -5,7 +5,7 @@
   "county": "Essex County, NJ",
   "county_id": 2,
   "court_case_number": "F01365625",
-  "current_status": "Scheduled",
+  "current_status": "Adjourned Sheriff",
   "defendant": "VSOK&T LLC; ET. ALS.",
   "description": "LOT 3 BLOCK 4179\nAPPROXIMATE DIMENSIONS: 121.94 X 37.50 X 121.10 X 37.50 FEET (IRREGULAR)\nNEAREST CROSS STREET: SOUTH ORANGE AVENUE\nSUBJECT TO:\nWATER: NEW WATER DEPT. 920 BROAD STREET-ROOM 117 NEWARK, NJ 07102 973-733-6370 ACCT: 9265613084 TO: 10/07/2026 $3,392.15 OPEN PLUS PENALTY\nUPSET PRICE: COMMERCIAL PROPERTY, UPSET NOT NEEDED\nOCCUPANCY STATUS: UNKNOWN\n**TO THE BEST OF THIS FIRM'S KNOWLEDGE, THE PROPERTY IS NOT AN AFFORDABLE UNIT SUBJECT TO THE FAIR HOUSING ACT**",
   "extracted": {
@@ -24,7 +24,7 @@
     "Parcel #": "",
     "Plaintiff": "U.S. BANK NATIONAL ASSOCIATION, AS TRUSTEE FOR VELOCITY COMMERCIAL CAPITAL LOAN TRUST 2025-1",
     "Property Note": "",
-    "Sales Date": "12/15/2026",
+    "Sales Date": "1/19/2027",
     "Sheriff #": "F-26004836"
   },
   "first_seen": "2026-11-05",
@@ -33,7 +33,7 @@
     "defendant": "VSOK&T LLC; ET. ALS.",
     "listing_status": null,
     "plaintiff": "U.S. BANK NATIONAL ASSOCIATION, AS TRUSTEE FOR VELOCITY COMMERCIAL CAPITAL LOAN TRUST 2025-1",
-    "sale_date": "2026-12-15"
+    "sale_date": "2027-01-19"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -41,13 +41,21 @@
   "parcel": null,
   "plaintiff": "U.S. BANK NATIONAL ASSOCIATION, AS TRUSTEE FOR VELOCITY COMMERCIAL CAPITAL LOAN TRUST 2025-1",
   "property_note": null,
-  "sale_date": "2026-12-15",
+  "sale_date": "2027-01-19",
   "sheriff_number": "F-26004836",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=2",
   "status_history": [
     {
       "date": "2026-12-15",
       "status": "Scheduled"
+    },
+    {
+      "date": "2027-01-12",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2027-01-19",
+      "status": "Adjourned Sheriff"
     }
   ],
   "upset_amount": 399967.92,

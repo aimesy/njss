@@ -1,0 +1,55 @@
+{
+  "address": "810 SPINNAKER COURT SECAUCUS NJ 07094",
+  "attorney": "STERN & EISENBERG, PC",
+  "attorney_phone": "609-397-9200",
+  "county": "Hudson County, NJ",
+  "county_id": 10,
+  "court_case_number": "F-012006-25",
+  "current_status": "Scheduled",
+  "defendant": "DANIELLE LEWIS-MCLAURIN, ET. AL.",
+  "description": "TAX LOT # 13.03 Qual: C0143 Block # 21\nAPPROXIMATE DIMENSIONS: .99-1704\nNEAREST CROSS STREET: Topsail Lane\nTaxes current through 3rd Quarter of 2026\nWater/Sewer — Plaintiff is unable to confirm these amounts. Prospective purchasers must conduct their own investigation to determine the same.\n*Plus interest on these figures through date of payoff and any and all subsequent taxes, water and sewer amounts.\nUpset Price: $639,302.39, good through March 26, 2027 and any additional sums as ordered by the court.\nOccupancy Status: Occupancy status at the property is unknown.\nSUBJECT TO ANY LIEN IN FAVOR OF A CONDOMINIUM ASSOCIATION WHICH IS GRANTED PRIORITY PURSUANT TO N.J.S.A. 46:8B-21(B)(1), IF ANY.\nTHIS SALE IS SUBJECT TO THE RIGHT OF REDEMPTION OF THE FEDERAL GOVERNMENT",
+  "extracted": {
+    "occupancy": "Occupancy status at the property is unknown.",
+    "upset_amount": 639302.39
+  },
+  "fields": {
+    "Address": "810 SPINNAKER COURT\nSECAUCUS NJ 07094",
+    "Attorney": "STERN & EISENBERG, PC",
+    "Attorney Phone": "609-397-9200",
+    "Court Case #": "F-012006-25",
+    "Defendant": "DANIELLE LEWIS-MCLAURIN, ET. AL.",
+    "Description": "TAX LOT # 13.03 Qual: C0143 Block # 21\nAPPROXIMATE DIMENSIONS: .99-1704\nNEAREST CROSS STREET: Topsail Lane\nTaxes current through 3rd Quarter of 2026\nWater/Sewer — Plaintiff is unable to confirm these amounts. Prospective purchasers must conduct their own investigation to determine the same.\n*Plus interest on these figures through date of payoff and any and all subsequent taxes, water and sewer amounts.\nUpset Price: $639,302.39, good through March 26, 2027 and any additional sums as ordered by the court.\nOccupancy Status: Occupancy status at the property is unknown.\nSUBJECT TO ANY LIEN IN FAVOR OF A CONDOMINIUM ASSOCIATION WHICH IS GRANTED PRIORITY PURSUANT TO N.J.S.A. 46:8B-21(B)(1), IF ANY.\nTHIS SALE IS SUBJECT TO THE RIGHT OF REDEMPTION OF THE FEDERAL GOVERNMENT",
+    "Good Faith Upset*": "$639,302.39",
+    "Judgment": "$585,414.74",
+    "Plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY, AS TRUSTEE FOR HOME EQUITY MORTGAGE LOAN ASSET-BACKED TRUST, SERIES INABS 2005-A, HOME EQUITY MORTGAGE LOAN ASSET-BACKED CERTIFICATES, SERIES INABS 2005-A",
+    "Property Note": "",
+    "Sales Date": "1/21/2027",
+    "Sheriff #": "20065000"
+  },
+  "first_seen": "2026-12-04",
+  "judgment_amount": 585414.74,
+  "judgment_amount_label": "Judgment",
+  "listing": {
+    "address": "810 SPINNAKER COURT SECAUCUS NJ 07094",
+    "defendant": "DANIELLE LEWIS-MCLAURIN, ET. AL.",
+    "listing_status": null,
+    "plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY, AS TRUSTEE FOR HOME EQUITY MORTGAGE LOAN ASSET-BACKED TRUST, SERIES INABS 2005-A, HOME EQUITY MORTGAGE LOAN ASSET-BACKED CERTIFICATES, SERIES INABS 2005-A",
+    "sale_date": "2027-01-21"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Hudson County, NJ)",
+  "plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY, AS TRUSTEE FOR HOME EQUITY MORTGAGE LOAN ASSET-BACKED TRUST, SERIES INABS 2005-A, HOME EQUITY MORTGAGE LOAN ASSET-BACKED CERTIFICATES, SERIES INABS 2005-A",
+  "property_note": null,
+  "sale_date": "2027-01-21",
+  "sheriff_number": "20065000",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=10",
+  "status_history": [
+    {
+      "date": "2027-01-21",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 639302.39,
+  "upset_amount_label": "Good Faith Upset*"
+}

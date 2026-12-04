@@ -5,7 +5,7 @@
   "county": "Essex County, NJ",
   "county_id": 2,
   "court_case_number": "F00120525",
-  "current_status": "Scheduled",
+  "current_status": "Adjourned Sheriff",
   "defendant": "ABDUL BROWN; ET. AL.",
   "description": "LOT: 7.08 BLOCK: 473\nDIMENSIONS: 35 FT X 162 FT\nNEAREST CROSS STREET: RHODE ISLAND AVENUE\nTHE OCCUPANCY STATUS OF THE PROPERTY IS: OWNER OCCUPIED\nPLAINTIFF'S GOOD FAITH ESTIMATE OF ITS UPSET PRICE: $346,429.31\nSUBJECT TO ANY UNPAID TAXES, MUNICIPAL LIENS OR OTHER CHARGES, AND ANY SUCH TAXES, CHARGES, LIENS, INSURANCE PREMIUMS OR OTHER ADVANCES MADE BY PLAINTIFF PRIOR TO THIS SALE. ALL INTERESTED PARTIES ARE TO CONDUCT AND RELY UPON THEIR OWN INDEPENDENT INVESTIGATION TO ASCERTAIN WHETHER OR NOT ANY OUTSTANDING INTERESTS REMAIN OF RECORD AND/OR HAVE PRIORITY OVER THE LIEN BEING FORECLOSED AND, IF SO, THE CURRENT AMOUNT DUE THEREON.\nIF THE SALE IS SET ASIDE FOR ANY REASON, THE PURCHASER AT THE SALE SHALL BE ENTITLED ONLY TO A RETURN OF THE DEPOSIT PAID. THE PURCHASER SHALL HAVE NO FURHTER RECOURSE AGAINST THE MORTGAGOR, THE MORTGAGEE OR THE MORTGAGEE'S ATTORNEY.",
   "extracted": {
@@ -24,7 +24,7 @@
     "Parcel #": "",
     "Plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY, AS TRUSTEE FOR THE REGISTERED HOLDERS OF MERITAGE MORTGAGE LOAN TRUST 2005-3 ASSET-BACKED CERTIFICATES, SERIES 2005-3",
     "Property Note": "",
-    "Sales Date": "12/1/2026",
+    "Sales Date": "2/2/2027",
     "Sheriff #": "F-26004528"
   },
   "first_seen": "2026-10-21",
@@ -33,7 +33,7 @@
     "defendant": "ABDUL BROWN; ET. AL.",
     "listing_status": null,
     "plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY, AS TRUSTEE FOR THE REGISTERED HOLDERS OF MERITAGE MORTGAGE LOAN TRUST 2005-3 ASSET-BACKED CERTIFICATES, SERIES 2005-3",
-    "sale_date": "2026-12-01"
+    "sale_date": "2027-02-02"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -41,13 +41,25 @@
   "parcel": null,
   "plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY, AS TRUSTEE FOR THE REGISTERED HOLDERS OF MERITAGE MORTGAGE LOAN TRUST 2005-3 ASSET-BACKED CERTIFICATES, SERIES 2005-3",
   "property_note": null,
-  "sale_date": "2026-12-01",
+  "sale_date": "2027-02-02",
   "sheriff_number": "F-26004528",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=2",
   "status_history": [
     {
       "date": "2026-12-01",
       "status": "Scheduled"
+    },
+    {
+      "date": "2026-12-29",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2027-01-26",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2027-02-02",
+      "status": "Adjourned Sheriff"
     }
   ],
   "upset_amount": 296218.85,
