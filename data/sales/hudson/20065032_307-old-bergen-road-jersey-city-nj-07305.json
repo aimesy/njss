@@ -1,0 +1,56 @@
+{
+  "address": "307 OLD BERGEN ROAD JERSEY CITY NJ 07305",
+  "attorney": "FRIEDMAN VARTOLO LLP",
+  "attorney_phone": "212-471-5100",
+  "county": "Hudson County, NJ",
+  "county_id": 10,
+  "court_case_number": "F-002814-26",
+  "current_status": "Scheduled",
+  "defendant": "307 OLD BERGEN RD LLC; AT AL.",
+  "description": "TAX LOT(S): 9, IN BLOCK: 27005\nDIMENSIONS (APPROX.): 25*192\nNEAREST CROSS STREET: MCADOO AVE.\nGOOD FAITH ESTIMATED UPSET PRICE: $827,243.16\nOCCUPANCY STATUS: NON OWNER OCCUPIED\nTHIS IS A COMMERCIAL PROPERTY NOT SUBJECT TO THE COMMUNITY WEALTH PRESERVATION PROGRAM BILL.",
+  "extracted": {
+    "block": "27005",
+    "occupancy": "NON OWNER OCCUPIED",
+    "upset_amount": 827243.16
+  },
+  "fields": {
+    "Address": "307 OLD BERGEN ROAD\nJERSEY CITY NJ 07305",
+    "Attorney": "FRIEDMAN VARTOLO LLP",
+    "Attorney Phone": "212-471-5100",
+    "Court Case #": "F-002814-26",
+    "Defendant": "307 OLD BERGEN RD LLC; AT AL.",
+    "Description": "TAX LOT(S): 9, IN BLOCK: 27005\nDIMENSIONS (APPROX.): 25*192\nNEAREST CROSS STREET: MCADOO AVE.\nGOOD FAITH ESTIMATED UPSET PRICE: $827,243.16\nOCCUPANCY STATUS: NON OWNER OCCUPIED\nTHIS IS A COMMERCIAL PROPERTY NOT SUBJECT TO THE COMMUNITY WEALTH PRESERVATION PROGRAM BILL.",
+    "Good Faith Upset*": "$827,243.16",
+    "Judgment": "$772,334.44",
+    "Plaintiff": "MORGAN STANLEY RESIDENTIAL MORTGAGE LOAN TRUST 2025-DSC3",
+    "Property Note": "",
+    "Sales Date": "1/21/2027",
+    "Sheriff #": "20065032"
+  },
+  "first_seen": "2026-12-05",
+  "judgment_amount": 772334.44,
+  "judgment_amount_label": "Judgment",
+  "listing": {
+    "address": "307 OLD BERGEN ROAD JERSEY CITY NJ 07305",
+    "defendant": "307 OLD BERGEN RD LLC; AT AL.",
+    "listing_status": null,
+    "plaintiff": "MORGAN STANLEY RESIDENTIAL MORTGAGE LOAN TRUST 2025-DSC3",
+    "sale_date": "2027-01-21"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Hudson County, NJ)",
+  "plaintiff": "MORGAN STANLEY RESIDENTIAL MORTGAGE LOAN TRUST 2025-DSC3",
+  "property_note": null,
+  "sale_date": "2027-01-21",
+  "sheriff_number": "20065032",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=10",
+  "status_history": [
+    {
+      "date": "2027-01-21",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 827243.16,
+  "upset_amount_label": "Good Faith Upset*"
+}
