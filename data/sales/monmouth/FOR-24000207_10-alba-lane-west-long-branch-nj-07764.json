@@ -21,7 +21,7 @@
     "Parcel #": "Tax Lot: 44 Block: 46 Tax Map of Borough of West Long Branch",
     "Plaintiff": "The Bank of New York Mellon FKA The Bank of New York, as Trustee for the Certificate Holders of the CWALT, Inc. Alternative Loan Trust 2007-9T1 Mortgage Pass-Through Certificates, Series 2007-9T1",
     "Property Note": "",
-    "Sales Date": "12/7/2026",
+    "Sales Date": "1/11/2027",
     "Sheriff #": "FOR-24000207"
   },
   "first_seen": "2026-10-12",
@@ -30,20 +30,24 @@
   "listing": {
     "address": "10 Alba Lane West Long Branch NJ 07764",
     "defendant": "Barbara Gindi, Michael Gindi, et al",
-    "listing_status": "Scheduled",
+    "listing_status": "Court Ordered Plaintiff Adjournment",
     "plaintiff": "The Bank of New York Mellon FKA The Bank of New York, as Trustee for the Certificate Holders of the CWALT, Inc. Alternative Loan Trust 2007-9T1 Mortgage Pass-Through Certificates, Series 2007-9T1",
-    "sale_date": "2026-12-07"
+    "sale_date": "2027-01-11"
   },
-  "listing_status": "Scheduled",
+  "listing_status": "Court Ordered Plaintiff Adjournment",
   "on_open_list": true,
   "page_title": "Sales Listing Detail (Monmouth County, NJ)",
   "parcel": "Tax Lot: 44 Block: 46 Tax Map of Borough of West Long Branch",
   "plaintiff": "The Bank of New York Mellon FKA The Bank of New York, as Trustee for the Certificate Holders of the CWALT, Inc. Alternative Loan Trust 2007-9T1 Mortgage Pass-Through Certificates, Series 2007-9T1",
   "property_note": null,
-  "sale_date": "2026-12-07",
+  "sale_date": "2027-01-11",
   "sheriff_number": "FOR-24000207",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=8",
   "status_history": [
+    {
+      "date": "2027-01-11",
+      "status": "Court Ordered Plaintiff Adjournment"
+    },
     {
       "date": "2026-12-07",
       "status": "Scheduled"

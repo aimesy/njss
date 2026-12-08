@@ -5,7 +5,7 @@
   "county": "Essex County, NJ",
   "county_id": 2,
   "court_case_number": "F01766219",
-  "current_status": "WRIT EXPIRED",
+  "current_status": "Settled - Foreclosure",
   "defendant": "CYRIL AMAECHI ENEH; ET. ALS.",
   "description": "LOT 276 BLOCK 45.05\nDIMENSIONS OF LOT: 30 FEET WIDE BY 108 FEET LONG\nNEAREST CROSS STREET: HENRY PLACE\nESTIMATED UPSET BID AMOUNT: $298,600.00 PLUS ANY ADDITIONAL SUMS AS ORDERED BY THE COURT. OCCUPANCY STATUS: UNKNOWN\nSUBJECT TO ANY UNPAID TAXES, MUNICIPAL LIENS OR OTHER CHARGES, AND ANY SUCH TAXES, CHARGES, LIENS, INSURANCE PREMIUMS OR OTHER ADVANCES MADE BY PLAINTIFF PRIOR TO THIS SALE. ALL INTERESTED PARTIES ARE TO CONDUCT AND RELY UPON THEIR OWN INDEPENDENT INVESTIGATION TO ASCERTAIN WHETHER OR NOT ANY OUTSTANDING INTEREST REMAIN OF RECORD AND/OR HAVE PRIORITY OVER THE LIEN BEING FORECLOSED AND, IF SO THE CURRENT AMOUNT DUE THEREON.\n2025 QTR 1 DUE: 02/01/2025 $2,860.61 OPEN 2025 QTR 2: 05/01/2025 $2,860.60 OPEN",
   "extracted": {
@@ -24,7 +24,7 @@
     "Parcel #": "",
     "Plaintiff": "SELECT PORTFOLIO SERVICING, INC.",
     "Property Note": "",
-    "Sales Date": "1/14/2027",
+    "Sales Date": "12/7/2026",
     "Sheriff #": "F-25000634"
   },
   "first_seen": "2026-11-09",
@@ -33,15 +33,15 @@
     "defendant": "CYRIL AMAECHI ENEH; ET. ALS.",
     "listing_status": null,
     "plaintiff": "SELECT PORTFOLIO SERVICING, INC.",
-    "sale_date": "2027-01-14"
+    "sale_date": "2026-12-07"
   },
   "listing_status": null,
-  "on_open_list": true,
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Essex County, NJ)",
   "parcel": null,
   "plaintiff": "SELECT PORTFOLIO SERVICING, INC.",
   "property_note": null,
-  "sale_date": "2027-01-14",
+  "sale_date": "2026-12-07",
   "sheriff_number": "F-25000634",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=2",
   "status_history": [
@@ -58,8 +58,8 @@
       "status": "Bankruptcy"
     },
     {
-      "date": "2027-01-14",
-      "status": "WRIT EXPIRED"
+      "date": "2026-12-07",
+      "status": "Settled - Foreclosure"
     }
   ],
   "upset_amount": 260851.61,

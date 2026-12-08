@@ -22,7 +22,7 @@
     "Parcel #": "Lot and Block: Lot 12 f/k/a 10, Block 1604 f/k/a 3020",
     "Plaintiff": "U.S. Bank National Association, not in its individual capacity, but solely as Trustee for the RMAC Trust, Series 2016-HC-CTT",
     "Property Note": "",
-    "Sales Date": "12/7/2026",
+    "Sales Date": "1/11/2027",
     "Sheriff #": "FOR-26001709"
   },
   "first_seen": "2026-10-12",
@@ -31,20 +31,24 @@
   "listing": {
     "address": "600 Berkeley Lane a/ka 600 Berkley Lane Neptune NJ 07753",
     "defendant": "Marsha L. Holts, et. al.",
-    "listing_status": "Adjournment Defendant",
+    "listing_status": "Adjournment Plaintiff",
     "plaintiff": "U.S. Bank National Association, not in its individual capacity, but solely as Trustee for the RMAC Trust, Series 2016-HC-CTT",
-    "sale_date": "2026-12-07"
+    "sale_date": "2027-01-11"
   },
-  "listing_status": "Adjournment Defendant",
+  "listing_status": "Adjournment Plaintiff",
   "on_open_list": true,
   "page_title": "Sales Listing Detail (Monmouth County, NJ)",
   "parcel": "Lot and Block: Lot 12 f/k/a 10, Block 1604 f/k/a 3020",
   "plaintiff": "U.S. Bank National Association, not in its individual capacity, but solely as Trustee for the RMAC Trust, Series 2016-HC-CTT",
   "property_note": null,
-  "sale_date": "2026-12-07",
+  "sale_date": "2027-01-11",
   "sheriff_number": "FOR-26001709",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=8",
   "status_history": [
+    {
+      "date": "2027-01-11",
+      "status": "Adjournment Plaintiff"
+    },
     {
       "date": "2026-12-07",
       "status": "Adjournment Defendant"

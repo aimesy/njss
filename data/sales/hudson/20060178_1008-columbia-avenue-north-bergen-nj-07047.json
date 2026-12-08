@@ -5,7 +5,7 @@
   "county": "Hudson County, NJ",
   "county_id": 10,
   "court_case_number": "F-003086-25",
-  "current_status": "POST BANKRUPTCY SALE DATE",
+  "current_status": "BANKRUPTCY HOLD",
   "defendant": "LISA ROSA A/K/A LISA ROSA SGHERZI; MR. ROSA, SPOUSE OF LISA ROSA A/K/A LISA ROSA SGHERZI; THOMAS SGHERZI",
   "description": "TAX LOT 18 BLOCK 12\nDIMENSIONS OF LOT: 25X116\nNEAREST CROSS STREET: 10TH STREET\nESTIMATED UPSET BID AMOUNT: $806,000.00 PLUS ANY ADDITIONAL SUMS AS ORDERED BY THE COURT.\nOCCUPANCY STATUS: OWNER OCCUPIED\n2025 QTR 3 DUE: 08/01/2025 $2,958.21 OPEN\nSEWER: NORTH BERGEN MUA 6200 TONNELLE AVE. NORTH BERGEN, NJ 07047 201-422-0100\nACCT: 34000527 0 12/01/2024 - 02/28/2025 $539.68 OPEN PLUS PENALTY $4,608.41 OPEN",
   "extracted": {
@@ -24,7 +24,7 @@
     "Judgment": "$692,751.94",
     "Plaintiff": "THE BANK OF NEW YORK MELLON FKA THE BANK OF NEW YORK AS TRUSTEE FOR FIRST HORIZON ALTERNATIVE MORTGAGE SECURITIES TRUST 2006-FA6",
     "Property Note": "",
-    "Sales Date": "12/10/2026",
+    "Sales Date": "12/7/2026",
     "Sheriff #": "20060178"
   },
   "first_seen": "2026-10-20",
@@ -35,14 +35,14 @@
     "defendant": "LISA ROSA A/K/A LISA ROSA SGHERZI; MR. ROSA, SPOUSE OF LISA ROSA A/K/A LISA ROSA SGHERZI; THOMAS SGHERZI",
     "listing_status": null,
     "plaintiff": "THE BANK OF NEW YORK MELLON FKA THE BANK OF NEW YORK AS TRUSTEE FOR FIRST HORIZON ALTERNATIVE MORTGAGE SECURITIES TRUST 2006-FA6",
-    "sale_date": "2026-12-10"
+    "sale_date": "2026-12-07"
   },
   "listing_status": null,
   "on_open_list": true,
   "page_title": "Sales Listing Detail (Hudson County, NJ)",
   "plaintiff": "THE BANK OF NEW YORK MELLON FKA THE BANK OF NEW YORK AS TRUSTEE FOR FIRST HORIZON ALTERNATIVE MORTGAGE SECURITIES TRUST 2006-FA6",
   "property_note": null,
-  "sale_date": "2026-12-10",
+  "sale_date": "2026-12-07",
   "sheriff_number": "20060178",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=10",
   "status_history": [
@@ -59,8 +59,12 @@
       "status": "BANKRUPTCY HOLD"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-11-19",
       "status": "POST BANKRUPTCY SALE DATE"
+    },
+    {
+      "date": "2026-12-07",
+      "status": "BANKRUPTCY HOLD"
     }
   ],
   "upset_amount": 806000.0,

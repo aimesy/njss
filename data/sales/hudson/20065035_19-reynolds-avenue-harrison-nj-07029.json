@@ -1,0 +1,56 @@
+{
+  "address": "19 REYNOLDS AVENUE HARRISON NJ 07029",
+  "attorney": "BROCK & SCOTT, PLLC",
+  "attorney_phone": "844-856-6646",
+  "county": "Hudson County, NJ",
+  "county_id": 10,
+  "court_case_number": "F-009634-25",
+  "current_status": "Scheduled",
+  "defendant": "EDNA I. GUILFUCHI, ET AL.",
+  "description": "Lot 38, Block 5\nDimensions: 25FT. X 95FT.\nNearest Cross Street: PASSAIC AVE\nThe occupancy status of the property is: OWNER/TENANT OCCUPIED\nPlaintiff's good faith estimate of its upset price is: $510,883.39\nPursuant to 28 USC 2410(c) this sale is subject to a 1 year right of redemption held by the United States of America by virtue of its lien:\nSUBORDINATE MORTGAGE: EDNA l. GUILFUCHI AND HECTOR L. SANTIAGO to SECRETARY OF HOUSING AND URBAN DEVELOPMENT, dated 04/24/2024 and recorded 05/16/2024 in Book 20600, Page 222, to secure $23,252.61.\nSUBORDINATE MORTGAGE: EDNA 1. GUILFUCHI AND HECTOR L. SANTIAGO to SECRETARY OF HOUSING AND URBAN DEVELOPMENT, dated 01/03/2025 and recorded 02/07/2025 in Book 20717, Page 927, to secure $28,144.22.",
+  "extracted": {
+    "block": "5",
+    "lot": "38",
+    "upset_amount": 510883.39
+  },
+  "fields": {
+    "Address": "19 REYNOLDS AVENUE\nHARRISON NJ 07029",
+    "Attorney": "BROCK & SCOTT, PLLC",
+    "Attorney Phone": "844-856-6646",
+    "Court Case #": "F-009634-25",
+    "Defendant": "EDNA I. GUILFUCHI, ET AL.",
+    "Description": "Lot 38, Block 5\nDimensions: 25FT. X 95FT.\nNearest Cross Street: PASSAIC AVE\nThe occupancy status of the property is: OWNER/TENANT OCCUPIED\nPlaintiff's good faith estimate of its upset price is: $510,883.39\nPursuant to 28 USC 2410(c) this sale is subject to a 1 year right of redemption held by the United States of America by virtue of its lien:\nSUBORDINATE MORTGAGE: EDNA l. GUILFUCHI AND HECTOR L. SANTIAGO to SECRETARY OF HOUSING AND URBAN DEVELOPMENT, dated 04/24/2024 and recorded 05/16/2024 in Book 20600, Page 222, to secure $23,252.61.\nSUBORDINATE MORTGAGE: EDNA 1. GUILFUCHI AND HECTOR L. SANTIAGO to SECRETARY OF HOUSING AND URBAN DEVELOPMENT, dated 01/03/2025 and recorded 02/07/2025 in Book 20717, Page 927, to secure $28,144.22.",
+    "Good Faith Upset*": "$510,883.39",
+    "Judgment": "$471,153.60",
+    "Plaintiff": "FREEDOM MORTGAGE CORPORATION",
+    "Property Note": "",
+    "Sales Date": "1/21/2027",
+    "Sheriff #": "20065035"
+  },
+  "first_seen": "2026-12-07",
+  "judgment_amount": 471153.6,
+  "judgment_amount_label": "Judgment",
+  "listing": {
+    "address": "19 REYNOLDS AVENUE HARRISON NJ 07029",
+    "defendant": "EDNA I. GUILFUCHI, ET AL.",
+    "listing_status": null,
+    "plaintiff": "FREEDOM MORTGAGE CORPORATION",
+    "sale_date": "2027-01-21"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Hudson County, NJ)",
+  "plaintiff": "FREEDOM MORTGAGE CORPORATION",
+  "property_note": null,
+  "sale_date": "2027-01-21",
+  "sheriff_number": "20065035",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=10",
+  "status_history": [
+    {
+      "date": "2027-01-21",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 510883.39,
+  "upset_amount_label": "Good Faith Upset*"
+}

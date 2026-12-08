@@ -22,7 +22,7 @@
     "Parcel #": "Tax Lot 2 Block 61.06",
     "Plaintiff": "CITIZENS BANK, N.A.",
     "Property Note": "",
-    "Sales Date": "12/15/2026",
+    "Sales Date": "1/12/2027",
     "Sheriff #": "F-26001321"
   },
   "first_seen": "2026-10-12",
@@ -31,7 +31,7 @@
     "defendant": "TARA BARBERA, ET AL",
     "listing_status": null,
     "plaintiff": "CITIZENS BANK, N.A.",
-    "sale_date": "2026-12-15"
+    "sale_date": "2027-01-12"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -39,7 +39,7 @@
   "parcel": "Tax Lot 2 Block 61.06",
   "plaintiff": "CITIZENS BANK, N.A.",
   "property_note": null,
-  "sale_date": "2026-12-15",
+  "sale_date": "2027-01-12",
   "sheriff_number": "F-26001321",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=17",
   "status_history": [
@@ -49,6 +49,10 @@
     },
     {
       "date": "2026-12-15",
+      "status": "Adjourned - Plaintiff"
+    },
+    {
+      "date": "2027-01-12",
       "status": "Adjourned - Plaintiff"
     }
   ],
