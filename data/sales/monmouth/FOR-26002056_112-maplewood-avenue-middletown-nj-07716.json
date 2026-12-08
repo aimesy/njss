@@ -31,12 +31,12 @@
   "listing": {
     "address": "112 Maplewood Avenue Middletown NJ 07716",
     "defendant": "Eleanor Winn, et al.",
-    "listing_status": "Scheduled",
+    "listing_status": "Purchased - Buy Back",
     "plaintiff": "PHH Mortgage Corporation",
     "sale_date": "2026-12-07"
   },
-  "listing_status": "Scheduled",
-  "on_open_list": true,
+  "listing_status": "Purchased - Buy Back",
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Monmouth County, NJ)",
   "parcel": "Lot and Block: Lot 3, Block 697 Lot and Block: Lot 3, Block 697 Tax Map of Township of Middletown",
   "plaintiff": "PHH Mortgage Corporation",
@@ -45,6 +45,10 @@
   "sheriff_number": "FOR-26002056",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=8",
   "status_history": [
+    {
+      "date": "2026-12-07",
+      "status": "Purchased - Buy Back"
+    },
     {
       "date": "2026-12-07",
       "status": "Scheduled"

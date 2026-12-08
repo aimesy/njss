@@ -30,12 +30,12 @@
   "listing": {
     "address": "787 Ocean Avenue Apt. 909 Long Branch NJ 07740",
     "defendant": "The Morris Broader 2011 Revocable Trust Trust, et al.",
-    "listing_status": "Adjournment Defendant",
+    "listing_status": "Bankrupt",
     "plaintiff": "Christiana Trust as Custodian Gsran-Z, LLC",
     "sale_date": "2026-12-07"
   },
-  "listing_status": "Adjournment Defendant",
-  "on_open_list": true,
+  "listing_status": "Bankrupt",
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Monmouth County, NJ)",
   "parcel": "Lot and Block: Lot 1.0909, Block 87. Tax Map of City of Long Branch",
   "plaintiff": "Christiana Trust as Custodian Gsran-Z, LLC",
@@ -44,6 +44,10 @@
   "sheriff_number": "FOR-26001795",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=8",
   "status_history": [
+    {
+      "date": "2026-12-07",
+      "status": "Bankrupt"
+    },
     {
       "date": "2026-12-07",
       "status": "Adjournment Defendant"

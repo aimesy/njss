@@ -1,0 +1,54 @@
+{
+  "address": "557 Cincinnatti Avenue Egg Harbor City NJ 08215",
+  "attorney": "Pluese, Becker & Saltzman & Thomas, LLC",
+  "county": "Atlantic County, NJ",
+  "county_id": 25,
+  "court_case_number": "F-003404-26",
+  "current_status": "Scheduled",
+  "deed": null,
+  "deed_address": null,
+  "defendant": "Michelle Tutolo",
+  "extracted": {},
+  "fields": {
+    "Address": "557 Cincinnatti Avenue\nEgg Harbor City NJ 08215",
+    "Approx. Judgment*": "$202,773.25",
+    "Attorney": "Pluese, Becker & Saltzman & Thomas, LLC",
+    "Court Case #": "F-003404-26",
+    "Deed": "",
+    "Deed Address": "",
+    "Defendant": "Michelle Tutolo",
+    "Plaintiff": "New Jersey Housing And Mortgage Finance Agency",
+    "Priors": "No Priors",
+    "Property Note": "\"Occupancy Status: Unknown \"",
+    "Sales Date": "1/21/2027",
+    "Sheriff #": "F-26001442",
+    "Upset Amount": "$222,500.00"
+  },
+  "first_seen": "2026-12-08",
+  "judgment_amount": 202773.25,
+  "judgment_amount_label": "Approx. Judgment*",
+  "listing": {
+    "address": "557 Cincinnatti Avenue Egg Harbor City NJ 08215",
+    "defendant": "Michelle Tutolo...",
+    "listing_status": null,
+    "plaintiff": "New Jersey Housing A...",
+    "sale_date": "2027-01-21"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Atlantic County, NJ)",
+  "plaintiff": "New Jersey Housing And Mortgage Finance Agency",
+  "priors": "No Priors",
+  "property_note": "\"Occupancy Status: Unknown \"",
+  "sale_date": "2027-01-21",
+  "sheriff_number": "F-26001442",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=25",
+  "status_history": [
+    {
+      "date": "2027-01-21",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 222500.0,
+  "upset_amount_label": "Upset Amount"
+}
