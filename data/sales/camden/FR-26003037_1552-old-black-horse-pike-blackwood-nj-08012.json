@@ -1,0 +1,49 @@
+{
+  "address": "1552 OLD BLACK HORSE PIKE BLACKWOOD NJ 08012",
+  "attorney": "MCCABE, WEISBERG & CONWAY, LLC",
+  "attorney_phone": "856-858-7080",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F00668426",
+  "current_status": "Scheduled",
+  "defendant": "OMAR T. HOLMES A/K/A OMAR T. HOLMES, JR., ET AL.",
+  "extracted": {},
+  "fields": {
+    "Address": "1552 OLD BLACK HORSE PIKE\nBLACKWOOD NJ 08012",
+    "Approx. Upset*": "$758,394.71",
+    "Attorney": "MCCABE, WEISBERG & CONWAY, LLC",
+    "Attorney Phone": "856-858-7080",
+    "Court Case #": "F00668426",
+    "Defendant": "OMAR T. HOLMES A/K/A OMAR T. HOLMES, JR., ET AL.",
+    "Parcel #": "",
+    "Plaintiff": "TRUIST BANK",
+    "Property Note": "",
+    "Sales Date": "2/3/2027",
+    "Sheriff #": "FR-26003037"
+  },
+  "first_seen": "2026-12-09",
+  "listing": {
+    "address": "1552 OLD BLACK HORSE PIKE BLACKWOOD NJ 08012",
+    "defendant": "OMAR T. HOLMES A/K/A OMAR T. HOLMES, JR., ET AL.",
+    "listing_status": null,
+    "plaintiff": "TRUIST BANK",
+    "sale_date": "2027-02-03"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": null,
+  "plaintiff": "TRUIST BANK",
+  "property_note": null,
+  "sale_date": "2027-02-03",
+  "sheriff_number": "FR-26003037",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2027-02-03",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 758394.71,
+  "upset_amount_label": "Approx. Upset*"
+}

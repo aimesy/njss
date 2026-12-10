@@ -1,0 +1,55 @@
+{
+  "address": "31 1/2-34 EMMET ST NEWARK NJ 07114",
+  "attorney": "FRIEDMAN VARTOLO LLP",
+  "attorney_phone": "212-471-5100",
+  "county": "Essex County, NJ",
+  "county_id": 2,
+  "court_case_number": "F00468726",
+  "current_status": "Scheduled",
+  "defendant": "CARLOS GUTIERREZ HERNANDEZ A/K/A CARLOS HERNANDEZ; ET. AL.",
+  "description": "LOT(S): 44 & 39 BLOCK: 2808\nDIMENSIONS (APPROX.): 16.9*100 AND 16.8*100\nNEAREST CROSS STREET: PENNSYLVANIA AVE.\nGOOD FAITH ESTIMATE UPSET PRICE: $360,987.00\nOCCUPANCY STATUS: NON OWNER OCCUPIED\nTAX CERTIFICATE\nRECORDED: MAY 23, 2025\nHOLDER: TAX LIEN FUND LP\nAMOUNT: $4,506.32\nCERTIFICATE NUMBER: 2024-0504\nTAX CERTIFICATE\nRECORDED: OCTOBER 31, 2025\nHOLDER: SANDRA SENIOR\nAMOUNT: $590.07\nCERTIFICATE NUMBER: 2025-0341\nJUDGMENT\nRECORDED: MAY 23, 2025\nHOLDER: UNITED STATES OF AMERICA\nAMOUNT: $518,674.22\nJUDGMENT NUMBER: 000188-2013",
+  "extracted": {
+    "block": "2808",
+    "occupancy": "NON OWNER OCCUPIED",
+    "upset_amount": 360987.0
+  },
+  "fields": {
+    "Address": "31 1/2-34 EMMET ST\nNEWARK NJ 07114",
+    "Approx. Upset*": "$336,736.83",
+    "Attorney": "FRIEDMAN VARTOLO LLP",
+    "Attorney Phone": "212-471-5100",
+    "Court Case #": "F00468726",
+    "Defendant": "CARLOS GUTIERREZ HERNANDEZ A/K/A CARLOS HERNANDEZ; ET. AL.",
+    "Description": "LOT(S): 44 & 39 BLOCK: 2808\nDIMENSIONS (APPROX.): 16.9*100 AND 16.8*100\nNEAREST CROSS STREET: PENNSYLVANIA AVE.\nGOOD FAITH ESTIMATE UPSET PRICE: $360,987.00\nOCCUPANCY STATUS: NON OWNER OCCUPIED\nTAX CERTIFICATE\nRECORDED: MAY 23, 2025\nHOLDER: TAX LIEN FUND LP\nAMOUNT: $4,506.32\nCERTIFICATE NUMBER: 2024-0504\nTAX CERTIFICATE\nRECORDED: OCTOBER 31, 2025\nHOLDER: SANDRA SENIOR\nAMOUNT: $590.07\nCERTIFICATE NUMBER: 2025-0341\nJUDGMENT\nRECORDED: MAY 23, 2025\nHOLDER: UNITED STATES OF AMERICA\nAMOUNT: $518,674.22\nJUDGMENT NUMBER: 000188-2013",
+    "Parcel #": "",
+    "Plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FSB, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS TRUSTEE OF J.P. MORGAN MORTGAGE TRUST 2025-NQM4",
+    "Property Note": "",
+    "Sales Date": "1/19/2027",
+    "Sheriff #": "F-26005301"
+  },
+  "first_seen": "2026-12-09",
+  "listing": {
+    "address": "31 1/2-34 EMMET ST NEWARK NJ 07114",
+    "defendant": "CARLOS GUTIERREZ HERNANDEZ A/K/A CARLOS HERNANDEZ; ET. AL.",
+    "listing_status": null,
+    "plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FSB, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS TRUSTEE OF J.P. MORGAN MORTGAGE TRUST 2025-NQM4",
+    "sale_date": "2027-01-19"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Essex County, NJ)",
+  "parcel": null,
+  "plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FSB, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS TRUSTEE OF J.P. MORGAN MORTGAGE TRUST 2025-NQM4",
+  "property_note": null,
+  "sale_date": "2027-01-19",
+  "sheriff_number": "F-26005301",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=2",
+  "status_history": [
+    {
+      "date": "2027-01-19",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 336736.83,
+  "upset_amount_label": "Approx. Upset*"
+}

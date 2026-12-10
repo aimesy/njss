@@ -1,0 +1,49 @@
+{
+  "address": "1029 CHESTERFIELD RD HADDONFIELD NJ 08033",
+  "attorney": "BROCK & SCOTT PLLC",
+  "attorney_phone": "1(888) 726-9953",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F01251425",
+  "current_status": "Scheduled",
+  "defendant": "JOHN F. DAVIS, ET AL.",
+  "extracted": {},
+  "fields": {
+    "Address": "1029 CHESTERFIELD RD\nHADDONFIELD NJ 08033",
+    "Approx. Upset*": "$178,846.82",
+    "Attorney": "BROCK & SCOTT PLLC",
+    "Attorney Phone": "1(888) 726-9953",
+    "Court Case #": "F01251425",
+    "Defendant": "JOHN F. DAVIS, ET AL.",
+    "Parcel #": ": Lot 9, Block 127.04 on the official Tax Map of the BOROUGH OF BARRINGTON",
+    "Plaintiff": "FREEDOM MORTGAGE CORPORATION",
+    "Property Note": "Subject to taxes in the amount of $2,505.68 Pius penalties and costs.\nSubject to Tax Sale Certificate #26-00036 in the amount of $553.35 for Sewer and CCMUA.Third party\npurchaser is responsible for obtaining final amount to redeem.",
+    "Sales Date": "2/3/2027",
+    "Sheriff #": "FR-26003033"
+  },
+  "first_seen": "2026-12-09",
+  "listing": {
+    "address": "1029 CHESTERFIELD RD HADDONFIELD NJ 08033",
+    "defendant": "JOHN F. DAVIS, ET AL.",
+    "listing_status": null,
+    "plaintiff": "FREEDOM MORTGAGE CORPORATION",
+    "sale_date": "2027-02-03"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": ": Lot 9, Block 127.04 on the official Tax Map of the BOROUGH OF BARRINGTON",
+  "plaintiff": "FREEDOM MORTGAGE CORPORATION",
+  "property_note": "Subject to taxes in the amount of $2,505.68 Pius penalties and costs.\nSubject to Tax Sale Certificate #26-00036 in the amount of $553.35 for Sewer and CCMUA.Third party\npurchaser is responsible for obtaining final amount to redeem.",
+  "sale_date": "2027-02-03",
+  "sheriff_number": "FR-26003033",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2027-02-03",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 178846.82,
+  "upset_amount_label": "Approx. Upset*"
+}
