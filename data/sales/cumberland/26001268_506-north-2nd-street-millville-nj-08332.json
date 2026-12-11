@@ -4,7 +4,7 @@
   "county": "Cumberland County, NJ",
   "county_id": 6,
   "court_case_number": "F00102626",
-  "current_status": "Plaintiff Adjourned to",
+  "current_status": "Scheduled",
   "deed": null,
   "deed_address": "LOT 14 BLOCK 358",
   "defendant": "LIONELA STILES ET AL",
@@ -22,7 +22,7 @@
     "Property Note": "",
     "Sales Date": "1/13/2027",
     "Sheriff #": "26001268",
-    "Upset Amount": "$286,209.85"
+    "Upset Amount": "$291,535.79"
   },
   "first_seen": "2026-10-14",
   "judgment_amount": 206687.31,
@@ -51,8 +51,12 @@
     {
       "date": "2027-01-13",
       "status": "Plaintiff Adjourned to"
+    },
+    {
+      "date": "2027-01-13",
+      "status": "Scheduled"
     }
   ],
-  "upset_amount": 286209.85,
+  "upset_amount": 291535.79,
   "upset_amount_label": "Upset Amount"
 }

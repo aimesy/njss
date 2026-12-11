@@ -23,7 +23,7 @@
     "Plaintiff": "PROVIDENT BANK F/K/A THE PROVIDENT BANK",
     "Property Address": "117 CHURCH STREET\nWOODBRIDGE NJ 07095",
     "Property Note": "",
-    "Sale Date": "1/31/2024",
+    "Sale Date": "12/10/2026",
     "Sheriff #": "F-776038"
   },
   "first_seen": "2026-10-12",
@@ -32,20 +32,24 @@
   "listing": {
     "address": "117 CHURCH STREET WOODBRIDGE NJ 07095",
     "defendant": "KEVIN GITTER, ET ALS",
-    "listing_status": "Bankruptcy",
+    "listing_status": "Cancelled",
     "plaintiff": "PROVIDENT BANK F/K/A THE PROVIDENT BANK",
-    "sale_date": "2024-01-31"
+    "sale_date": "2026-12-10"
   },
-  "listing_status": "Bankruptcy",
-  "on_open_list": false,
+  "listing_status": "Cancelled",
+  "on_open_list": true,
   "page_title": "Sales Listing Detail (Middlesex County, NJ)",
   "parcel": "LOT 2 BLOCK 561",
   "plaintiff": "PROVIDENT BANK F/K/A THE PROVIDENT BANK",
   "property_note": null,
-  "sale_date": "2024-01-31",
+  "sale_date": "2026-12-10",
   "sheriff_number": "F-776038",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=73",
   "status_history": [
+    {
+      "date": "2026-12-10",
+      "status": "Cancelled"
+    },
     {
       "date": "2024-01-31",
       "status": "Bankruptcy"

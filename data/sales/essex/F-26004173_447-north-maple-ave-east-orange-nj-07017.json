@@ -23,7 +23,7 @@
     "Parcel #": "",
     "Plaintiff": "U.S. BANK NATIONAL ASSOCIATION, AS TRUSTEE FOR STRUCTURED ASSET SECURITIES CORPORATION SASCO MORTGAGE LOAN TRUST 2002-12 MORTGAGE PASS-THROUGH CERTIFICATES SERIES 2002-12",
     "Property Note": "",
-    "Sales Date": "12/15/2026",
+    "Sales Date": "1/19/2027",
     "Sheriff #": "F-26004173"
   },
   "first_seen": "2026-10-12",
@@ -32,7 +32,7 @@
     "defendant": "JESSICA WEBB; ET. ALS.",
     "listing_status": null,
     "plaintiff": "U.S. BANK NATIONAL ASSOCIATION, AS TRUSTEE FOR STRUCTURED ASSET SECURITIES CORPORATION SASCO MORTGAGE LOAN TRUST 2002-12 MORTGAGE PASS-THROUGH CERTIFICATES SERIES 2002-12",
-    "sale_date": "2026-12-15"
+    "sale_date": "2027-01-19"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -40,7 +40,7 @@
   "parcel": null,
   "plaintiff": "U.S. BANK NATIONAL ASSOCIATION, AS TRUSTEE FOR STRUCTURED ASSET SECURITIES CORPORATION SASCO MORTGAGE LOAN TRUST 2002-12 MORTGAGE PASS-THROUGH CERTIFICATES SERIES 2002-12",
   "property_note": null,
-  "sale_date": "2026-12-15",
+  "sale_date": "2027-01-19",
   "sheriff_number": "F-26004173",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=2",
   "status_history": [
@@ -54,6 +54,14 @@
     },
     {
       "date": "2026-12-15",
+      "status": "Adjourned Sheriff"
+    },
+    {
+      "date": "2027-01-12",
+      "status": "Adjourned Plaintiff"
+    },
+    {
+      "date": "2027-01-19",
       "status": "Adjourned Sheriff"
     }
   ],

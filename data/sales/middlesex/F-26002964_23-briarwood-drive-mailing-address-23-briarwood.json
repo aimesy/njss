@@ -37,11 +37,11 @@
   "listing": {
     "address": "23 BRIARWOOD DRIVE MAILING ADDRESS 23 BRIARWOOD DRIVE MATAWAN, NJ 07747 OLD BRIDGE NJ 08857",
     "defendant": "CARLA EADDY, ET ALS.",
-    "listing_status": "Scheduled - Foreclosure",
+    "listing_status": "Cancelled",
     "plaintiff": "WELLS FARGO BANK, NATIONAL ASSOCIATION AS TRUSTEE FOR SECURITIZED ASSET BACKED RECEIVABLE LLC TRUST 2006-FR1 MORTGAGE PASS-THROUGH CERTIFICATES, SERIES 2006-FR1",
     "sale_date": "2027-01-06"
   },
-  "listing_status": "Scheduled - Foreclosure",
+  "listing_status": "Cancelled",
   "on_open_list": true,
   "page_title": "Sales Listing Detail (Middlesex County, NJ)",
   "parcel": "LOT 5 BLOCK 3236.18",
@@ -51,6 +51,10 @@
   "sheriff_number": "F-26002964",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=73",
   "status_history": [
+    {
+      "date": "2027-01-06",
+      "status": "Cancelled"
+    },
     {
       "date": "2027-01-06",
       "status": "Scheduled - Foreclosure"

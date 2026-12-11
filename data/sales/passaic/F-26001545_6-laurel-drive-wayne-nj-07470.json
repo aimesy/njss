@@ -4,7 +4,7 @@
   "county": "Passaic County, NJ",
   "county_id": 17,
   "court_case_number": "F 007160 25 CTL#163265",
-  "current_status": "Scheduled",
+  "current_status": "Adjourned - Defendant",
   "defendant": "ERIN HANDSCHIN, ET ALS",
   "description": "Approximate dimensions: 150 X 75 X 150 X 75\nNearest cross street: Cedarcliffe Drive\nEstimated upset sheriff's sale bid amount: $378,000.00\nSubject to any further Order of additional sums executed by the court\nThe sheriff hereby reserves the right to adjourn this sale without further notice through publication",
   "extracted": {},
@@ -18,7 +18,7 @@
     "Parcel #": "Tax lot 3 in Block 1308",
     "Plaintiff": "NATIONSTAR MORTGAGE LLC",
     "Property Note": "",
-    "Sales Date": "1/12/2027",
+    "Sales Date": "3/9/2027",
     "Sheriff #": "F-26001545"
   },
   "first_seen": "2026-10-12",
@@ -27,7 +27,7 @@
     "defendant": "ERIN HANDSCHIN, ET ALS",
     "listing_status": null,
     "plaintiff": "NATIONSTAR MORTGAGE LLC",
-    "sale_date": "2027-01-12"
+    "sale_date": "2027-03-09"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -35,13 +35,21 @@
   "parcel": "Tax lot 3 in Block 1308",
   "plaintiff": "NATIONSTAR MORTGAGE LLC",
   "property_note": null,
-  "sale_date": "2027-01-12",
+  "sale_date": "2027-03-09",
   "sheriff_number": "F-26001545",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=17",
   "status_history": [
     {
       "date": "2027-01-12",
       "status": "Scheduled"
+    },
+    {
+      "date": "2027-02-09",
+      "status": "Adjourned - Defendant"
+    },
+    {
+      "date": "2027-03-09",
+      "status": "Adjourned - Defendant"
     }
   ],
   "upset_amount": 340373.53,

@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "F00060426",
-  "current_status": "Scheduled",
+  "current_status": "Defendant Adjournment",
   "defendant": "MICHAEL F. FUOCO; ET AL",
   "extracted": {},
   "fields": {
@@ -18,7 +18,7 @@
     "Parcel #": "LOT NO:26 BLOCK NO: 45",
     "Plaintiff": "LYNX ASSET SERVICES LLC",
     "Property Note": "OPEN CCMUA CHARGES IN THE AMOUNT $94.48 , PLUS SUBSEQUENT\nCHARGES, FEES, AND INTEREST .",
-    "Sales Date": "1/6/2027",
+    "Sales Date": "2/3/2027",
     "Sheriff #": "FR-26002906"
   },
   "first_seen": "2026-11-20",
@@ -27,7 +27,7 @@
     "defendant": "MICHAEL F. FUOCO; ET AL",
     "listing_status": null,
     "plaintiff": "LYNX ASSET SERVICES LLC",
-    "sale_date": "2027-01-06"
+    "sale_date": "2027-02-03"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -35,13 +35,17 @@
   "parcel": "LOT NO:26 BLOCK NO: 45",
   "plaintiff": "LYNX ASSET SERVICES LLC",
   "property_note": "OPEN CCMUA CHARGES IN THE AMOUNT $94.48 , PLUS SUBSEQUENT\nCHARGES, FEES, AND INTEREST .",
-  "sale_date": "2027-01-06",
+  "sale_date": "2027-02-03",
   "sheriff_number": "FR-26002906",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
     {
       "date": "2027-01-06",
       "status": "Scheduled"
+    },
+    {
+      "date": "2027-02-03",
+      "status": "Defendant Adjournment"
     }
   ],
   "upset_amount": 354587.26,

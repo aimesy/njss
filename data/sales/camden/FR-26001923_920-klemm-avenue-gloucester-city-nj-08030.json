@@ -10,14 +10,14 @@
   "extracted": {},
   "fields": {
     "Address": "920 KLEMM AVENUE\nGLOUCESTER CITY NJ 08030",
-    "Approx. Upset*": "$101,315.38",
+    "Approx. Upset*": "$115,427.21",
     "Attorney": "PLUESE, BECKER, SALTZMAN & THOMAS, LLC",
     "Attorney Phone": "1-856-813-1700",
     "Court Case #": "F00015026",
     "Defendant": "STACEY L. STEWART A/K/A STACEY LYNNE STEWART, HEIR\nAND AS EXECUTRIX OF THE ESTATE OF BARBARA WAMBOLD, ET AL.",
-    "Parcel #": "Tax Lot: 16\nTax Block: 262",
+    "Parcel #": "Tax Lot:16 Tax Block:262",
     "Plaintiff": "NEW JERSEY HOUSING AND MORTGAGE FINANCE AGENCY",
-    "Property Note": "Priority Tax Lien Holder: AMERICAN TAX LIEN FUND LLC holds Tax sale Certificate No. 26-00255 in the amount of $879.44 as of 01/15/2026.\n*** Lien amount is subject to subsequent taxes + interest. Must call the local Tax Collector for the amount (the \"Redemption Sum\") necessary to redeem.***",
+    "Property Note": "",
     "Sales Date": "1/20/2027",
     "Sheriff #": "FR-26001923"
   },
@@ -32,9 +32,9 @@
   "listing_status": null,
   "on_open_list": true,
   "page_title": "Sales Listing Detail (Camden County, NJ)",
-  "parcel": "Tax Lot: 16 Tax Block: 262",
+  "parcel": "Tax Lot:16 Tax Block:262",
   "plaintiff": "NEW JERSEY HOUSING AND MORTGAGE FINANCE AGENCY",
-  "property_note": "Priority Tax Lien Holder: AMERICAN TAX LIEN FUND LLC holds Tax sale Certificate No. 26-00255 in the amount of $879.44 as of 01/15/2026.\n*** Lien amount is subject to subsequent taxes + interest. Must call the local Tax Collector for the amount (the \"Redemption Sum\") necessary to redeem.***",
+  "property_note": null,
   "sale_date": "2027-01-20",
   "sheriff_number": "FR-26001923",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
@@ -56,6 +56,6 @@
       "status": "Court Adjournment"
     }
   ],
-  "upset_amount": 101315.38,
+  "upset_amount": 115427.21,
   "upset_amount_label": "Approx. Upset*"
 }
