@@ -1,0 +1,49 @@
+{
+  "address": "218 CORNELL AVENUE STRATFORD NJ 08084",
+  "attorney": "MCCABE, WEISBERG & CONWAY, LLC",
+  "attorney_phone": "856-858-7080",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F00638326",
+  "current_status": "Scheduled",
+  "defendant": "PATRICIA A. FRALEY, HER HEIRS, DEVISEES AND PERSONAL REPRESENTATIVES AND HIS/HER, THEIR OR ANY OF THEIR SUCCESSORS IN RIGHT, TITLE AND INTEREST, ET AL.",
+  "extracted": {},
+  "fields": {
+    "Address": "218 CORNELL AVENUE\nSTRATFORD NJ 08084",
+    "Approx. Upset*": "$205,046.93",
+    "Attorney": "MCCABE, WEISBERG & CONWAY, LLC",
+    "Attorney Phone": "856-858-7080",
+    "Court Case #": "F00638326",
+    "Defendant": "PATRICIA A. FRALEY, HER HEIRS, DEVISEES AND PERSONAL REPRESENTATIVES AND HIS/HER, THEIR OR ANY OF THEIR SUCCESSORS IN RIGHT, TITLE AND INTEREST, ET AL.",
+    "Parcel #": "Block 24, Lot 5",
+    "Plaintiff": "CARRINGTON MORTGAGE SERVICES LLC",
+    "Property Note": "",
+    "Sales Date": "2/3/2027",
+    "Sheriff #": "FR-26003062"
+  },
+  "first_seen": "2026-12-11",
+  "listing": {
+    "address": "218 CORNELL AVENUE STRATFORD NJ 08084",
+    "defendant": "PATRICIA A. FRALEY, HER HEIRS, DEVISEES AND PERSONAL REPRESENTATIVES AND HIS/HER, THEIR OR ANY OF THEIR SUCCESSORS IN RIGHT, TITLE AND INTEREST, ET AL.",
+    "listing_status": null,
+    "plaintiff": "CARRINGTON MORTGAGE SERVICES LLC",
+    "sale_date": "2027-02-03"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": "Block 24, Lot 5",
+  "plaintiff": "CARRINGTON MORTGAGE SERVICES LLC",
+  "property_note": null,
+  "sale_date": "2027-02-03",
+  "sheriff_number": "FR-26003062",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2027-02-03",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 205046.93,
+  "upset_amount_label": "Approx. Upset*"
+}

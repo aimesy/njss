@@ -5,7 +5,7 @@
   "county": "Hudson County, NJ",
   "county_id": 10,
   "court_case_number": "F-011817-22",
-  "current_status": "POST BANKRUPTCY SALE DATE",
+  "current_status": "Purchased at Auction by Plaintiff (Buy Back)",
   "defendant": "WILLIAM S. HUMEN A/K/A WILLIAM HUMEN, ET AL",
   "description": "TAX LOT NO. 78 FKA 13 BLOCK 24201 FKA 1469\nDIMENSIONS OF LOT: (APPROXIMATELY) 30 FEET WIDE BY 80 FEET LONG\nNEAREST CROSS STREET: GARFIELD AVENUE\nTHE ESTIMATED UPSET AMOUNT FOR THE SCHEDULED SHERIFF SALE IS CURRENTLY $542,403.85\nTHE UPSET PRICE IS NOT THE SAME AS A PAYOFF OR JUDGMENT REDEMPTION AMOUNT.\nPROPERTY IS OCCUPIED BY UNKNOWN.",
   "extracted": {
@@ -37,7 +37,7 @@
     "sale_date": "2026-12-10"
   },
   "listing_status": null,
-  "on_open_list": true,
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Hudson County, NJ)",
   "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY, BUT SOLELY AS TRUSTEE OF LSF9 MASTER PARTICIPATION TRUST",
   "property_note": null,
@@ -84,6 +84,10 @@
     {
       "date": "2026-12-10",
       "status": "POST BANKRUPTCY SALE DATE"
+    },
+    {
+      "date": "2026-12-10",
+      "status": "Purchased at Auction by Plaintiff (Buy Back)"
     }
   ],
   "upset_amount": 542403.85,

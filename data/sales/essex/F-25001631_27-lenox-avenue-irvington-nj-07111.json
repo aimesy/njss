@@ -25,7 +25,7 @@
     "Parcel #": "",
     "Plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, AS TRUSTEE OF THE IGLOO SERIES IV TRUST",
     "Property Note": "",
-    "Sales Date": "12/15/2026",
+    "Sales Date": "1/19/2027",
     "Sheriff #": "F-25001631"
   },
   "first_seen": "2026-10-12",
@@ -34,7 +34,7 @@
     "defendant": "TERRELL BROWNRIDGE; ET AL.",
     "listing_status": null,
     "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, AS TRUSTEE OF THE IGLOO SERIES IV TRUST",
-    "sale_date": "2026-12-15"
+    "sale_date": "2027-01-19"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -42,7 +42,7 @@
   "parcel": null,
   "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, AS TRUSTEE OF THE IGLOO SERIES IV TRUST",
   "property_note": null,
-  "sale_date": "2026-12-15",
+  "sale_date": "2027-01-19",
   "sheriff_number": "F-25001631",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=2",
   "status_history": [
@@ -64,6 +64,14 @@
     },
     {
       "date": "2026-12-15",
+      "status": "Adjourned Sheriff"
+    },
+    {
+      "date": "2027-01-12",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2027-01-19",
       "status": "Adjourned Sheriff"
     }
   ],

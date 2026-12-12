@@ -1,0 +1,49 @@
+{
+  "address": "4622 LAFAYETTE AVENUE PENNSAUKEN NJ 08109",
+  "attorney": "HLADIK, ONORATO & FEDERMAN, LLP",
+  "attorney_phone": "215-572-5095 JENKINTOWN",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F01008625",
+  "current_status": "Scheduled",
+  "defendant": "VERONICA WEAVER,",
+  "extracted": {},
+  "fields": {
+    "Address": "4622 LAFAYETTE AVENUE\nPENNSAUKEN NJ 08109",
+    "Approx. Upset*": "$92,399.82",
+    "Attorney": "HLADIK, ONORATO & FEDERMAN, LLP",
+    "Attorney Phone": "215-572-5095 JENKINTOWN",
+    "Court Case #": "F01008625",
+    "Defendant": "VERONICA WEAVER,",
+    "Parcel #": "TAX LOT:60 BLOCK:5216",
+    "Plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR RCF 2 ACQUISITION TRUST",
+    "Property Note": "",
+    "Sales Date": "2/3/2027",
+    "Sheriff #": "FR-26003060"
+  },
+  "first_seen": "2026-12-11",
+  "listing": {
+    "address": "4622 LAFAYETTE AVENUE PENNSAUKEN NJ 08109",
+    "defendant": "VERONICA WEAVER,",
+    "listing_status": null,
+    "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR RCF 2 ACQUISITION TRUST",
+    "sale_date": "2027-02-03"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": "TAX LOT:60 BLOCK:5216",
+  "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR RCF 2 ACQUISITION TRUST",
+  "property_note": null,
+  "sale_date": "2027-02-03",
+  "sheriff_number": "FR-26003060",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2027-02-03",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 92399.82,
+  "upset_amount_label": "Approx. Upset*"
+}

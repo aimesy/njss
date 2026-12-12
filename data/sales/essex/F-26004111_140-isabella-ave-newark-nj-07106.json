@@ -24,7 +24,7 @@
     "Parcel #": "",
     "Plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY, AS TRUSTEE FOR MORGAN STANLEY STRUCTURED TRUST I 2007-1 ASSET-BACKED CERTIFICATES, 2007-1",
     "Property Note": "",
-    "Sales Date": "12/15/2026",
+    "Sales Date": "1/19/2027",
     "Sheriff #": "F-26004111"
   },
   "first_seen": "2026-10-12",
@@ -33,7 +33,7 @@
     "defendant": "RALPH JACKMAN, DECEASEDM HIS HEIRS, DEVISEES AND PERSONAL REPRESENTATIVES, AND HIS, THEIR OR ANY OF THEIR SUCCESSORS IN RIGHT, TITLE AND INTEREST, ET. AL.",
     "listing_status": null,
     "plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY, AS TRUSTEE FOR MORGAN STANLEY STRUCTURED TRUST I 2007-1 ASSET-BACKED CERTIFICATES, 2007-1",
-    "sale_date": "2026-12-15"
+    "sale_date": "2027-01-19"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -41,7 +41,7 @@
   "parcel": null,
   "plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY, AS TRUSTEE FOR MORGAN STANLEY STRUCTURED TRUST I 2007-1 ASSET-BACKED CERTIFICATES, 2007-1",
   "property_note": null,
-  "sale_date": "2026-12-15",
+  "sale_date": "2027-01-19",
   "sheriff_number": "F-26004111",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=2",
   "status_history": [
@@ -55,6 +55,14 @@
     },
     {
       "date": "2026-12-15",
+      "status": "Adjourned Sheriff"
+    },
+    {
+      "date": "2027-01-12",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2027-01-19",
       "status": "Adjourned Sheriff"
     }
   ],

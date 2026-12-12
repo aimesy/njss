@@ -18,7 +18,7 @@
     "Parcel #": "Lot No. 2 Block 12603",
     "Plaintiff": "MIDFIRST BANK",
     "Property Note": "",
-    "Sales Date": "1/6/2027",
+    "Sales Date": "11/11/2026",
     "Sheriff #": "FR-26002923"
   },
   "first_seen": "2026-11-20",
@@ -27,18 +27,22 @@
     "defendant": "CYNTHIA ILDEFONSO, ET AL",
     "listing_status": null,
     "plaintiff": "MIDFIRST BANK",
-    "sale_date": "2027-01-06"
+    "sale_date": "2026-11-11"
   },
   "listing_status": null,
-  "on_open_list": true,
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Camden County, NJ)",
   "parcel": "Lot No. 2 Block 12603",
   "plaintiff": "MIDFIRST BANK",
   "property_note": null,
-  "sale_date": "2027-01-06",
+  "sale_date": "2026-11-11",
   "sheriff_number": "FR-26002923",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
+    {
+      "date": "2026-11-11",
+      "status": "Bankruptcy"
+    },
     {
       "date": "2027-01-06",
       "status": "Scheduled"

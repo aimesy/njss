@@ -5,7 +5,7 @@
   "county": "Hudson County, NJ",
   "county_id": 10,
   "court_case_number": "F-001770-26",
-  "current_status": "Scheduled",
+  "current_status": "Purchased at Auction by Plaintiff (Buy Back)",
   "defendant": "32 W 16 B NJ LLC; ET AL.",
   "description": "TAX LOT(S): 42, IN BLOCK: 246\nDIMENSIONS (APPROX.): 25*163.17 1RR\nNEAREST CROSS STREET: AVENUE C\nIMPORTANT: INDICATE LIEN INFORMATION, IF ANY, TO BEADVERTISED PURSUANT TO THE SUPREME COURT DECISION OF 10/28/99- SUMMIT BANK VS. DENNIS THIEL (A-58-98).\nGOOD FAITH ESTIMATED UPSET PRICE: $1,725,094.09\nOCCUPANCY STATUS: NON OWNER OCCUPIED\nTHIS IS A COMMERCIAL PROPERTY NOT SUBJECT TO THE COMMUNITY WEALTH PRESERVATION PROGRAM BILL.",
   "extracted": {
@@ -38,7 +38,7 @@
     "sale_date": "2026-12-10"
   },
   "listing_status": null,
-  "on_open_list": true,
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Hudson County, NJ)",
   "plaintiff": "WILMINGTON SAVINGS FUND SOCIETY, FSB, NOT IN ITS INDIVIDUAL CAPACITY, BUT SOLELY AS TRUSTEE OF ECA AZ RESIDENTIAL TRUST - SERIES SA",
   "property_note": "NOT CWPP ELIGIBLE",
@@ -49,6 +49,10 @@
     {
       "date": "2026-12-10",
       "status": "Scheduled"
+    },
+    {
+      "date": "2026-12-10",
+      "status": "Purchased at Auction by Plaintiff (Buy Back)"
     }
   ],
   "upset_amount": 1725094.09,

@@ -5,7 +5,7 @@
   "county": "Hudson County, NJ",
   "county_id": 10,
   "court_case_number": "F-009356-25",
-  "current_status": "DEFENDANT TOTAL 8 WEEK ADJ",
+  "current_status": "Purchased at Auction by Plaintiff (Buy Back)",
   "defendant": "259 LIBERTY PROJECT LLC",
   "description": "LOT: 18 C0004; BLOCK: 4201\nDIMENSIONS: APPROXIMATELY: 25X100\nNEAREST CROSS STREET: MANHATTAN AVENUE\nUPSET PRICE: APPROXIMATELY: $613,116.10 AND ANY ADDITIONAL SUMS AS ORDERED BY THE COURT\nOCCUPANCY STATUS: UNKNOWN\nALL THAT CERTAIN LOT, PIECE OR PARCEL OF LAND, WITH THE BUILDINGS AND IMPROVEMENTS THEREON ERECTED, SITUATE, LYING AND BEING IN THE CITY OF JERSEY CITY, IN THE COUNTY OF HUDSON, STATE OF NEW JERSEY;\nBEING KNOWN AND DESIGNATED AS UNIT NO. 4, SITUATED IN 259 LIBERTY AVENUE CONDOMINIUM, A CONDOMINIUM TOGETHER WITH 23.36% UNDIVIDED INTEREST IN THE COMMON ELEMENTS OF SAID CONDOMINIUM IN ACCORDANCE WITH AND SUBJECT TO THE TERMS, LIMITATIONS, CONDITIONS, COVENANTS, RESTRICTIONS, EASEMENTS, AGREEMENTS AND OTHER PROVISIONS SET FORTH IN THE MASTER DEED DATED 05/17/2024, RECORDED 05/22/2024 IN DEED BOOK 9824, PAGE 1.\nPursuant to a tax search of 07/20/2026; 2026 2 Due: 05/01/2026 $3,747.09 PAID\n2026 Qtr 3 Due: 08/01/2026 TO BE DETER.MNED Sewer: Included in Water Account(s) Water: Veolia Water New Jersey - JCMUA 500 Frank W. Blvd. Teaneck,NJ 07666 800-422-5987 Common meter - individual units may be subject to existing liens held against their respective association. Solid waste billing is included in water account(s) when applicable.\nLiens: Year: 2024 Type: 3RD PARTY TAX $23,114.80 Cert No.: 2024-0214 Sold:\n12/18/2024 To: FCR TL TRUST Lien amount is subject to subsequent taxes + interest. Must call prior to settlement for redemption figures. THE REDEMPTION OF LIENS IS OUTLINED IN N.J.S.A 54:5-54 General Remark: TAX ACCOI-NT #693310 General Remark: LIEN\nCERTIFICATE #24-0210 EXISTS ON BASE LOT 18 BLOCK 4201 Statement to any lien in favor of 259 Liberty Avenue Condominium Association, Inc. which is granted priority pursuant to NJSA 46: 8F-21b, if any, as well as all charges and fees imposed by said condominium association upon transfer of the unit.",
   "extracted": {
@@ -39,7 +39,7 @@
     "sale_date": "2026-12-10"
   },
   "listing_status": null,
-  "on_open_list": true,
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Hudson County, NJ)",
   "plaintiff": "U.S. BANK TRUST COMPANY, NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS TRUSTEE FOR COLT 2024-INV3 MORTGAGE LOAN TRUST",
   "property_note": null,
@@ -54,6 +54,10 @@
     {
       "date": "2026-12-10",
       "status": "DEFENDANT TOTAL 8 WEEK ADJ"
+    },
+    {
+      "date": "2026-12-10",
+      "status": "Purchased at Auction by Plaintiff (Buy Back)"
     }
   ],
   "upset_amount": 613116.1,
