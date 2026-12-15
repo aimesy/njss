@@ -1,0 +1,57 @@
+{
+  "address": "1223 N 33RD ST CAMDEN NJ 08105",
+  "attorney": "KNUCKLES & MANFRO, LLP",
+  "attorney_phone": "(201) 391-0370",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F01037419",
+  "current_status": "Scheduled",
+  "defendant": "JOHATHAN RAMOS, ET AL.,",
+  "extracted": {},
+  "fields": {
+    "Address": "1223 N 33RD ST\nCAMDEN NJ 08105",
+    "Approx. Upset*": "$140,618.42",
+    "Attorney": "KNUCKLES & MANFRO, LLP",
+    "Attorney Phone": "(201) 391-0370",
+    "Court Case #": "F01037419",
+    "Defendant": "JOHATHAN RAMOS, ET AL.,",
+    "Parcel #": "",
+    "Plaintiff": "MCLP ASSET COMPANY, INC",
+    "Property Note": "",
+    "Sales Date": "2/3/2027",
+    "Sheriff #": "FR-24001995"
+  },
+  "first_seen": "2026-12-15",
+  "listing": {
+    "address": "1223 N 33RD ST CAMDEN NJ 08105",
+    "defendant": "JOHATHAN RAMOS, ET AL.,",
+    "listing_status": null,
+    "plaintiff": "MCLP ASSET COMPANY, INC",
+    "sale_date": "2027-02-03"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": null,
+  "plaintiff": "MCLP ASSET COMPANY, INC",
+  "property_note": null,
+  "sale_date": "2027-02-03",
+  "sheriff_number": "FR-24001995",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2024-10-02",
+      "status": "Scheduled"
+    },
+    {
+      "date": "2025-04-16",
+      "status": "Scheduled"
+    },
+    {
+      "date": "2027-02-03",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 140618.42,
+  "upset_amount_label": "Approx. Upset*"
+}

@@ -4,7 +4,7 @@
   "county": "Passaic County, NJ",
   "county_id": 17,
   "court_case_number": "F 002207 25 CTL# 163023",
-  "current_status": "Bankruptcy",
+  "current_status": "Cancelled",
   "defendant": "LORETTA HILL; LVNV FUNDING LLC",
   "description": "Dimensions of Lot: 50 feet wide by 100 feet long\nNearest Cross Street: Terhune Ave\nEstimated upset bid amount: $226,700.00 plus any additional sums as ordered by the court.\nOccupancy Status: Owner Occupied\n* SUBJECT TO ANY UNPAID TAXES, MUNICIPAL LIENS OR OTHER CHARGES, AND ANY SUCH TAXES, CHARGES, LIENS, INSURANCE PREMIUMS OR OTHER ADVANCES MADE BY PLAINTIFF PRIOR TO THIS SALE. ALL INTERESTED PARTIES ARE TO CONDUCT AND RELY UPON THEIR OWN INDEPENDENT INVESTIGATION TO ASCERTAIN WHETHER OR NOT ANY OUTSTANDING INTEREST REMAIN OF RECORD AND/OR HAVE PRIORITY OVER THE LIEN BEING FORECLOSED AND, IF SO THE CURRENT AMOUNT DUE THEREON.\n2025 Qtr 3 Due: 08/01/2025 $2,857.70 OPEN\nVacant lot charge: Property registration fees exist. Please contact the City Clerk's Office at 973-365-5584 for more information",
   "extracted": {
@@ -21,7 +21,7 @@
     "Parcel #": "Tax LOT 3 BLOCK 1327",
     "Plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY",
     "Property Note": "",
-    "Sales Date": "12/2/2025",
+    "Sales Date": "12/14/2026",
     "Sheriff #": "F-25001357"
   },
   "first_seen": "2026-10-12",
@@ -30,7 +30,7 @@
     "defendant": "LORETTA HILL; LVNV FUNDING LLC",
     "listing_status": null,
     "plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY",
-    "sale_date": "2025-12-02"
+    "sale_date": "2026-12-14"
   },
   "listing_status": null,
   "on_open_list": false,
@@ -38,7 +38,7 @@
   "parcel": "Tax LOT 3 BLOCK 1327",
   "plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY",
   "property_note": null,
-  "sale_date": "2025-12-02",
+  "sale_date": "2026-12-14",
   "sheriff_number": "F-25001357",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=17",
   "status_history": [
@@ -57,6 +57,10 @@
     {
       "date": "2025-12-02",
       "status": "Bankruptcy"
+    },
+    {
+      "date": "2026-12-14",
+      "status": "Cancelled"
     }
   ],
   "upset_amount": 210375.85,

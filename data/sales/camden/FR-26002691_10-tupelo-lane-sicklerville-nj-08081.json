@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "F00149525",
-  "current_status": "Scheduled",
+  "current_status": "Plaintiff Adjournment",
   "defendant": "DUKE T. NGUYEN AND MRS. DUKE T. NGUYEN, HIS WIFE; UNITED STATES OF AMERICA; CITIZENS BANK, N.A.;",
   "extracted": {},
   "fields": {
@@ -18,7 +18,7 @@
     "Parcel #": "Tax Lot 5 Block 2901.03",
     "Plaintiff": "WELLS FARGO BANK, N.A.",
     "Property Note": "The sale is subject to unpaid taxes and assessments, tax, water and sewer liens and other municipal assessments. The amount due can be obtained from the local taxing authority. Pursuant to NJSA 46:8B-21 the sale may also be subject to the limited lien priority of any condominium/homeowner association liens which may exist. The sale may be further subject to Restrictions, reversions, reservations, and easements of record.",
-    "Sales Date": "1/6/2027",
+    "Sales Date": "2/3/2027",
     "Sheriff #": "FR-26002691"
   },
   "first_seen": "2026-10-27",
@@ -27,7 +27,7 @@
     "defendant": "DUKE T. NGUYEN AND MRS. DUKE T. NGUYEN, HIS WIFE; UNITED STATES OF AMERICA; CITIZENS BANK, N.A.;",
     "listing_status": null,
     "plaintiff": "WELLS FARGO BANK, N.A.",
-    "sale_date": "2027-01-06"
+    "sale_date": "2027-02-03"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -35,13 +35,17 @@
   "parcel": "Tax Lot 5 Block 2901.03",
   "plaintiff": "WELLS FARGO BANK, N.A.",
   "property_note": "The sale is subject to unpaid taxes and assessments, tax, water and sewer liens and other municipal assessments. The amount due can be obtained from the local taxing authority. Pursuant to NJSA 46:8B-21 the sale may also be subject to the limited lien priority of any condominium/homeowner association liens which may exist. The sale may be further subject to Restrictions, reversions, reservations, and easements of record.",
-  "sale_date": "2027-01-06",
+  "sale_date": "2027-02-03",
   "sheriff_number": "FR-26002691",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
     {
       "date": "2027-01-06",
       "status": "Scheduled"
+    },
+    {
+      "date": "2027-02-03",
+      "status": "Plaintiff Adjournment"
     }
   ],
   "upset_amount": 328789.66,

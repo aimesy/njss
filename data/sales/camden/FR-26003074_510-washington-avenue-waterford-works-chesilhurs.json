@@ -1,0 +1,49 @@
+{
+  "address": "510 WASHINGTON AVENUE WATERFORD WORKS (CHESILHURST TWP) NJ 08089",
+  "attorney": "PLUESE, BECKER, SALTZMAN & THOMAS, LLC",
+  "attorney_phone": "1-856-813-1700",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F00965425",
+  "current_status": "Scheduled",
+  "defendant": "AMY HOLLINGSWORTH, ET AL.",
+  "extracted": {},
+  "fields": {
+    "Address": "510 WASHINGTON AVENUE\nWATERFORD WORKS (CHESILHURST TWP) NJ 08089",
+    "Approx. Upset*": "$377,986.04",
+    "Attorney": "PLUESE, BECKER, SALTZMAN & THOMAS, LLC",
+    "Attorney Phone": "1-856-813-1700",
+    "Court Case #": "F00965425",
+    "Defendant": "AMY HOLLINGSWORTH, ET AL.",
+    "Parcel #": "",
+    "Plaintiff": "NEW JERSEY HOUSING AND MORTGAGE FINANCE AGENCY",
+    "Property Note": "",
+    "Sales Date": "2/3/2027",
+    "Sheriff #": "FR-26003074"
+  },
+  "first_seen": "2026-12-15",
+  "listing": {
+    "address": "510 WASHINGTON AVENUE WATERFORD WORKS (CHESILHURST TWP) NJ 08089",
+    "defendant": "AMY HOLLINGSWORTH, ET AL.",
+    "listing_status": null,
+    "plaintiff": "NEW JERSEY HOUSING AND MORTGAGE FINANCE AGENCY",
+    "sale_date": "2027-02-03"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": null,
+  "plaintiff": "NEW JERSEY HOUSING AND MORTGAGE FINANCE AGENCY",
+  "property_note": null,
+  "sale_date": "2027-02-03",
+  "sheriff_number": "FR-26003074",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2027-02-03",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 377986.04,
+  "upset_amount_label": "Approx. Upset*"
+}

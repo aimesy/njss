@@ -1,0 +1,56 @@
+{
+  "address": "401 West TAYLOR Avenue Wildwood NJ 08260",
+  "attorney": "Frenkel Lambert Weiss Weisman & Gordon, LLP",
+  "attorney_file_number": null,
+  "attorney_phone": "973-325-8800",
+  "county": "Cape May County, NJ",
+  "county_id": 52,
+  "court_case_number": "F-006264-26",
+  "current_status": "Scheduled",
+  "defendant": "LORETTA M DEVLIN, ET AL",
+  "description": null,
+  "extracted": {},
+  "fields": {
+    "Approx. Judgment*": "$27,707.57",
+    "Attorney": "Frenkel Lambert Weiss Weisman & Gordon, LLP",
+    "Attorney File #": "",
+    "Attorney Phone": "973-325-8800",
+    "Court Case #": "F-006264-26",
+    "Defendant": "LORETTA M DEVLIN, ET AL",
+    "Description": "",
+    "Minimum Bid": "$29,264.88",
+    "Parcel #": "LOT: 20.01 & BLOCK: 57",
+    "Plaintiff": "BANK OF AMERICA, N.A.",
+    "Property Address": "401 West TAYLOR Avenue\nWildwood NJ 08260",
+    "Property Note": "",
+    "Sale Date": "3/17/2027",
+    "Sheriff #": "F-26000474"
+  },
+  "first_seen": "2026-12-15",
+  "judgment_amount": 27707.57,
+  "judgment_amount_label": "Approx. Judgment*",
+  "listing": {
+    "address": "401 West TAYLOR Avenue Wildwood NJ 08260",
+    "defendant": "LORETTA M DEVLIN, ET AL",
+    "listing_status": null,
+    "plaintiff": "BANK OF AMERICA, N.A.",
+    "sale_date": "2027-03-17"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Cape May County, NJ)",
+  "parcel": "LOT: 20.01 & BLOCK: 57",
+  "plaintiff": "BANK OF AMERICA, N.A.",
+  "property_note": null,
+  "sale_date": "2027-03-17",
+  "sheriff_number": "F-26000474",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=52",
+  "status_history": [
+    {
+      "date": "2027-03-17",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 29264.88,
+  "upset_amount_label": "Minimum Bid"
+}
