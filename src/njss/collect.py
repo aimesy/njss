@@ -84,6 +84,14 @@ def load_rows(client: CivilView, county_id: int, include_closed: bool) -> tuple[
     return listing, rows
 
 
+def matching_detail(client: CivilView, row: dict) -> dict | None:
+    """CivilView can recycle a PropertyId and return another sale with HTTP 200."""
+    detail = parse_detail(client.detail(row["property_id"]))
+    if detail is None or not row["sheriff_number"] or detail.get("sheriff_number") != row["sheriff_number"]:
+        return None
+    return detail
+
+
 def needs_detail(
     stored: dict | None, row: dict, on_open: bool, checked: str | None, today: date, refresh_days: int
 ) -> bool:
@@ -120,8 +128,10 @@ def collect(
         # CivilView reassigns every PropertyId each time it reloads, which can
         # happen several times during one county's pass. When a detail page
         # fails, reload the listings for fresh IDs and retry once.
-        ids = {key: row["property_id"] for key, (row, _) in seen.items()}
-        last_reload = time.monotonic()
+        current = seen
+        # The initial listing is not a retry. A short run can finish entirely
+        # inside the cooldown, leaving all its failed details unchecked.
+        last_reload = None
         written = fetched = reloads = 0
         for key, (row, on_open) in seen.items():
             path = folder / f"{key}.json"
@@ -129,13 +139,17 @@ def collect(
             state_key = f"{cid}/{key}"
             if not needs_detail(stored, row, on_open, state["detail_checked"].get(state_key), today, refresh_days):
                 continue
-            detail = parse_detail(client.detail(ids[key]))
-            if detail is None and time.monotonic() - last_reload >= reload_interval:
-                _, fresh = load_rows(client, cid, include_closed)
-                ids.update({k: r["property_id"] for k, (r, _) in fresh.items()})
+            detail = matching_detail(client, current[key][0]) if key in current else None
+            if (
+                detail is None
+                and key in current
+                and (last_reload is None or time.monotonic() - last_reload >= reload_interval)
+            ):
+                _, current = load_rows(client, cid, include_closed)
                 last_reload = time.monotonic()
                 reloads += 1
-                detail = parse_detail(client.detail(ids[key]))
+                if key in current:
+                    detail = matching_detail(client, current[key][0])
             fetched += 1
             if fetched % 50 == 0:
                 log(f"  {name}: {fetched} details fetched")
@@ -145,6 +159,7 @@ def collect(
                 summary["detail_failures"].append(state_key)
                 log(f"  detail unavailable: {name} {row['sheriff_number']}")
                 continue
+            row, on_open = current[key]
             record = dict(detail)
             record.update(
                 {

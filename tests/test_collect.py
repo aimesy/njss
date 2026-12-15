@@ -2,7 +2,10 @@ import json
 from datetime import date
 from pathlib import Path
 
+import pytest
+
 from njss.collect import collect, export, slug
+from njss.parse import parse_detail, parse_listing
 
 FIXTURES = Path(__file__).parent / "fixtures"
 GLOUCESTER = [{"county_id": 19, "name": "Gloucester County, NJ"}]
@@ -13,6 +16,11 @@ class FakeClient:
         self.listing = (FIXTURES / "search_gloucester.html").read_text(encoding="utf-8")
         self.detail_html = (FIXTURES / "detail_gloucester.html").read_text(encoding="utf-8")
         self.detail_calls = 0
+        self.fixture_number = parse_detail(self.detail_html)["sheriff_number"]
+        self.numbers = {r["property_id"]: r["sheriff_number"] for r in parse_listing(self.listing)["rows"]}
+
+    def render_detail(self, property_id):
+        return self.detail_html.replace(self.fixture_number, self.numbers[property_id])
 
     def open_listing(self, county_id):
         return self.listing
@@ -22,7 +30,7 @@ class FakeClient:
 
     def detail(self, property_id):
         self.detail_calls += 1
-        return self.detail_html
+        return self.render_detail(property_id)
 
 
 class ReloadingClient(FakeClient):
@@ -43,9 +51,10 @@ class ReloadingClient(FakeClient):
         if self.detail_calls == 40 and not self.reloaded:
             self.reloaded = True
             self.listing = self.original.replace("PropertyId=21868", "PropertyId=21869")
+            self.numbers = {r["property_id"]: r["sheriff_number"] for r in parse_listing(self.listing)["rows"]}
         if self.reloaded and str(property_id).startswith("21868"):
             return "<html><body>Sales Web - Foreclosure Sales Listing</body></html>"
-        return self.detail_html
+        return self.render_detail(property_id)
 
 
 def test_reassigned_ids_mid_run_trigger_one_reload(tmp_path):
@@ -111,3 +120,41 @@ def test_export_writes_csv_and_manifest(tmp_path):
 def test_slug():
     assert slug("Cape May County, NJ") == "cape-may"
     assert slug("Gloucester County, NJ") == "gloucester"
+
+
+def test_failed_first_detail_reloads_immediately(tmp_path):
+    class ShortRun(FakeClient):
+        def detail(self, property_id):
+            if self.detail_calls == 0:
+                self.detail_calls += 1
+                return (FIXTURES / "home.html").read_text(encoding="utf-8")
+            return super().detail(property_id)
+
+    client = ShortRun()
+    summary = collect(tmp_path, GLOUCESTER, client, date(2026, 10, 12), log=lambda *_: None)
+    assert summary["detail_failures"] == []
+    assert summary["records_written"] == 139
+    assert client.detail_calls == 140
+    assert summary["counties"][GLOUCESTER[0]["name"]]["listing_reloads"] == 1
+
+
+def test_recycled_property_id_cannot_overwrite_sale(tmp_path):
+    client = FakeClient()
+    collect(tmp_path, GLOUCESTER, client, date(2026, 10, 12), log=lambda *_: None)
+    before = {p: p.read_bytes() for p in tmp_path.rglob("*.json")}
+    client.detail = lambda _: client.detail_html.replace(client.fixture_number, "wrong-sale")
+    summary = collect(tmp_path, GLOUCESTER, client, date(2026, 10, 22), reload_interval=600, log=lambda *_: None)
+    assert len(summary["detail_failures"]) == 139
+    assert summary["counties"][GLOUCESTER[0]["name"]]["listing_reloads"] == 1
+    assert all(p.read_bytes() == contents for p, contents in before.items())
+
+
+@pytest.mark.parametrize("bad_page", ["open_listing", "closed_listing"])
+def test_wrong_listing_does_not_close_sales(tmp_path, bad_page):
+    client = FakeClient()
+    collect(tmp_path, GLOUCESTER, client, date(2026, 10, 12), log=lambda *_: None)
+    before = {p: p.read_bytes() for p in tmp_path.rglob("*.json")}
+    setattr(client, bad_page, lambda *_: (FIXTURES / "home.html").read_text(encoding="utf-8"))
+    with pytest.raises(ValueError, match="sales listing"):
+        collect(tmp_path, GLOUCESTER, client, date(2026, 10, 13), log=lambda *_: None)
+    assert all(p.read_bytes() == contents for p, contents in before.items())

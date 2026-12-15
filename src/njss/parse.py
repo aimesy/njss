@@ -97,9 +97,16 @@ def parse_listing(html: str) -> dict:
     updated = LAST_UPDATED.search(banner)
     rows = []
     first = soup.select_one("a[href*='SaleDetails']")
-    if first is not None:
+    if first is None:
+        # A lost session returns the home page with HTTP 200. Treating it as
+        # an empty listing would mark every open sale in this county closed.
+        if "no search results" not in clean(soup.get_text(" ")).lower():
+            raise ValueError("Expected a CivilView sales listing or an explicit no-results message")
+    else:
         table = first.find_parent("table")
         header = [clean(c.get_text(" ")) for c in table.find("tr").find_all(["th", "td"])]
+        if not {"Sheriff #", "Address"}.issubset(header):
+            raise ValueError("Missing sheriff number or address column in CivilView sales listing")
         for tr in table.find_all("tr")[1:]:
             link = tr.select_one("a[href*='SaleDetails']")
             if link is None:
