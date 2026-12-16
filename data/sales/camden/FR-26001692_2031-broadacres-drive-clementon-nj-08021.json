@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "F541625",
-  "current_status": "Purchased",
+  "current_status": "Settled",
   "defendant": "CAROLINE S. BARBER; MR. BARBER, HUSBAND OF CAROLINE S. BARBER; JORDAN BARBER; AND UNKNOWN TENANT(S) AND/ OR OCCUPANT(S)(1-10),",
   "extracted": {},
   "fields": {
@@ -18,7 +18,7 @@
     "Parcel #": "BLOCK 13703, LOT 47",
     "Plaintiff": "GREENBRIAR COMMUNITY ASSOCIATION,",
     "Property Note": "",
-    "Sales Date": "11/4/2026",
+    "Sales Date": "12/15/2026",
     "Sheriff #": "FR-26001692"
   },
   "first_seen": "2026-10-12",
@@ -27,7 +27,7 @@
     "defendant": "CAROLINE S. BARBER; MR. BARBER, HUSBAND OF \nCAROLINE S. BARBER; JORDAN BARBER; AND \nUNKNOWN TENANT(S) AND/ OR OCCUPANT(S)(1-10),",
     "listing_status": null,
     "plaintiff": "GREENBRIAR COMMUNITY ASSOCIATION,",
-    "sale_date": "2026-11-04"
+    "sale_date": "2026-12-15"
   },
   "listing_status": null,
   "on_open_list": false,
@@ -35,7 +35,7 @@
   "parcel": "BLOCK 13703, LOT 47",
   "plaintiff": "GREENBRIAR COMMUNITY ASSOCIATION,",
   "property_note": null,
-  "sale_date": "2026-11-04",
+  "sale_date": "2026-12-15",
   "sheriff_number": "FR-26001692",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
@@ -54,6 +54,10 @@
     {
       "date": "2026-11-04",
       "status": "Purchased"
+    },
+    {
+      "date": "2026-12-15",
+      "status": "Settled"
     }
   ],
   "upset_amount": 15943.97,

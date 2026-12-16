@@ -4,7 +4,7 @@
   "county": "Cumberland County, NJ",
   "county_id": 6,
   "court_case_number": "F00357426",
-  "current_status": "Defendant Adjourned to",
+  "current_status": "Bankruptcy - Sale on Hold",
   "deed": null,
   "deed_address": "LOT 9 FKA 10 BLOCK 2306 FKA 343",
   "defendant": "JENNIFER S KEPLEY ET AL",
@@ -55,6 +55,10 @@
     {
       "date": "2026-12-16",
       "status": "Defendant Adjourned to"
+    },
+    {
+      "date": "2026-12-16",
+      "status": "Bankruptcy - Sale on Hold"
     }
   ],
   "upset_amount": 306634.72,

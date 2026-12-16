@@ -1,0 +1,49 @@
+{
+  "address": "4 ROANOKE ROAD WITH A MAILING ADDRESS OF 4 ROANOKE ROAD, CLEMENTON, NJ 08021 TOWNSHIP OF GLOUCESTER NJ",
+  "attorney": "MCCALLA, RAYMER, LEIBERT, PIERCE, LLC",
+  "attorney_phone": "732-902-5399",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F00007422",
+  "current_status": "Scheduled",
+  "defendant": "CHRISTIAN F. CAMPAGNA; MIDLAND FUNDING LLC; AND STATE OF NEW JERSEY,",
+  "extracted": {},
+  "fields": {
+    "Address": "4 ROANOKE ROAD\nWITH A MAILING ADDRESS OF 4 ROANOKE ROAD, CLEMENTON, NJ 08021\nTOWNSHIP OF GLOUCESTER NJ",
+    "Approx. Upset*": "$320,968.33",
+    "Attorney": "MCCALLA, RAYMER, LEIBERT, PIERCE, LLC",
+    "Attorney Phone": "732-902-5399",
+    "Court Case #": "F00007422",
+    "Defendant": "CHRISTIAN F. CAMPAGNA; MIDLAND FUNDING LLC; AND STATE OF NEW JERSEY,",
+    "Parcel #": "",
+    "Plaintiff": "M&T BANK,",
+    "Property Note": "",
+    "Sales Date": "2/3/2027",
+    "Sheriff #": "FR-26003092"
+  },
+  "first_seen": "2026-12-16",
+  "listing": {
+    "address": "4 ROANOKE ROAD WITH A MAILING ADDRESS OF 4 ROANOKE ROAD, CLEMENTON, NJ 08021 TOWNSHIP OF GLOUCESTER NJ",
+    "defendant": "CHRISTIAN F. CAMPAGNA; MIDLAND FUNDING LLC; AND STATE OF NEW JERSEY,",
+    "listing_status": null,
+    "plaintiff": "M&T BANK,",
+    "sale_date": "2027-02-03"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": null,
+  "plaintiff": "M&T BANK,",
+  "property_note": null,
+  "sale_date": "2027-02-03",
+  "sheriff_number": "FR-26003092",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2027-02-03",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 320968.33,
+  "upset_amount_label": "Approx. Upset*"
+}

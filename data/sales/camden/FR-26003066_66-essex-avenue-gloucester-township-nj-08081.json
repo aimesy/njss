@@ -15,10 +15,10 @@
     "Attorney Phone": "(856) 802-1000",
     "Court Case #": "F01367625",
     "Defendant": "DOMINIQUE L. MCKINNEY, ET AL.",
-    "Parcel #": "",
+    "Parcel #": "BLOCK: 16110 LOT: 10,11,& 12",
     "Plaintiff": "PENNYMAC LOAN SERVICES, LLC",
-    "Property Note": "",
-    "Sales Date": "2/3/2027",
+    "Property Note": "Gloucester Township holds a claim in the amount of $2,320.93 - 4th Quarter 2026 Taxes as of 1 1/06/2026.\nProperty Registration Fee Exists - contact HERA Property Registry at 32 1-234-5303 for details.",
+    "Sales Date": "12/15/2026",
     "Sheriff #": "FR-26003066"
   },
   "first_seen": "2026-12-15",
@@ -27,18 +27,22 @@
     "defendant": "DOMINIQUE L. MCKINNEY, ET AL.",
     "listing_status": null,
     "plaintiff": "PENNYMAC LOAN SERVICES, LLC",
-    "sale_date": "2027-02-03"
+    "sale_date": "2026-12-15"
   },
   "listing_status": null,
-  "on_open_list": true,
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Camden County, NJ)",
-  "parcel": null,
+  "parcel": "BLOCK: 16110 LOT: 10,11,& 12",
   "plaintiff": "PENNYMAC LOAN SERVICES, LLC",
-  "property_note": null,
-  "sale_date": "2027-02-03",
+  "property_note": "Gloucester Township holds a claim in the amount of $2,320.93 - 4th Quarter 2026 Taxes as of 1 1/06/2026.\nProperty Registration Fee Exists - contact HERA Property Registry at 32 1-234-5303 for details.",
+  "sale_date": "2026-12-15",
   "sheriff_number": "FR-26003066",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
+    {
+      "date": "2026-12-15",
+      "status": "Cancelled"
+    },
     {
       "date": "2027-02-03",
       "status": "Scheduled"

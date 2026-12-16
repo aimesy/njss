@@ -1,20 +1,20 @@
 {
   "counties": {
     "Atlantic County, NJ": {
-      "open": 70,
-      "records": 791
+      "open": 73,
+      "records": 794
     },
     "Bergen County, NJ": {
-      "open": 111,
-      "records": 518
+      "open": 121,
+      "records": 530
     },
     "Burlington County, NJ": {
-      "open": 60,
-      "records": 141
+      "open": 70,
+      "records": 151
     },
     "Camden County, NJ": {
-      "open": 165,
-      "records": 874
+      "open": 167,
+      "records": 877
     },
     "Cape May County, NJ": {
       "open": 33,
@@ -25,35 +25,35 @@
       "records": 273
     },
     "Essex County, NJ": {
-      "open": 171,
-      "records": 457
+      "open": 170,
+      "records": 458
     },
     "Gloucester County, NJ": {
-      "open": 171,
-      "records": 452
+      "open": 173,
+      "records": 454
     },
     "Hudson County, NJ": {
       "open": 61,
       "records": 261
     },
     "Hunterdon County, NJ": {
-      "open": 25,
-      "records": 52
+      "open": 23,
+      "records": 53
     },
     "Middlesex County, NJ": {
-      "open": 187,
-      "records": 717
+      "open": 188,
+      "records": 718
     },
     "Monmouth County, NJ": {
-      "open": 79,
-      "records": 826
+      "open": 81,
+      "records": 827
     },
     "Morris County, NJ": {
-      "open": 115,
-      "records": 178
+      "open": 116,
+      "records": 180
     },
     "Passaic County, NJ": {
-      "open": 106,
+      "open": 104,
       "records": 375
     },
     "Salem County, NJ": {
@@ -61,129 +61,129 @@
       "records": 127
     },
     "Union County, NJ": {
-      "open": 79,
+      "open": 78,
       "records": 431
     }
   },
-  "generated_at": "2026-12-15T08:55:58+00:00",
+  "generated_at": "2026-12-16T05:13:31+00:00",
   "last_run": {
     "counties": {
       "Atlantic County, NJ": {
         "county_id": 25,
-        "details_fetched": 15,
+        "details_fetched": 37,
         "listing_reloads": 0,
-        "open_listed": 71,
-        "records_written": 10,
-        "source_last_updated": "12/15/2026 3:45:00 AM",
-        "tracked": 695
+        "open_listed": 74,
+        "records_written": 5,
+        "source_last_updated": "12/16/2026 12:05:00 AM",
+        "tracked": 698
       },
       "Bergen County, NJ": {
         "county_id": 7,
-        "details_fetched": 39,
+        "details_fetched": 41,
         "listing_reloads": 0,
-        "open_listed": 111,
-        "records_written": 5,
-        "source_last_updated": "12/15/2026 3:00:00 AM",
-        "tracked": 448
+        "open_listed": 121,
+        "records_written": 16,
+        "source_last_updated": "12/16/2026 12:00:00 AM",
+        "tracked": 460
       },
       "Burlington County, NJ": {
         "county_id": 3,
-        "details_fetched": 19,
+        "details_fetched": 30,
         "listing_reloads": 0,
-        "open_listed": 60,
-        "records_written": 1,
-        "source_last_updated": "12/15/2026 3:21:00 AM",
-        "tracked": 60
+        "open_listed": 70,
+        "records_written": 13,
+        "source_last_updated": "12/15/2026 11:38:00 PM",
+        "tracked": 70
       },
       "Camden County, NJ": {
         "county_id": 1,
-        "details_fetched": 28,
+        "details_fetched": 79,
         "listing_reloads": 0,
-        "open_listed": 165,
-        "records_written": 10,
-        "source_last_updated": "12/15/2026 3:42:00 AM",
-        "tracked": 798
+        "open_listed": 167,
+        "records_written": 14,
+        "source_last_updated": "12/16/2026 12:02:00 AM",
+        "tracked": 801
       },
       "Cape May County, NJ": {
         "county_id": 52,
-        "details_fetched": 19,
+        "details_fetched": 5,
         "listing_reloads": 0,
         "open_listed": 33,
-        "records_written": 2,
-        "source_last_updated": "12/14/2026 7:00:00 PM",
+        "records_written": 0,
+        "source_last_updated": "12/15/2026 7:00:00 PM",
         "tracked": 101
       },
       "Cumberland County, NJ": {
         "county_id": 6,
-        "details_fetched": 16,
+        "details_fetched": 18,
         "listing_reloads": 0,
         "open_listed": 55,
-        "records_written": 5,
-        "source_last_updated": "12/14/2026 6:00:00 PM",
+        "records_written": 1,
+        "source_last_updated": "12/15/2026 6:00:00 PM",
         "tracked": 246
       },
       "Essex County, NJ": {
         "county_id": 2,
-        "details_fetched": 50,
+        "details_fetched": 42,
         "listing_reloads": 0,
-        "open_listed": 171,
-        "records_written": 12,
-        "source_last_updated": "12/15/2026 3:28:00 AM",
-        "tracked": 335
+        "open_listed": 170,
+        "records_written": 19,
+        "source_last_updated": "12/15/2026 11:28:00 PM",
+        "tracked": 336
       },
       "Gloucester County, NJ": {
         "county_id": 19,
-        "details_fetched": 100,
-        "listing_reloads": 1,
-        "open_listed": 171,
-        "records_written": 7,
-        "source_last_updated": "12/15/2026 2:50:00 AM",
-        "tracked": 422
+        "details_fetched": 37,
+        "listing_reloads": 0,
+        "open_listed": 173,
+        "records_written": 2,
+        "source_last_updated": "12/15/2026 11:50:00 PM",
+        "tracked": 424
       },
       "Hudson County, NJ": {
         "county_id": 10,
-        "details_fetched": 12,
+        "details_fetched": 19,
         "listing_reloads": 0,
         "open_listed": 61,
-        "records_written": 4,
-        "source_last_updated": "12/15/2026 3:00:00 AM",
-        "tracked": 249
+        "records_written": 3,
+        "source_last_updated": "12/16/2026 12:00:00 AM",
+        "tracked": 248
       },
       "Hunterdon County, NJ": {
         "county_id": 32,
-        "details_fetched": 5,
+        "details_fetched": 14,
         "listing_reloads": 0,
-        "open_listed": 25,
-        "records_written": 1,
-        "source_last_updated": "12/14/2026 4:30:00 PM",
-        "tracked": 40
+        "open_listed": 23,
+        "records_written": 6,
+        "source_last_updated": "12/16/2026 12:00:00 AM",
+        "tracked": 39
       },
       "Middlesex County, NJ": {
         "county_id": 73,
-        "details_fetched": 77,
-        "listing_reloads": 1,
-        "open_listed": 187,
-        "records_written": 9,
-        "source_last_updated": "12/15/2026 3:47:00 AM",
-        "tracked": 688
+        "details_fetched": 66,
+        "listing_reloads": 0,
+        "open_listed": 188,
+        "records_written": 10,
+        "source_last_updated": "12/16/2026 12:07:00 AM",
+        "tracked": 689
       },
       "Monmouth County, NJ": {
         "county_id": 8,
-        "details_fetched": 22,
+        "details_fetched": 24,
         "listing_reloads": 0,
-        "open_listed": 79,
-        "records_written": 3,
-        "source_last_updated": "12/14/2026 8:00:00 PM",
-        "tracked": 777
+        "open_listed": 81,
+        "records_written": 4,
+        "source_last_updated": "12/15/2026 8:00:00 PM",
+        "tracked": 778
       },
       "Morris County, NJ": {
         "county_id": 9,
-        "details_fetched": 80,
+        "details_fetched": 23,
         "listing_reloads": 0,
-        "open_listed": 115,
+        "open_listed": 116,
         "records_written": 5,
-        "source_last_updated": "12/15/2026 3:50:00 AM",
-        "tracked": 149
+        "source_last_updated": "12/16/2026 12:10:00 AM",
+        "tracked": 150
       },
       "Ocean County, NJ": {
         "county_id": 85,
@@ -196,37 +196,37 @@
       },
       "Passaic County, NJ": {
         "county_id": 17,
-        "details_fetched": 54,
+        "details_fetched": 28,
         "listing_reloads": 0,
-        "open_listed": 106,
-        "records_written": 10,
-        "source_last_updated": "12/15/2026 3:50:00 AM",
-        "tracked": 337
+        "open_listed": 104,
+        "records_written": 5,
+        "source_last_updated": "12/16/2026 12:10:00 AM",
+        "tracked": 335
       },
       "Salem County, NJ": {
         "county_id": 20,
-        "details_fetched": 16,
-        "listing_reloads": 0,
+        "details_fetched": 7,
+        "listing_reloads": 1,
         "open_listed": 22,
-        "records_written": 10,
-        "source_last_updated": "12/15/2026 3:53:00 AM",
-        "tracked": 113
+        "records_written": 6,
+        "source_last_updated": "12/16/2026 12:03:00 AM",
+        "tracked": 112
       },
       "Union County, NJ": {
         "county_id": 15,
-        "details_fetched": 47,
+        "details_fetched": 26,
         "listing_reloads": 0,
-        "open_listed": 79,
-        "records_written": 8,
-        "source_last_updated": "12/15/2026 3:54:00 AM",
-        "tracked": 388
+        "open_listed": 78,
+        "records_written": 3,
+        "source_last_updated": "12/16/2026 12:09:00 AM",
+        "tracked": 387
       }
     },
     "detail_failures": [],
-    "details_fetched": 599,
-    "records_written": 102
+    "details_fetched": 496,
+    "records_written": 112
   },
-  "open": 1510,
-  "records": 6593,
+  "open": 1535,
+  "records": 6629,
   "source": "https://salesweb.civilview.com"
 }
