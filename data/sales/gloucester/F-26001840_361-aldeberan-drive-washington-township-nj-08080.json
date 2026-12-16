@@ -1,0 +1,51 @@
+{
+  "address": "361 ALDEBERAN DRIVE WASHINGTON TOWNSHIP NJ 08080",
+  "attorney": "PLUESE, BECKER, SALTZMAN & THOMAS, LLC",
+  "county": "Gloucester County, NJ",
+  "county_id": 19,
+  "court_case_number": "F-008695-23",
+  "current_status": "Scheduled",
+  "defendant": "RICHARD A. KOEGEL, JR., et al.",
+  "description": "PROPERTY IS LOCATED IN THE TOWNSHIP OF WASHINGTON, COUNTY OF GLOUCESTER AND STATE OF NEW JERSEY.\nAPPROXIMATE DIMENSIONS: 30.07' x 134.53' x 31.24' x 145.27'\nNEAREST CROSS STREET: LIBRA LANE\nTHE PLAINTIFF'S UPSET BID PRESENTLY APPROXIMATES $121,000.00\nOCCUPANCY STATUS: UNKNOWN\nSPECIAL CHARGES: WATER HOLDS A SPECIAL CHARGE IN THE AMOUNNT OF $45.65 + INTEREST IN THE AMOUNT OF $9.75 TOTALING IN $55.40\nSPECIAL CHARGES: SEWER HOLDS A SPECIAL CHARGE IN THE AMOUNT OF $121 + INTEREST IN THE AMOUNT OF $25.85 TOTALING $146.85\n**LIEN AMOUNT IS SUBJECT TO SUBSEQUENT TAXES + INTEREST. MUST CALL THE LOCAL TAX COLLECTOR FOR THE AMOUNT (THE \"REDEMPTION SUM\") NECESSARY TO REDEEM.**",
+  "extracted": {
+    "occupancy": "UNKNOWN"
+  },
+  "fields": {
+    "Address": "361 ALDEBERAN DRIVE\nWASHINGTON TOWNSHIP NJ 08080",
+    "Approximate Judgment": "$94,855.55",
+    "Attorney": "PLUESE, BECKER, SALTZMAN & THOMAS, LLC",
+    "Court Case #": "F-008695-23",
+    "Defendant": "RICHARD A. KOEGEL, JR., et al.",
+    "Description": "PROPERTY IS LOCATED IN THE TOWNSHIP OF WASHINGTON, COUNTY OF GLOUCESTER AND STATE OF NEW JERSEY.\nAPPROXIMATE DIMENSIONS: 30.07' x 134.53' x 31.24' x 145.27'\nNEAREST CROSS STREET: LIBRA LANE\nTHE PLAINTIFF'S UPSET BID PRESENTLY APPROXIMATES $121,000.00\nOCCUPANCY STATUS: UNKNOWN\nSPECIAL CHARGES: WATER HOLDS A SPECIAL CHARGE IN THE AMOUNNT OF $45.65 + INTEREST IN THE AMOUNT OF $9.75 TOTALING IN $55.40\nSPECIAL CHARGES: SEWER HOLDS A SPECIAL CHARGE IN THE AMOUNT OF $121 + INTEREST IN THE AMOUNT OF $25.85 TOTALING $146.85\n**LIEN AMOUNT IS SUBJECT TO SUBSEQUENT TAXES + INTEREST. MUST CALL THE LOCAL TAX COLLECTOR FOR THE AMOUNT (THE \"REDEMPTION SUM\") NECESSARY TO REDEEM.**",
+    "Parcel #": "LOT:21 BLOCK:82.93",
+    "Plaintiff": "NEW JERSEY HOUSING AND MORTGAGE FINANCE AGENCY",
+    "Property Note": "",
+    "Sales Date": "3/31/2027",
+    "Sheriff #": "F-26001840"
+  },
+  "first_seen": "2026-12-16",
+  "judgment_amount": 94855.55,
+  "judgment_amount_label": "Approximate Judgment",
+  "listing": {
+    "address": "361 ALDEBERAN DRIVE WASHINGTON TOWNSHIP NJ 08080",
+    "defendant": "RICHARD A. KOEGEL, JR., et al.",
+    "listing_status": "Scheduled",
+    "plaintiff": "NEW JERSEY HOUSING AND MORTGAGE FINANCE AGENCY",
+    "sale_date": "2027-03-31"
+  },
+  "listing_status": "Scheduled",
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Gloucester County, NJ)",
+  "parcel": "LOT:21 BLOCK:82.93",
+  "plaintiff": "NEW JERSEY HOUSING AND MORTGAGE FINANCE AGENCY",
+  "property_note": null,
+  "sale_date": "2027-03-31",
+  "sheriff_number": "F-26001840",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=19",
+  "status_history": [
+    {
+      "date": "2027-03-31",
+      "status": "Scheduled"
+    }
+  ]
+}
