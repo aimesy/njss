@@ -3,7 +3,7 @@
   "attorney": "Saldutti Law Group",
   "county": "Atlantic County, NJ",
   "county_id": 25,
-  "court_case_number": "F-9800-22",
+  "court_case_number": "F-9800-22 Alias",
   "current_status": "Scheduled",
   "deed": null,
   "deed_address": null,
@@ -13,16 +13,16 @@
     "Address": "603 Linden Avenue\nPleasantville NJ 08232",
     "Approx. Judgment*": "$55,103.90",
     "Attorney": "Saldutti Law Group",
-    "Court Case #": "F-9800-22",
+    "Court Case #": "F-9800-22 Alias",
     "Deed": "",
     "Deed Address": "",
     "Defendant": "Richard E.L. Norris",
     "Plaintiff": "Jersey Shore Federal Credit Union",
-    "Priors": "NONE",
-    "Property Note": "",
-    "Sales Date": "10/27/2025",
+    "Priors": "City of Pleasantville $28,877.16",
+    "Property Note": "Occupancy Status: Owner Occupied",
+    "Sales Date": "1/28/2027",
     "Sheriff #": "F-23001616",
-    "Upset Amount": ""
+    "Upset Amount": "$55,100.00"
   },
   "first_seen": "2026-10-12",
   "judgment_amount": 55103.9,
@@ -32,55 +32,23 @@
     "defendant": "Richard E.L. Norris...",
     "listing_status": null,
     "plaintiff": "Jersey Shore Federal...",
-    "sale_date": "2025-10-27"
+    "sale_date": "2027-01-28"
   },
   "listing_status": null,
-  "on_open_list": false,
+  "on_open_list": true,
   "page_title": "Sales Listing Detail (Atlantic County, NJ)",
   "plaintiff": "Jersey Shore Federal Credit Union",
-  "priors": "NONE",
-  "property_note": null,
-  "sale_date": "2025-10-27",
+  "priors": "City of Pleasantville $28,877.16",
+  "property_note": "Occupancy Status: Owner Occupied",
+  "sale_date": "2027-01-28",
   "sheriff_number": "F-23001616",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=25",
   "status_history": [
     {
-      "date": "2025-10-27",
-      "status": "Cancelled/Outdated"
-    },
-    {
-      "date": "2025-10-09",
-      "status": "Indefinite Bankruptcy"
-    },
-    {
-      "date": "2025-10-09",
-      "status": "Defendant Adjourned to"
-    },
-    {
-      "date": "2025-09-11",
-      "status": "Plaintiff Adjourned to"
-    },
-    {
-      "date": "2025-08-14",
-      "status": "Plaintiff Adjourned to"
-    },
-    {
-      "date": "2025-07-17",
-      "status": "Rescheduled Post Bankruptcy to"
-    },
-    {
-      "date": "2024-02-22",
-      "status": "Indefinite Bankruptcy"
-    },
-    {
-      "date": "2024-02-22",
-      "status": "Defendant Adjourned to"
-    },
-    {
-      "date": "2024-01-25",
+      "date": "2027-01-28",
       "status": "Scheduled"
     }
   ],
-  "upset_amount": null,
+  "upset_amount": 55100.0,
   "upset_amount_label": "Upset Amount"
 }

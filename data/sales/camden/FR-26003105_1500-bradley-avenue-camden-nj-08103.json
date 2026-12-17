@@ -1,0 +1,49 @@
+{
+  "address": "1500 BRADLEY AVENUE CAMDEN NJ 08103",
+  "attorney": "MCCALLA, RAYMER, LEIBERT, PIERCE, LLC",
+  "attorney_phone": "732-902-5399",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F00054026",
+  "current_status": "Scheduled",
+  "defendant": "LEMIAL ARTHUR COX, ET AL.,",
+  "extracted": {},
+  "fields": {
+    "Address": "1500 BRADLEY AVENUE\nCAMDEN NJ 08103",
+    "Approx. Upset*": "$187,504.35",
+    "Attorney": "MCCALLA, RAYMER, LEIBERT, PIERCE, LLC",
+    "Attorney Phone": "732-902-5399",
+    "Court Case #": "F00054026",
+    "Defendant": "LEMIAL ARTHUR COX, ET AL.,",
+    "Parcel #": "Lot 37, Block 1280 FKA 873",
+    "Plaintiff": "FREEDOM MORTGAGE CORPORATION,",
+    "Property Note": "CCMUA - 10/01/2026 - 12/31/2026 $119.50 OPEN PLUS\nPENALTY $358.50 OPEN PLUS PENALTY; OWED IN ARREARS\nWater - AS OF THE DATE OF THIS SEARCH THE STATUS OF ACCOUNT 77-0709290-9 IS $786.33 OPEN",
+    "Sales Date": "2/3/2027",
+    "Sheriff #": "FR-26003105"
+  },
+  "first_seen": "2026-12-17",
+  "listing": {
+    "address": "1500 BRADLEY AVENUE CAMDEN NJ 08103",
+    "defendant": "LEMIAL ARTHUR COX, ET AL.,",
+    "listing_status": null,
+    "plaintiff": "FREEDOM MORTGAGE CORPORATION,",
+    "sale_date": "2027-02-03"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": "Lot 37, Block 1280 FKA 873",
+  "plaintiff": "FREEDOM MORTGAGE CORPORATION,",
+  "property_note": "CCMUA - 10/01/2026 - 12/31/2026 $119.50 OPEN PLUS\nPENALTY $358.50 OPEN PLUS PENALTY; OWED IN ARREARS\nWater - AS OF THE DATE OF THIS SEARCH THE STATUS OF ACCOUNT 77-0709290-9 IS $786.33 OPEN",
+  "sale_date": "2027-02-03",
+  "sheriff_number": "FR-26003105",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2027-02-03",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 187504.35,
+  "upset_amount_label": "Approx. Upset*"
+}
