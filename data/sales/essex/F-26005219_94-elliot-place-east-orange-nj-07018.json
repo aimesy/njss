@@ -5,7 +5,7 @@
   "county": "Essex County, NJ",
   "county_id": 2,
   "court_case_number": "F00695825",
-  "current_status": "Scheduled",
+  "current_status": "Cancelled",
   "defendant": "JOANNE E. EDWARDS, HER UNKNOWN HEIRS, DEVISEES AND PERSONAL REPRESENTATIVES; ET AL.",
   "description": "LOT: 1.04 FKA 1 D BLOCK: 762\nAPPROXIMATE DIMENSIONS: 100.00 X 50.00 FEET\nNEAREST CROSS STREET: HARRISON STREET\nUPSET PRICE: $299,469.65; OCCUPANCY STATUS: OCCUPIED.\nSUBJECT TO: TAXES - DUE 11/1/2026 $3,274.84 OPEN GRACE PERIO EXTENDED TO 12/7/2026\nWATER - ACCT: 11975 0 TO: 11/19/2026 $919.19 OPEN PLUS PENALTY\nLIEN - CERT NO. 26000223 $367.04 3RD PARTY WATER\n**TO THE BEST OF THIS FIRM'S KNOWLEDGE, THE PROPERTY IS NOT AN AFFORDABLE UNIT SUBJECT TO THE FAIR HOUSING ACT.**",
   "extracted": {
@@ -24,7 +24,7 @@
     "Description": "LOT: 1.04 FKA 1 D BLOCK: 762\nAPPROXIMATE DIMENSIONS: 100.00 X 50.00 FEET\nNEAREST CROSS STREET: HARRISON STREET\nUPSET PRICE: $299,469.65; OCCUPANCY STATUS: OCCUPIED.\nSUBJECT TO: TAXES - DUE 11/1/2026 $3,274.84 OPEN GRACE PERIO EXTENDED TO 12/7/2026\nWATER - ACCT: 11975 0 TO: 11/19/2026 $919.19 OPEN PLUS PENALTY\nLIEN - CERT NO. 26000223 $367.04 3RD PARTY WATER\n**TO THE BEST OF THIS FIRM'S KNOWLEDGE, THE PROPERTY IS NOT AN AFFORDABLE UNIT SUBJECT TO THE FAIR HOUSING ACT.**",
     "Parcel #": "",
     "Plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
-    "Property Note": "",
+    "Property Note": "Posted,posting on white single family mullti level home with orange trimmings and orange shutters.",
     "Sales Date": "1/19/2027",
     "Sheriff #": "F-26005219"
   },
@@ -41,7 +41,7 @@
   "page_title": "Sales Listing Detail (Essex County, NJ)",
   "parcel": null,
   "plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
-  "property_note": null,
+  "property_note": "Posted,posting on white single family mullti level home with orange trimmings and orange shutters.",
   "sale_date": "2027-01-19",
   "sheriff_number": "F-26005219",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=2",
@@ -49,6 +49,10 @@
     {
       "date": "2027-01-19",
       "status": "Scheduled"
+    },
+    {
+      "date": "2027-01-19",
+      "status": "Cancelled"
     }
   ],
   "upset_amount": 266178.05,

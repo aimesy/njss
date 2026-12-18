@@ -1,0 +1,53 @@
+{
+  "address": "110 DUTCH ROAD MARLTON (EVESHAM TWP) NJ 08053",
+  "attorney": "PLUESE, BECKER, SALTZMAN & THOMAS, LLC",
+  "attorney_phone": "856-813-1700",
+  "county": "Burlington County, NJ",
+  "county_id": 3,
+  "court_case_number": "F-007341-25",
+  "current_status": "Scheduled for",
+  "defendant": "TAMARA J. MILLAWAY; WILLIAM J. MILLAWAY",
+  "description": "APPROXIMATE GOOD FAITH ESTIMATE OF UPSET PRICE: $210,000.00",
+  "extracted": {
+    "upset_amount": 210000.0
+  },
+  "fields": {
+    "Address": "110 DUTCH ROAD\nMARLTON (EVESHAM TWP) NJ 08053",
+    "Approx. Judgment": "$194,385.55",
+    "Attorney": "PLUESE, BECKER, SALTZMAN & THOMAS, LLC",
+    "Attorney Phone": "856-813-1700",
+    "Court Case #": "F-007341-25",
+    "Defendant": "TAMARA J. MILLAWAY; WILLIAM J. MILLAWAY",
+    "Description": "APPROXIMATE GOOD FAITH ESTIMATE OF UPSET PRICE: $210,000.00",
+    "Parcel #": "",
+    "Plaintiff": "AMERISAVE MORTGAGE CORPORATION",
+    "Property Note": "",
+    "Sales Date": "2/11/2027",
+    "Sheriff #": "26002527"
+  },
+  "first_seen": "2026-12-18",
+  "judgment_amount": 194385.55,
+  "judgment_amount_label": "Approx. Judgment",
+  "listing": {
+    "address": "110 DUTCH ROAD MARLTON (EVESHAM TWP) NJ 08053",
+    "defendant": "TAMARA J. MILLAWAY; WILLIAM J. MILLAWAY",
+    "listing_status": null,
+    "plaintiff": "AMERISAVE MORTGAGE CORPORATION",
+    "sale_date": "2027-02-11"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Burlington County, NJ)",
+  "parcel": null,
+  "plaintiff": "AMERISAVE MORTGAGE CORPORATION",
+  "property_note": null,
+  "sale_date": "2027-02-11",
+  "sheriff_number": "26002527",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=3",
+  "status_history": [
+    {
+      "date": "2027-02-11",
+      "status": "Scheduled for"
+    }
+  ]
+}

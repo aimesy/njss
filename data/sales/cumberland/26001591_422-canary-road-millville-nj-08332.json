@@ -1,0 +1,54 @@
+{
+  "address": "422 CANARY ROAD MILLVILLE NJ 08332",
+  "attorney": "ROBERTSON ANSCHUTZ SCHNEID CRANE & PARTNERS PLLC FKA RAS CITRON LLC",
+  "county": "Cumberland County, NJ",
+  "county_id": 6,
+  "court_case_number": "F00360025",
+  "current_status": "Scheduled",
+  "deed": null,
+  "deed_address": "LOT 10848 AKA 1048, 1049, 10850, 10851, 10852, 10853 FKA 10830-10833 BLOCK 126",
+  "defendant": "EDWARD H MEEHAN, III ET AL",
+  "extracted": {},
+  "fields": {
+    "Address": "422 CANARY ROAD\nMILLVILLE NJ 08332",
+    "Approx. Judgment*": "$118,688.40",
+    "Attorney": "ROBERTSON ANSCHUTZ SCHNEID CRANE & PARTNERS PLLC FKA RAS CITRON LLC",
+    "Court Case #": "F00360025",
+    "Deed": "",
+    "Deed Address": "LOT 10848 AKA 1048, 1049, 10850, 10851, 10852, 10853 FKA 10830-10833 BLOCK 126",
+    "Defendant": "EDWARD H MEEHAN, III ET AL",
+    "Plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY AS TRUSTEE FOR HSI ASSET SECURITIZATION CORPORATION TRUST 2006-OPT2 MORTGAGE-PASS-THROUGH CERTIFICATES SERIES 2006-OPT2",
+    "Priors": "",
+    "Property Note": "",
+    "Sales Date": "2/10/2027",
+    "Sheriff #": "26001591",
+    "Upset Amount": "$129,900.00"
+  },
+  "first_seen": "2026-12-18",
+  "judgment_amount": 118688.4,
+  "judgment_amount_label": "Approx. Judgment*",
+  "listing": {
+    "address": "422 CANARY ROAD MILLVILLE NJ 08332",
+    "defendant": "EDWARD H MEEHAN, III ET AL",
+    "listing_status": null,
+    "plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY AS TRUSTEE FOR HSI ASSET SECURITIZATION CORPORATION TRUST 2006-OPT2 MORTGAGE-PASS-THROUGH CERTIFICATES SERIES 2006-OPT2",
+    "sale_date": "2027-02-10"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Cumberland County, NJ)",
+  "plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY AS TRUSTEE FOR HSI ASSET SECURITIZATION CORPORATION TRUST 2006-OPT2 MORTGAGE-PASS-THROUGH CERTIFICATES SERIES 2006-OPT2",
+  "priors": null,
+  "property_note": null,
+  "sale_date": "2027-02-10",
+  "sheriff_number": "26001591",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=6",
+  "status_history": [
+    {
+      "date": "2027-02-10",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 129900.0,
+  "upset_amount_label": "Upset Amount"
+}
