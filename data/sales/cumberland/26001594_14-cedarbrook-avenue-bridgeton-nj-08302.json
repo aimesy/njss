@@ -1,0 +1,54 @@
+{
+  "address": "14 CEDARBROOK AVENUE BRIDGETON NJ 08302",
+  "attorney": "KML LAW GROUP, P.C.",
+  "county": "Cumberland County, NJ",
+  "county_id": 6,
+  "court_case_number": "F00523326",
+  "current_status": "Scheduled",
+  "deed": null,
+  "deed_address": "LOT 9 BLOCK 30",
+  "defendant": "PATRICIA M BORGESE ET AL",
+  "extracted": {},
+  "fields": {
+    "Address": "14 CEDARBROOK AVENUE\nBRIDGETON NJ 08302",
+    "Approx. Judgment*": "$97,504.25",
+    "Attorney": "KML LAW GROUP, P.C.",
+    "Court Case #": "F00523326",
+    "Deed": "",
+    "Deed Address": "LOT 9 BLOCK 30",
+    "Defendant": "PATRICIA M BORGESE ET AL",
+    "Plaintiff": "CITIGROUP MORTGAGE LOAN TRUST 2025-RP2",
+    "Priors": "",
+    "Property Note": "",
+    "Sales Date": "2/10/2027",
+    "Sheriff #": "26001594",
+    "Upset Amount": "$107,229.95"
+  },
+  "first_seen": "2026-12-19",
+  "judgment_amount": 97504.25,
+  "judgment_amount_label": "Approx. Judgment*",
+  "listing": {
+    "address": "14 CEDARBROOK AVENUE BRIDGETON NJ 08302",
+    "defendant": "PATRICIA M BORGESE ET AL",
+    "listing_status": null,
+    "plaintiff": "CITIGROUP MORTGAGE LOAN TRUST 2025-RP2",
+    "sale_date": "2027-02-10"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Cumberland County, NJ)",
+  "plaintiff": "CITIGROUP MORTGAGE LOAN TRUST 2025-RP2",
+  "priors": null,
+  "property_note": null,
+  "sale_date": "2027-02-10",
+  "sheriff_number": "26001594",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=6",
+  "status_history": [
+    {
+      "date": "2027-02-10",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 107229.95,
+  "upset_amount_label": "Upset Amount"
+}

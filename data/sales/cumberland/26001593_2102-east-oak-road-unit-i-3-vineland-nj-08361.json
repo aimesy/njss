@@ -1,0 +1,54 @@
+{
+  "address": "2102 EAST OAK ROAD UNIT I-3 VINELAND NJ 08361",
+  "attorney": "KML LAW GROUP, P.C.",
+  "county": "Cumberland County, NJ",
+  "county_id": 6,
+  "court_case_number": "F00576825",
+  "current_status": "Scheduled",
+  "deed": null,
+  "deed_address": "LOT 4451 QUAL C0051 BLOCK 1909",
+  "defendant": "STEPHANIE SEASE ET AL",
+  "extracted": {},
+  "fields": {
+    "Address": "2102 EAST OAK ROAD UNIT I-3\nVINELAND NJ 08361",
+    "Approx. Judgment*": "$231,425.04",
+    "Attorney": "KML LAW GROUP, P.C.",
+    "Court Case #": "F00576825",
+    "Deed": "",
+    "Deed Address": "LOT 4451 QUAL C0051 BLOCK 1909",
+    "Defendant": "STEPHANIE SEASE ET AL",
+    "Plaintiff": "LAKEVIEW LOAN SERVICING LLC",
+    "Priors": "",
+    "Property Note": "",
+    "Sales Date": "2/10/2027",
+    "Sheriff #": "26001593",
+    "Upset Amount": "$250,050.52"
+  },
+  "first_seen": "2026-12-19",
+  "judgment_amount": 231425.04,
+  "judgment_amount_label": "Approx. Judgment*",
+  "listing": {
+    "address": "2102 EAST OAK ROAD UNIT I-3 VINELAND NJ 08361",
+    "defendant": "STEPHANIE SEASE ET AL",
+    "listing_status": null,
+    "plaintiff": "LAKEVIEW LOAN SERVICING LLC",
+    "sale_date": "2027-02-10"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Cumberland County, NJ)",
+  "plaintiff": "LAKEVIEW LOAN SERVICING LLC",
+  "priors": null,
+  "property_note": null,
+  "sale_date": "2027-02-10",
+  "sheriff_number": "26001593",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=6",
+  "status_history": [
+    {
+      "date": "2027-02-10",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 250050.52,
+  "upset_amount_label": "Upset Amount"
+}
