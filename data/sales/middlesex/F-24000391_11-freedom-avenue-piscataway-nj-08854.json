@@ -2,7 +2,7 @@
   "address": "11 FREEDOM AVENUE PISCATAWAY NJ 08854",
   "attorney": "ROBERTSON, ANSCHUTZ, SCHNEID, CRANE & PARTNERS, PLLC",
   "attorney_file_number": null,
-  "attorney_phone": "(856) 457-4177",
+  "attorney_phone": "(973) 575-0707",
   "county": "Middlesex County, NJ",
   "county_id": 73,
   "court_case_number": "F01407423",
@@ -14,7 +14,7 @@
     "Approx. Judgment*": "$401,688.12",
     "Attorney": "ROBERTSON, ANSCHUTZ, SCHNEID, CRANE & PARTNERS, PLLC",
     "Attorney File #": "",
-    "Attorney Phone": "(856) 457-4177",
+    "Attorney Phone": "(973) 575-0707",
     "Court Case #": "F01407423",
     "Defendant": "JOSE V. BARRERA, ET ALS.",
     "Description": "",
@@ -22,8 +22,8 @@
     "Parcel #": "LOT 26.03 BLOCK 8801 FKA 710",
     "Plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY, AS TRUSTEE FOR ARGENT SECURITIES INC., ASSET BACKED PASS-THROUGH CERTIFICATES, SERIES 2006-W4",
     "Property Address": "11 FREEDOM AVENUE\nPISCATAWAY NJ 08854",
-    "Property Note": "",
-    "Sale Date": "10/1/2025",
+    "Property Note": "The property to be sold is located in the Township of PISCATAWAY in the County of MIDDLESEX and State of New Jersey.\nCommonly known as 11 FREEDOM AVE. PISCATAWAY, NJ 08854.\nTax LOT 26.03 BLOCK 8801 F/K/A 710\nDimensions of Lot: 101 feet wide by 142 feet long.\nNearest Cross Street: Justice Street\nEstimated upset bid amount: $497,000.00 plus any additional sums as ordered by the court.\nOccupancy Status: Owner Occupied.\nTHE SHERIFF HEREBY RESERVES THE RIGHT TO ADJOURN THIS SALE WITHOUT FURTHER NOTICE THROUGH PUBLICATION.\n2027 Qtr. 1 Due: 02/01/2027 $2,652.14 OPEN\n2027 Qtr. 2 Due: 05/01/2027 $2,652.13 OPEN\nSewer: Piscataway Sewer Dept. 455 Hoes Lane Piscataway, NJ 08854 732-562-2331\nAcct: 10277000 0 07/01/2026 - 12/31/2026 $180.00 OPEN PLUS PENALTY $180.00 OPEN PLUS PENALTY.",
+    "Sale Date": "3/3/2027",
     "Sheriff #": "F-24000391"
   },
   "first_seen": "2026-10-12",
@@ -32,20 +32,28 @@
   "listing": {
     "address": "11 FREEDOM AVENUE PISCATAWAY NJ 08854",
     "defendant": "JOSE V. BARRERA, ET ALS.",
-    "listing_status": "Bankruptcy",
+    "listing_status": "Scheduled - Foreclosure",
     "plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY, AS TRUSTEE FOR ARGENT SECURITIES INC., ASSET BACKED PASS-THROUGH CERTIFICATES, SERIES 2006-W4",
-    "sale_date": "2025-10-01"
+    "sale_date": "2027-03-03"
   },
-  "listing_status": "Bankruptcy",
-  "on_open_list": false,
+  "listing_status": "Scheduled - Foreclosure",
+  "on_open_list": true,
   "page_title": "Sales Listing Detail (Middlesex County, NJ)",
   "parcel": "LOT 26.03 BLOCK 8801 FKA 710",
   "plaintiff": "DEUTSCHE BANK NATIONAL TRUST COMPANY, AS TRUSTEE FOR ARGENT SECURITIES INC., ASSET BACKED PASS-THROUGH CERTIFICATES, SERIES 2006-W4",
-  "property_note": null,
-  "sale_date": "2025-10-01",
+  "property_note": "The property to be sold is located in the Township of PISCATAWAY in the County of MIDDLESEX and State of New Jersey.\nCommonly known as 11 FREEDOM AVE. PISCATAWAY, NJ 08854.\nTax LOT 26.03 BLOCK 8801 F/K/A 710\nDimensions of Lot: 101 feet wide by 142 feet long.\nNearest Cross Street: Justice Street\nEstimated upset bid amount: $497,000.00 plus any additional sums as ordered by the court.\nOccupancy Status: Owner Occupied.\nTHE SHERIFF HEREBY RESERVES THE RIGHT TO ADJOURN THIS SALE WITHOUT FURTHER NOTICE THROUGH PUBLICATION.\n2027 Qtr. 1 Due: 02/01/2027 $2,652.14 OPEN\n2027 Qtr. 2 Due: 05/01/2027 $2,652.13 OPEN\nSewer: Piscataway Sewer Dept. 455 Hoes Lane Piscataway, NJ 08854 732-562-2331\nAcct: 10277000 0 07/01/2026 - 12/31/2026 $180.00 OPEN PLUS PENALTY $180.00 OPEN PLUS PENALTY.",
+  "sale_date": "2027-03-03",
   "sheriff_number": "F-24000391",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=73",
   "status_history": [
+    {
+      "date": "2027-03-03",
+      "status": "Scheduled - Foreclosure"
+    },
+    {
+      "date": "2026-12-21",
+      "status": "Bankruptcy Dismissed"
+    },
     {
       "date": "2025-10-01",
       "status": "Bankruptcy"

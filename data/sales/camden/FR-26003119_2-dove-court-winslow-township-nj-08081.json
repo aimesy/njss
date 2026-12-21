@@ -1,0 +1,49 @@
+{
+  "address": "2 DOVE COURT WINSLOW TOWNSHIP NJ 08081",
+  "attorney": "GROSS POLOWY, LLC",
+  "attorney_phone": "716-204-1700",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F00691224",
+  "current_status": "Scheduled",
+  "defendant": "RODNEY PETERS; MELISSA PETERS; UNITED STATES OF AMERICA; STATE OF NEW JERSEY; ROBERT GAUDIOSI; PROPOERTY LIABILITY INSURANCE GUARANTY ASSOCIATION ASSIGNEE OF PUBLIC SERVICE ELECTRIC AND GAS",
+  "extracted": {},
+  "fields": {
+    "Address": "2 DOVE COURT\nWINSLOW TOWNSHIP NJ 08081",
+    "Approx. Upset*": "$209,819.14",
+    "Attorney": "GROSS POLOWY, LLC",
+    "Attorney Phone": "716-204-1700",
+    "Court Case #": "F00691224",
+    "Defendant": "RODNEY PETERS; MELISSA PETERS; UNITED STATES OF AMERICA; STATE OF NEW JERSEY; ROBERT GAUDIOSI; PROPOERTY LIABILITY INSURANCE GUARANTY ASSOCIATION ASSIGNEE OF PUBLIC SERVICE ELECTRIC AND GAS",
+    "Parcel #": "Block 5217 Lot 44 Township of Winslow; County of Camden",
+    "Plaintiff": "FREEDOM MORTGAGE CORPORATION",
+    "Property Note": "Taxes due and owing in approximate amount of $5700.36 as of 11/5/26\nSale may be subject to subsequent taxes, liens, utilities and interest since 11/5/26\nWater/Sewer is due and owing in the approximate arnount of $1224.41 as of 11/5/26",
+    "Sales Date": "2/17/2027",
+    "Sheriff #": "FR-26003119"
+  },
+  "first_seen": "2026-12-21",
+  "listing": {
+    "address": "2 DOVE COURT WINSLOW TOWNSHIP NJ 08081",
+    "defendant": "RODNEY PETERS; MELISSA PETERS; UNITED STATES OF AMERICA; STATE OF NEW JERSEY; ROBERT GAUDIOSI; PROPOERTY LIABILITY INSURANCE GUARANTY ASSOCIATION ASSIGNEE OF PUBLIC SERVICE ELECTRIC AND GAS",
+    "listing_status": null,
+    "plaintiff": "FREEDOM MORTGAGE CORPORATION",
+    "sale_date": "2027-02-17"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": "Block 5217 Lot 44 Township of Winslow; County of Camden",
+  "plaintiff": "FREEDOM MORTGAGE CORPORATION",
+  "property_note": "Taxes due and owing in approximate amount of $5700.36 as of 11/5/26\nSale may be subject to subsequent taxes, liens, utilities and interest since 11/5/26\nWater/Sewer is due and owing in the approximate arnount of $1224.41 as of 11/5/26",
+  "sale_date": "2027-02-17",
+  "sheriff_number": "FR-26003119",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2027-02-17",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 209819.14,
+  "upset_amount_label": "Approx. Upset*"
+}

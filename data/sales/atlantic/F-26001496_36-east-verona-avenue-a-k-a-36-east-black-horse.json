@@ -1,0 +1,54 @@
+{
+  "address": "36 East Verona Avenue a/k/a 36 East Black Horse Pike Pleasantville NJ 08232",
+  "attorney": "Windels, Marx, Lane & Mittendorf",
+  "county": "Atlantic County, NJ",
+  "county_id": 25,
+  "court_case_number": "SWC-F-001823",
+  "current_status": "Scheduled",
+  "deed": null,
+  "deed_address": null,
+  "defendant": "Thomas Vincent; Our Lady of Lourdes Medical Center, now known as Virtua Our Lady of Lourdes Hospital, Inc.; and the State of New Jersey,",
+  "extracted": {},
+  "fields": {
+    "Address": "36 East Verona Avenue\na/k/a 36 East Black Horse Pike\nPleasantville NJ 08232",
+    "Approx. Judgment*": "$193,603.55",
+    "Attorney": "Windels, Marx, Lane & Mittendorf",
+    "Court Case #": "SWC-F-001823",
+    "Deed": "",
+    "Deed Address": "",
+    "Defendant": "Thomas Vincent; Our Lady of Lourdes Medical Center, now known as Virtua Our Lady of Lourdes Hospital, Inc.; and the State of New Jersey,",
+    "Plaintiff": "Northeast Bank",
+    "Priors": "No Prior",
+    "Property Note": "Occupancy Status: Unknown",
+    "Sales Date": "1/28/2027",
+    "Sheriff #": "F-26001496",
+    "Upset Amount": "$234,383.42"
+  },
+  "first_seen": "2026-12-21",
+  "judgment_amount": 193603.55,
+  "judgment_amount_label": "Approx. Judgment*",
+  "listing": {
+    "address": "36 East Verona Avenue a/k/a 36 East Black Horse Pike Pleasantville NJ 08232",
+    "defendant": "Thomas Vincent; Our ...",
+    "listing_status": null,
+    "plaintiff": "Northeast Bank...",
+    "sale_date": "2027-01-28"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Atlantic County, NJ)",
+  "plaintiff": "Northeast Bank",
+  "priors": "No Prior",
+  "property_note": "Occupancy Status: Unknown",
+  "sale_date": "2027-01-28",
+  "sheriff_number": "F-26001496",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=25",
+  "status_history": [
+    {
+      "date": "2027-01-28",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 234383.42,
+  "upset_amount_label": "Upset Amount"
+}
