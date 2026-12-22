@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "F00173626",
-  "current_status": "Scheduled",
+  "current_status": "Plaintiff Adjournment",
   "defendant": "DANIELLE GREEN; MR. GREEN, HUSBAND OF DANIELLE GREEN; MIDLAND FUNDING LLC,",
   "extracted": {},
   "fields": {
@@ -18,7 +18,7 @@
     "Parcel #": "TAX LOT #8 BLOCK #61",
     "Plaintiff": "NEWREZ LLC D/B/A SHELLPOINT MORTGAGE SERVICING,",
     "Property Note": "*Also subject to subsequent taxes, water and sewer plus interest through date of payoff.",
-    "Sales Date": "1/6/2027",
+    "Sales Date": "2/3/2027",
     "Sheriff #": "FR-26002820"
   },
   "first_seen": "2026-11-10",
@@ -27,7 +27,7 @@
     "defendant": "DANIELLE GREEN; MR. GREEN, HUSBAND OF DANIELLE GREEN; MIDLAND FUNDING LLC,",
     "listing_status": null,
     "plaintiff": "NEWREZ LLC D/B/A SHELLPOINT MORTGAGE SERVICING,",
-    "sale_date": "2027-01-06"
+    "sale_date": "2027-02-03"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -35,13 +35,17 @@
   "parcel": "TAX LOT #8 BLOCK #61",
   "plaintiff": "NEWREZ LLC D/B/A SHELLPOINT MORTGAGE SERVICING,",
   "property_note": "*Also subject to subsequent taxes, water and sewer plus interest through date of payoff.",
-  "sale_date": "2027-01-06",
+  "sale_date": "2027-02-03",
   "sheriff_number": "FR-26002820",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
     {
       "date": "2027-01-06",
       "status": "Scheduled"
+    },
+    {
+      "date": "2027-02-03",
+      "status": "Plaintiff Adjournment"
     }
   ],
   "upset_amount": 122151.62,

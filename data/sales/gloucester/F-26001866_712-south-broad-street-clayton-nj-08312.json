@@ -1,0 +1,52 @@
+{
+  "address": "712 SOUTH BROAD STREET CLAYTON NJ 08312",
+  "attorney": "FRIEDMAN VARTOLO LLP",
+  "county": "Gloucester County, NJ",
+  "county_id": 19,
+  "court_case_number": "F-009724-25",
+  "current_status": "Scheduled",
+  "defendant": "RODNEY WILLIAMS, et al",
+  "description": "PROPERTY IS LOCATED IN THE BOROUGH OF CLAYTON, COUNTY OF GLOUCESTER AND STATE OF NEW JERSEY.\nDIMENSIONS (APPROX.): 115.16 x 141.85 x 39.52 x 120\nNEAREST CROSS STREET: KINDLE CT.\nTAX CERTIFICATE\nRECORDED: NOVEMBER 21, 2023\nAMOUNT: $1,202.69\nBOOK: 18190\nPAGE: 207\nGOOD FAITH ESTIMATED UPSET PRICE: $603,923.31\nOCCUPANCY STATUS: OWNER OCCUPIED",
+  "extracted": {
+    "occupancy": "OWNER OCCUPIED",
+    "upset_amount": 603923.31
+  },
+  "fields": {
+    "Address": "712 SOUTH BROAD STREET\nCLAYTON NJ 08312",
+    "Approximate Judgment": "$562,885.96",
+    "Attorney": "FRIEDMAN VARTOLO LLP",
+    "Court Case #": "F-009724-25",
+    "Defendant": "RODNEY WILLIAMS, et al",
+    "Description": "PROPERTY IS LOCATED IN THE BOROUGH OF CLAYTON, COUNTY OF GLOUCESTER AND STATE OF NEW JERSEY.\nDIMENSIONS (APPROX.): 115.16 x 141.85 x 39.52 x 120\nNEAREST CROSS STREET: KINDLE CT.\nTAX CERTIFICATE\nRECORDED: NOVEMBER 21, 2023\nAMOUNT: $1,202.69\nBOOK: 18190\nPAGE: 207\nGOOD FAITH ESTIMATED UPSET PRICE: $603,923.31\nOCCUPANCY STATUS: OWNER OCCUPIED",
+    "Parcel #": "LOT 3.01 BLOCK 101",
+    "Plaintiff": "ELIZON MASTER PARTICIPATION",
+    "Property Note": "",
+    "Sales Date": "3/31/2027",
+    "Sheriff #": "F-26001866"
+  },
+  "first_seen": "2026-12-22",
+  "judgment_amount": 562885.96,
+  "judgment_amount_label": "Approximate Judgment",
+  "listing": {
+    "address": "712 SOUTH BROAD STREET CLAYTON NJ 08312",
+    "defendant": "RODNEY WILLIAMS, et al",
+    "listing_status": "Scheduled",
+    "plaintiff": "ELIZON MASTER PARTICIPATION",
+    "sale_date": "2027-03-31"
+  },
+  "listing_status": "Scheduled",
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Gloucester County, NJ)",
+  "parcel": "LOT 3.01 BLOCK 101",
+  "plaintiff": "ELIZON MASTER PARTICIPATION",
+  "property_note": null,
+  "sale_date": "2027-03-31",
+  "sheriff_number": "F-26001866",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=19",
+  "status_history": [
+    {
+      "date": "2027-03-31",
+      "status": "Scheduled"
+    }
+  ]
+}

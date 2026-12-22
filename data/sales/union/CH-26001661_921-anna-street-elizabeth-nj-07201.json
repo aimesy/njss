@@ -4,7 +4,7 @@
   "county": "Union County, NJ",
   "county_id": 15,
   "court_case_number": "F00358025",
-  "current_status": "Scheduled",
+  "current_status": "Defendant Adjournment",
   "defendant": "JUAN ANTONIO VELEZ, MRS. JUAN ANTONIO VELEZ, WIFE OF JUAN ANTONIO VELEZ, HANOVER INSURANCE COMPANY, ASSIGNEE HERMAN MERCADO, MELINDA GONZALEZ, STATE OF NEW JERSEY AND UNITED STATES OF AMERICA",
   "description": null,
   "extracted": {},
@@ -18,7 +18,7 @@
     "Parcel #": "LOT 29.01 FKA 189A, BLOCK 563 FKA 8",
     "Plaintiff": "M&T BANK",
     "Property Note": "",
-    "Sales Date": "1/20/2027",
+    "Sales Date": "3/17/2027",
     "Sheriff #": "CH-26001661"
   },
   "first_seen": "2026-10-12",
@@ -27,7 +27,7 @@
     "defendant": "JUAN ANTONIO VELEZ, MRS. JUAN ANTONIO VELEZ, WIFE OF JUAN ANTONIO VELEZ, HANOVER INSURANCE COMPANY, ASSIGNEE HERMAN MERCADO, MELINDA GONZALEZ, STATE OF NEW JERSEY AND UNITED STATES OF AMERICA",
     "listing_status": null,
     "plaintiff": "M&T BANK",
-    "sale_date": "2027-01-20"
+    "sale_date": "2027-03-17"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -35,7 +35,7 @@
   "parcel": "LOT 29.01 FKA 189A, BLOCK 563 FKA 8",
   "plaintiff": "M&T BANK",
   "property_note": null,
-  "sale_date": "2027-01-20",
+  "sale_date": "2027-03-17",
   "sheriff_number": "CH-26001661",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=15",
   "status_history": [
@@ -50,6 +50,10 @@
     {
       "date": "2027-01-20",
       "status": "Scheduled"
+    },
+    {
+      "date": "2027-03-17",
+      "status": "Defendant Adjournment"
     }
   ],
   "upset_amount": 722163.0,

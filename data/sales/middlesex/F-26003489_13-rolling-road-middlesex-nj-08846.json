@@ -1,0 +1,56 @@
+{
+  "address": "13 ROLLING ROAD MIDDLESEX NJ 08846",
+  "attorney": "MCCALLA RAYMER LEIBERT PIERCE LLC",
+  "attorney_file_number": null,
+  "attorney_phone": "(732) 280-4100",
+  "county": "Middlesex County, NJ",
+  "county_id": 73,
+  "court_case_number": "F00411725",
+  "current_status": "Scheduled - Foreclosure",
+  "defendant": "RICHARD HOLLAND, ET ALS.",
+  "description": null,
+  "extracted": {},
+  "fields": {
+    "Approx. Judgment*": "$307,591.79",
+    "Attorney": "MCCALLA RAYMER LEIBERT PIERCE LLC",
+    "Attorney File #": "",
+    "Attorney Phone": "(732) 280-4100",
+    "Court Case #": "F00411725",
+    "Defendant": "RICHARD HOLLAND, ET ALS.",
+    "Description": "",
+    "Minimum Bid": "",
+    "Parcel #": "LOT 5 BLOCK 2",
+    "Plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
+    "Property Address": "13 ROLLING ROAD\nMIDDLESEX NJ 08846",
+    "Property Note": "",
+    "Sale Date": "3/3/2027",
+    "Sheriff #": "F-26003489"
+  },
+  "first_seen": "2026-12-22",
+  "judgment_amount": 307591.79,
+  "judgment_amount_label": "Approx. Judgment*",
+  "listing": {
+    "address": "13 ROLLING ROAD MIDDLESEX NJ 08846",
+    "defendant": "RICHARD HOLLAND, ET ALS.",
+    "listing_status": "Scheduled - Foreclosure",
+    "plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
+    "sale_date": "2027-03-03"
+  },
+  "listing_status": "Scheduled - Foreclosure",
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Middlesex County, NJ)",
+  "parcel": "LOT 5 BLOCK 2",
+  "plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
+  "property_note": null,
+  "sale_date": "2027-03-03",
+  "sheriff_number": "F-26003489",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=73",
+  "status_history": [
+    {
+      "date": "2027-03-03",
+      "status": "Scheduled - Foreclosure"
+    }
+  ],
+  "upset_amount": null,
+  "upset_amount_label": "Minimum Bid"
+}

@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "F01172825",
-  "current_status": "Scheduled",
+  "current_status": "Plaintiff Adjournment",
   "defendant": "KAMA FLEETWOOD; UNITED STATES OF AMERICA ON BEHALF OF THE SECRETARY OF HOUSING AND URBAN DEVELOPMENT,",
   "extracted": {},
   "fields": {
@@ -18,7 +18,7 @@
     "Parcel #": "Lot: 8; Block: 6438.02",
     "Plaintiff": "NATIONSTAR MORTGAGE LLC,",
     "Property Note": "All that certain lot piece, or parcel of land, with the buildings and improvements they’re on erected, situate, lying, and being in the township of Winslow, county of Camden, state of NJ.\nAll that certain tract or parcel of land and premises situate in the Township of Winslow, county of Camden, in the state of New Jersey. Described according to a survey made by Joseph T. Wright, senior.com L.S., license number 21775 of perks, Rutter associates, consulting engineers, dated 1/13/04, as follows:\nBeing known as block 6438.0 2.8, as shown on plan of lots “ central Farms” filed on 12/5/02 as map number #872–7.Pursuant to a tax search of 10/08/2026; 2026 Qtr 3 Due: 08/01/2026 $4,241.90 PAID; ESTIMATED TAX BILL 2026 Qtr 4 Due: 11/01/2026 $4,292.80 OPEN Water: PRIVATE – Well Connection to municipal system is mandatory when service is available; Connection fees\napplicable at that time; Contact MUA for additional details Sewer: PRIVATE - Septic\nConnection to municipal system is mandatory when service is available; Connection fees\napplicable at that time; Contact MUA for additional details CCMUA: CCMUA 1645 Ferry Ave. Camden, NJ 08104 856-541-3700 No account listed for above owner or property location. If premises is rented/leased; possible charges may be pending under tenant/lessee's name. Please have seller provide evidence of service at closing. Vacant lot charge: Property registration fee exists. Please contact code enforcement department at 609-567-0700 ex 7002. INFORMATION TO FOLLOW",
-    "Sales Date": "1/6/2027",
+    "Sales Date": "2/3/2027",
     "Sheriff #": "FR-26002745"
   },
   "first_seen": "2026-11-02",
@@ -27,7 +27,7 @@
     "defendant": "KAMA FLEETWOOD; UNITED STATES OF AMERICA \nON BEHALF OF THE SECRETARY OF HOUSING AND \nURBAN DEVELOPMENT,",
     "listing_status": null,
     "plaintiff": "NATIONSTAR MORTGAGE LLC,",
-    "sale_date": "2027-01-06"
+    "sale_date": "2027-02-03"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -35,13 +35,17 @@
   "parcel": "Lot: 8; Block: 6438.02",
   "plaintiff": "NATIONSTAR MORTGAGE LLC,",
   "property_note": "All that certain lot piece, or parcel of land, with the buildings and improvements they’re on erected, situate, lying, and being in the township of Winslow, county of Camden, state of NJ.\nAll that certain tract or parcel of land and premises situate in the Township of Winslow, county of Camden, in the state of New Jersey. Described according to a survey made by Joseph T. Wright, senior.com L.S., license number 21775 of perks, Rutter associates, consulting engineers, dated 1/13/04, as follows:\nBeing known as block 6438.0 2.8, as shown on plan of lots “ central Farms” filed on 12/5/02 as map number #872–7.Pursuant to a tax search of 10/08/2026; 2026 Qtr 3 Due: 08/01/2026 $4,241.90 PAID; ESTIMATED TAX BILL 2026 Qtr 4 Due: 11/01/2026 $4,292.80 OPEN Water: PRIVATE – Well Connection to municipal system is mandatory when service is available; Connection fees\napplicable at that time; Contact MUA for additional details Sewer: PRIVATE - Septic\nConnection to municipal system is mandatory when service is available; Connection fees\napplicable at that time; Contact MUA for additional details CCMUA: CCMUA 1645 Ferry Ave. Camden, NJ 08104 856-541-3700 No account listed for above owner or property location. If premises is rented/leased; possible charges may be pending under tenant/lessee's name. Please have seller provide evidence of service at closing. Vacant lot charge: Property registration fee exists. Please contact code enforcement department at 609-567-0700 ex 7002. INFORMATION TO FOLLOW",
-  "sale_date": "2027-01-06",
+  "sale_date": "2027-02-03",
   "sheriff_number": "FR-26002745",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
     {
       "date": "2027-01-06",
       "status": "Scheduled"
+    },
+    {
+      "date": "2027-02-03",
+      "status": "Plaintiff Adjournment"
     }
   ],
   "upset_amount": 268778.31,
