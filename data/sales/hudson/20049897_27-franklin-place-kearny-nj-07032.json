@@ -1,0 +1,83 @@
+{
+  "address": "27 FRANKLIN PLACE KEARNY NJ 07032",
+  "attorney": "STERN & EISENBERG, PC",
+  "attorney_phone": "215-572-8111",
+  "county": "Hudson County, NJ",
+  "county_id": 10,
+  "court_case_number": "F-005545-22",
+  "current_status": "POST BANKRUPTCY SALE DATE",
+  "defendant": "KATHLEEN KOROL, ET. AL.",
+  "description": "TAX LOT # Block # 80\nAPPROXIMATE DIMENSIONS: 62.50' x 115'\nNEAREST CROSS STREET: Locust Avenue\nTaxes current through 4th Quarter of 2026\nWater/Sewer — Plaintiff is unable to confirm these amounts. Prospective purchasers must conduct their own investigation to determine the same.\n*Plus interest on these figures through date of payoff and any and all subsequent taxes, water and sewer amounts.\nUpset Price: $187,253.28, good through May 6, 2027 and any additional sums as ordered by the court.\nOccupancy Status: Occupancy status at the property is unknown.\nSUBJECT TO ADDITIONAL ADVANCES MADE BY PLAINTIFF FOR TAXES, INSURANCE, INSPECTIONS, ETC., AFTER FINAL JUDGMENT WAS ENTERED. THE AMOUNT ADVANCED WAS $16,622.16 AND THE PLAINTIFF HAS OBTAINED AN ORDER TO BE REIMBURSED FOR THESE MONIES OR TO MAKE FIRST CLAIM FOR ANY SURPLUS MONIES REALIZED FROM THIS SALE.",
+  "extracted": {
+    "occupancy": "Occupancy status at the property is unknown.",
+    "upset_amount": 187253.28
+  },
+  "fields": {
+    "Address": "27 FRANKLIN PLACE\nKEARNY NJ 07032",
+    "Attorney": "STERN & EISENBERG, PC",
+    "Attorney Phone": "215-572-8111",
+    "Court Case #": "F-005545-22",
+    "Defendant": "KATHLEEN KOROL, ET. AL.",
+    "Description": "TAX LOT # Block # 80\nAPPROXIMATE DIMENSIONS: 62.50' x 115'\nNEAREST CROSS STREET: Locust Avenue\nTaxes current through 4th Quarter of 2026\nWater/Sewer — Plaintiff is unable to confirm these amounts. Prospective purchasers must conduct their own investigation to determine the same.\n*Plus interest on these figures through date of payoff and any and all subsequent taxes, water and sewer amounts.\nUpset Price: $187,253.28, good through May 6, 2027 and any additional sums as ordered by the court.\nOccupancy Status: Occupancy status at the property is unknown.\nSUBJECT TO ADDITIONAL ADVANCES MADE BY PLAINTIFF FOR TAXES, INSURANCE, INSPECTIONS, ETC., AFTER FINAL JUDGMENT WAS ENTERED. THE AMOUNT ADVANCED WAS $16,622.16 AND THE PLAINTIFF HAS OBTAINED AN ORDER TO BE REIMBURSED FOR THESE MONIES OR TO MAKE FIRST CLAIM FOR ANY SURPLUS MONIES REALIZED FROM THIS SALE.",
+    "Good Faith Upset*": "$187,253.28",
+    "Judgment": "$145,432.62",
+    "Plaintiff": "ROCKET MORTGAGE, LLC F/K/A QUICKEN LOANS, LLC F/K/A QUICKEN LOANS INC.",
+    "Property Note": "",
+    "Sales Date": "2/4/2026",
+    "Sheriff #": "20049897"
+  },
+  "first_seen": "2026-12-23",
+  "judgment_amount": 145432.62,
+  "judgment_amount_label": "Judgment",
+  "listing": {
+    "address": "27 FRANKLIN PLACE KEARNY NJ 07032",
+    "defendant": "KATHLEEN KOROL, ET. AL.",
+    "listing_status": null,
+    "plaintiff": "ROCKET MORTGAGE, LLC F/K/A QUICKEN LOANS, LLC F/K/A QUICKEN LOANS INC.",
+    "sale_date": "2026-02-04"
+  },
+  "listing_status": null,
+  "on_open_list": false,
+  "page_title": "Sales Listing Detail (Hudson County, NJ)",
+  "plaintiff": "ROCKET MORTGAGE, LLC F/K/A QUICKEN LOANS, LLC F/K/A QUICKEN LOANS INC.",
+  "property_note": null,
+  "sale_date": "2026-02-04",
+  "sheriff_number": "20049897",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=10",
+  "status_history": [
+    {
+      "date": "2023-01-05",
+      "status": "Scheduled"
+    },
+    {
+      "date": "2023-03-02",
+      "status": "Adjourned - Plaintiff - New Sale Date:"
+    },
+    {
+      "date": "2023-04-26",
+      "status": "BANKRUPTCY HOLD"
+    },
+    {
+      "date": "2023-04-27",
+      "status": "DEFENDANT TOTAL 8 WEEK ADJ"
+    },
+    {
+      "date": "2023-06-22",
+      "status": "POST BANKRUPTCY SALE DATE"
+    },
+    {
+      "date": "2023-06-22",
+      "status": "JOINT ADJOURNMENT"
+    },
+    {
+      "date": "2023-06-22",
+      "status": "BANKRUPTCY HOLD"
+    },
+    {
+      "date": "2026-02-04",
+      "status": "POST BANKRUPTCY SALE DATE"
+    }
+  ],
+  "upset_amount": 187253.28,
+  "upset_amount_label": "Good Faith Upset*"
+}

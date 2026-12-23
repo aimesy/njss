@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "F01334125",
-  "current_status": "Plaintiff Adjournment",
+  "current_status": "Scheduled",
   "defendant": "FREDDY RODRIGUEZ; MRS. OR MR. RODRIGUEZ SPOUSE OF FREDDY RODRIGUEZ SAID NAME BEING FICTITIOUS; EDUARDO RODRIGUEZ; MRS. OR MR. RODRIGUEZ SPOUSE OF EDUARDO RODRIGUEZ SAID NAME BEING FICTITIOUS; UNITED STATES OF AMERICA ON BEHALF OF THE SECRETARY OF HOUSING AND URBAN DEVELOPMENT PARAGANO DEVELOPMENT LLC; MARK MAGNUSSON; PUBLIC SERVICE ELECTRIC & GAS COMPANY; MIDLAND CREDIT MANAGEMENT, INC.; UNITED STATES OF AMERICA",
   "extracted": {},
   "fields": {
@@ -17,8 +17,8 @@
     "Defendant": "FREDDY RODRIGUEZ; MRS. OR MR. RODRIGUEZ SPOUSE OF FREDDY RODRIGUEZ SAID NAME BEING FICTITIOUS; EDUARDO RODRIGUEZ; MRS. OR MR. RODRIGUEZ SPOUSE OF EDUARDO RODRIGUEZ SAID NAME BEING FICTITIOUS; UNITED STATES OF AMERICA ON BEHALF OF THE SECRETARY OF HOUSING AND URBAN DEVELOPMENT PARAGANO DEVELOPMENT LLC; MARK MAGNUSSON; PUBLIC SERVICE ELECTRIC & GAS COMPANY; MIDLAND CREDIT MANAGEMENT, INC.; UNITED STATES OF AMERICA",
     "Parcel #": "Block 14701 Lot 17 Township of Gloucester; County of Camden",
     "Plaintiff": "PENNYMAC LOAN SERVICES, LLC",
-    "Property Note": "",
-    "Sales Date": "9/17/2026",
+    "Property Note": "TAXES DUE AND OWING INTHE APPROXIMATE AMOUNT OF $3,784.73 AS OD 12/07/2026\nSALE MAY BE SUBJECT TO SUBSEQUENT TAXES, LIENS, UTILITIES AND INTEREST SINCE 12/07/2026 WATER/SEWER PAID AND CURRENT AS OF 12/07/2026",
+    "Sales Date": "2/17/2027",
     "Sheriff #": "FR-26001842"
   },
   "first_seen": "2026-10-12",
@@ -27,15 +27,15 @@
     "defendant": "FREDDY RODRIGUEZ; MRS. OR MR. RODRIGUEZ SPOUSE OF FREDDY RODRIGUEZ SAID NAME BEING FICTITIOUS; EDUARDO RODRIGUEZ; MRS. OR MR. RODRIGUEZ SPOUSE OF EDUARDO RODRIGUEZ SAID NAME BEING FICTITIOUS; UNITED STATES OF AMERICA ON BEHALF OF THE SECRETARY OF HOUSING AND URBAN DEVELOPMENT PARAGANO DEVELOPMENT LLC; MARK MAGNUSSON; PUBLIC SERVICE ELECTRIC & GAS COMPANY; MIDLAND CREDIT MANAGEMENT, INC.; UNITED STATES OF AMERICA",
     "listing_status": null,
     "plaintiff": "PENNYMAC LOAN SERVICES, LLC",
-    "sale_date": "2026-09-17"
+    "sale_date": "2027-02-17"
   },
   "listing_status": null,
-  "on_open_list": false,
+  "on_open_list": true,
   "page_title": "Sales Listing Detail (Camden County, NJ)",
   "parcel": "Block 14701 Lot 17 Township of Gloucester; County of Camden",
   "plaintiff": "PENNYMAC LOAN SERVICES, LLC",
-  "property_note": null,
-  "sale_date": "2026-09-17",
+  "property_note": "TAXES DUE AND OWING INTHE APPROXIMATE AMOUNT OF $3,784.73 AS OD 12/07/2026\nSALE MAY BE SUBJECT TO SUBSEQUENT TAXES, LIENS, UTILITIES AND INTEREST SINCE 12/07/2026 WATER/SEWER PAID AND CURRENT AS OF 12/07/2026",
+  "sale_date": "2027-02-17",
   "sheriff_number": "FR-26001842",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
@@ -44,12 +44,12 @@
       "status": "Scheduled"
     },
     {
-      "date": "2026-09-17",
-      "status": "Bankruptcy"
-    },
-    {
       "date": "2026-10-21",
       "status": "Plaintiff Adjournment"
+    },
+    {
+      "date": "2027-02-17",
+      "status": "Scheduled"
     }
   ],
   "upset_amount": 171571.92,

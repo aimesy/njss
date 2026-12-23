@@ -1,0 +1,51 @@
+{
+  "address": "139 Greenwood Avenue Haskell NJ 07420",
+  "attorney": "LOGS LEGAL GROUP, LLC",
+  "county": "Passaic County, NJ",
+  "county_id": 17,
+  "court_case_number": "F 005229 26 CTL#163314",
+  "current_status": "Scheduled",
+  "defendant": "ARTHUR BAKER AND IVY BAKER ETS ALS",
+  "description": "Dimensions of the Lot are (Approximately) 106.50 feet x 96.20 feet x 106.56 feet x 92.38\nNearest Cross Street: Union Avenue\nThe occupancy status of the subject property is unknown\nThe approximate upset sum is $440,327.95 calculated through December 2, 2026 plus any additional advance, interest, Sheriff's cost and commission to the date of sale.",
+  "extracted": {
+    "lot": "are"
+  },
+  "fields": {
+    "Address": "139 Greenwood Avenue\nHaskell NJ 07420",
+    "Approx. Upset*": "$412,245.20",
+    "Attorney": "LOGS LEGAL GROUP, LLC",
+    "Court Case #": "F 005229 26 CTL#163314",
+    "Defendant": "ARTHUR BAKER AND IVY BAKER ETS ALS",
+    "Description": "Dimensions of the Lot are (Approximately) 106.50 feet x 96.20 feet x 106.56 feet x 92.38\nNearest Cross Street: Union Avenue\nThe occupancy status of the subject property is unknown\nThe approximate upset sum is $440,327.95 calculated through December 2, 2026 plus any additional advance, interest, Sheriff's cost and commission to the date of sale.",
+    "Parcel #": "Tax Lot 12 Block 461",
+    "Plaintiff": "WELLS FARGO BANK N.A.",
+    "Property Note": "",
+    "Sales Date": "4/13/2027",
+    "Sheriff #": "F-26002100"
+  },
+  "first_seen": "2026-12-23",
+  "listing": {
+    "address": "139 Greenwood Avenue Haskell NJ 07420",
+    "defendant": "ARTHUR BAKER AND IVY BAKER ETS ALS",
+    "listing_status": null,
+    "plaintiff": "WELLS FARGO BANK N.A.",
+    "sale_date": "2027-04-13"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Passaic County, NJ)",
+  "parcel": "Tax Lot 12 Block 461",
+  "plaintiff": "WELLS FARGO BANK N.A.",
+  "property_note": null,
+  "sale_date": "2027-04-13",
+  "sheriff_number": "F-26002100",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=17",
+  "status_history": [
+    {
+      "date": "2027-04-13",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 412245.2,
+  "upset_amount_label": "Approx. Upset*"
+}

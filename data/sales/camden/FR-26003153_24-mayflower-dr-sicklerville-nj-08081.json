@@ -1,0 +1,49 @@
+{
+  "address": "24 MAYFLOWER DR SICKLERVILLE NJ 08081",
+  "attorney": "RAS CITRON LLC",
+  "attorney_phone": "(973) 575-0707",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F00869726",
+  "current_status": "Scheduled",
+  "defendant": "JOHN J. BRENNAN JR A/K/A JOHN J. BRENNAN; KELLY G. BRENNAN A/K/A KELLY BRENNAN; TESLA, INC.; STATE OF NEW JERSEY; THE ENDO CENTER,",
+  "extracted": {},
+  "fields": {
+    "Address": "24 MAYFLOWER DR\nSICKLERVILLE NJ 08081",
+    "Approx. Upset*": "$259,580.22",
+    "Attorney": "RAS CITRON LLC",
+    "Attorney Phone": "(973) 575-0707",
+    "Court Case #": "F00869726",
+    "Defendant": "JOHN J. BRENNAN JR A/K/A JOHN J. BRENNAN; KELLY G. BRENNAN A/K/A KELLY BRENNAN; TESLA, INC.; STATE OF NEW JERSEY; THE ENDO CENTER,",
+    "Parcel #": "",
+    "Plaintiff": "NEWREZ LLC,",
+    "Property Note": "",
+    "Sales Date": "2/17/2027",
+    "Sheriff #": "FR-26003153"
+  },
+  "first_seen": "2026-12-23",
+  "listing": {
+    "address": "24 MAYFLOWER DR SICKLERVILLE NJ 08081",
+    "defendant": "JOHN J. BRENNAN JR A/K/A JOHN J. BRENNAN; KELLY G. BRENNAN A/K/A KELLY BRENNAN; TESLA, INC.; STATE OF NEW JERSEY; THE ENDO CENTER,",
+    "listing_status": null,
+    "plaintiff": "NEWREZ LLC,",
+    "sale_date": "2027-02-17"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": null,
+  "plaintiff": "NEWREZ LLC,",
+  "property_note": null,
+  "sale_date": "2027-02-17",
+  "sheriff_number": "FR-26003153",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2027-02-17",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 259580.22,
+  "upset_amount_label": "Approx. Upset*"
+}
