@@ -22,7 +22,7 @@
     "Parcel #": "Tax Lot 37 Block 4094",
     "Plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
     "Property Note": "",
-    "Sales Date": "1/5/2027",
+    "Sales Date": "2/2/2027",
     "Sheriff #": "F-26001375"
   },
   "first_seen": "2026-10-12",
@@ -31,7 +31,7 @@
     "defendant": "EDGAR TAPIA ALDANA, ET AL",
     "listing_status": null,
     "plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
-    "sale_date": "2027-01-05"
+    "sale_date": "2027-02-02"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -39,7 +39,7 @@
   "parcel": "Tax Lot 37 Block 4094",
   "plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
   "property_note": null,
-  "sale_date": "2027-01-05",
+  "sale_date": "2027-02-02",
   "sheriff_number": "F-26001375",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=17",
   "status_history": [
@@ -49,6 +49,10 @@
     },
     {
       "date": "2027-01-05",
+      "status": "Adjourned - Plaintiff"
+    },
+    {
+      "date": "2027-02-02",
       "status": "Adjourned - Plaintiff"
     }
   ],

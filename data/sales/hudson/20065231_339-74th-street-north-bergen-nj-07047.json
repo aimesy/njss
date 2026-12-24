@@ -1,0 +1,56 @@
+{
+  "address": "339 74TH STREET NORTH BERGEN NJ 07047",
+  "attorney": "FRIEDMAN VARTOLO LLP",
+  "attorney_phone": "212-471-5100",
+  "county": "Hudson County, NJ",
+  "county_id": 10,
+  "court_case_number": "F-009619-23",
+  "current_status": "Scheduled",
+  "defendant": "DONNA L. REID, INDIVIDUALLY, AND AS EXECUTRIX OF THE ESTATE OF JOHN J. REID A/K/A JOHN REID, SR; ET AL.",
+  "description": "Tax Lot(s): 20, in Block: 289\nDimensions (Approx.): 25X 100\nNearest Cross Street: Palisade Ave.\nTax Certificate\nRecorded: April 17, 2018\nHolder: Trystone Capital Assets, LLC\nAmount: $229.83\nBook: 19163\nPage: 268\nCert No. 17-00157\nTax Certificate\nRecorded: February 14, 2019\nHolder: US Bank Crust for PC7 Firstrust\nAmount: $354.74\nBook: 19331\nPage: 1927\nCert No. 18000144\nTax Certificate\nRecorded: January 20, 2021\nHolder: FIG Cust FIGNJ19 LLC & SEC PTY\nAmount: $241.94\nBook: 19795\nPage: 454\nInstrument Number: 20-00151\nTax Certificate\nRecorded: November 22, 2021\nHolder: US Bank corp For Pro cap 8\nAmount: $164.21\nBook: 20122\nPage: 986\nInstrument Number: 21-00150\nTax Sale Certificate\nRecorded on: January 06, 2023\nHolder: Pro Cap 8 FBO Firstrust Bank\nAmount: $194.94\nBook: 20392 Page: 499 cen No. 22-00132\nTax Sale Certificate\nRecorded on: January 13, 2025\nHolder: Bala Partners LLC\nAmount: $260.17\nBook: 20703\nPage: 803\nCert No. 24-00168\nGood Faith Estimated Upset Price: $209,065.54\nOccupancy Status: Owner Occupied",
+  "extracted": {
+    "block": "289",
+    "occupancy": "Owner Occupied",
+    "upset_amount": 209065.54
+  },
+  "fields": {
+    "Address": "339 74TH STREET\nNORTH BERGEN NJ 07047",
+    "Attorney": "FRIEDMAN VARTOLO LLP",
+    "Attorney Phone": "212-471-5100",
+    "Court Case #": "F-009619-23",
+    "Defendant": "DONNA L. REID, INDIVIDUALLY, AND AS EXECUTRIX OF THE ESTATE OF JOHN J. REID A/K/A JOHN REID, SR; ET AL.",
+    "Description": "Tax Lot(s): 20, in Block: 289\nDimensions (Approx.): 25X 100\nNearest Cross Street: Palisade Ave.\nTax Certificate\nRecorded: April 17, 2018\nHolder: Trystone Capital Assets, LLC\nAmount: $229.83\nBook: 19163\nPage: 268\nCert No. 17-00157\nTax Certificate\nRecorded: February 14, 2019\nHolder: US Bank Crust for PC7 Firstrust\nAmount: $354.74\nBook: 19331\nPage: 1927\nCert No. 18000144\nTax Certificate\nRecorded: January 20, 2021\nHolder: FIG Cust FIGNJ19 LLC & SEC PTY\nAmount: $241.94\nBook: 19795\nPage: 454\nInstrument Number: 20-00151\nTax Certificate\nRecorded: November 22, 2021\nHolder: US Bank corp For Pro cap 8\nAmount: $164.21\nBook: 20122\nPage: 986\nInstrument Number: 21-00150\nTax Sale Certificate\nRecorded on: January 06, 2023\nHolder: Pro Cap 8 FBO Firstrust Bank\nAmount: $194.94\nBook: 20392 Page: 499 cen No. 22-00132\nTax Sale Certificate\nRecorded on: January 13, 2025\nHolder: Bala Partners LLC\nAmount: $260.17\nBook: 20703\nPage: 803\nCert No. 24-00168\nGood Faith Estimated Upset Price: $209,065.54\nOccupancy Status: Owner Occupied",
+    "Good Faith Upset*": "$209,065.54",
+    "Judgment": "$195,218.77",
+    "Plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR RCAF ACQUISITION TRUST",
+    "Property Note": "",
+    "Sales Date": "2/4/2027",
+    "Sheriff #": "20065231"
+  },
+  "first_seen": "2026-12-24",
+  "judgment_amount": 195218.77,
+  "judgment_amount_label": "Judgment",
+  "listing": {
+    "address": "339 74TH STREET NORTH BERGEN NJ 07047",
+    "defendant": "DONNA L. REID, INDIVIDUALLY, AND AS EXECUTRIX OF THE ESTATE OF JOHN J. REID A/K/A JOHN REID, SR; ET AL.",
+    "listing_status": null,
+    "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR RCAF ACQUISITION TRUST",
+    "sale_date": "2027-02-04"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Hudson County, NJ)",
+  "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR RCAF ACQUISITION TRUST",
+  "property_note": null,
+  "sale_date": "2027-02-04",
+  "sheriff_number": "20065231",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=10",
+  "status_history": [
+    {
+      "date": "2027-02-04",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 209065.54,
+  "upset_amount_label": "Good Faith Upset*"
+}

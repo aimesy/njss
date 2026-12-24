@@ -14,7 +14,7 @@
   },
   "fields": {
     "Address": "305 Union Avenue\nNeptune NJ 07753",
-    "Approx. Judgment*": "$214,853.30",
+    "Approx. Judgment*": "$217,144.09",
     "Attorney": "Pluese, Becker & Saltzman",
     "Court Case #": "F00536126",
     "Defendant": "Tracey L. Castello, et al.",
@@ -22,29 +22,37 @@
     "Parcel #": "Lot and Block: Lot 16 f/k/a 100.01, Block 1111 f/k/a 275 Tax Map of Township of Neptune",
     "Plaintiff": "New Jersey Housing & Mortgage Finance Agency",
     "Property Note": "",
-    "Sales Date": "1/11/2027",
+    "Sales Date": "3/8/2027",
     "Sheriff #": "FOR-26002257"
   },
   "first_seen": "2026-10-30",
-  "judgment_amount": 214853.3,
+  "judgment_amount": 217144.09,
   "judgment_amount_label": "Approx. Judgment*",
   "listing": {
     "address": "305 Union Avenue Neptune NJ 07753",
     "defendant": "Tracey L. Castello, et al.",
-    "listing_status": "Scheduled",
+    "listing_status": "Adjournment Plaintiff",
     "plaintiff": "New Jersey Housing & Mortgage Finance Agency",
-    "sale_date": "2027-01-11"
+    "sale_date": "2027-03-08"
   },
-  "listing_status": "Scheduled",
+  "listing_status": "Adjournment Plaintiff",
   "on_open_list": true,
   "page_title": "Sales Listing Detail (Monmouth County, NJ)",
   "parcel": "Lot and Block: Lot 16 f/k/a 100.01, Block 1111 f/k/a 275 Tax Map of Township of Neptune",
   "plaintiff": "New Jersey Housing & Mortgage Finance Agency",
   "property_note": null,
-  "sale_date": "2027-01-11",
+  "sale_date": "2027-03-08",
   "sheriff_number": "FOR-26002257",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=8",
   "status_history": [
+    {
+      "date": "2027-03-08",
+      "status": "Adjournment Plaintiff"
+    },
+    {
+      "date": "2027-02-08",
+      "status": "Adjournment Plaintiff"
+    },
     {
       "date": "2027-01-11",
       "status": "Scheduled"
