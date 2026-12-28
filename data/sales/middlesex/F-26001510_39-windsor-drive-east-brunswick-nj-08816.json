@@ -37,12 +37,12 @@
   "listing": {
     "address": "39 WINDSOR DRIVE EAST BRUNSWICK NJ 08816",
     "defendant": "LINDSAY AMIRA, INDIVIDUALLY, AND AS ADMINISTRATOR OF THE ESTATE OF STANLEY AMIRA, ET ALS.",
-    "listing_status": "Adjourned - Court",
+    "listing_status": "Settled",
     "plaintiff": "FEDERAL HOME LOAN MORTGAGE CORPORATION, AS TRUSTEE FOR FREDDIE MAC SLST 2024-2 PARTICIPATION INTEREST TRUST",
     "sale_date": "2027-01-06"
   },
-  "listing_status": "Adjourned - Court",
-  "on_open_list": true,
+  "listing_status": "Settled",
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Middlesex County, NJ)",
   "parcel": "LOT 7 BLOCK 132.05",
   "plaintiff": "FEDERAL HOME LOAN MORTGAGE CORPORATION, AS TRUSTEE FOR FREDDIE MAC SLST 2024-2 PARTICIPATION INTEREST TRUST",
@@ -51,6 +51,10 @@
   "sheriff_number": "F-26001510",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=73",
   "status_history": [
+    {
+      "date": "2027-01-06",
+      "status": "Settled"
+    },
     {
       "date": "2027-01-06",
       "status": "Adjourned - Court"

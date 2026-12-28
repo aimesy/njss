@@ -1,0 +1,70 @@
+{
+  "address": "5 OVERLOOK AVENUE WEST ORANGE NJ 07052",
+  "attorney": "HLADIK, ONORATO & FEDERMAN, LLP",
+  "attorney_phone": null,
+  "county": "Essex County, NJ",
+  "county_id": 2,
+  "court_case_number": "F00480225",
+  "current_status": "Scheduled",
+  "defendant": "KIMA WALKER-WILLIS; ET AL.",
+  "description": "LOT: 116 BLOCK: 42.03\nAPPROXIMATE DIMENSIONS: 110 X 51.85 X 110 X 51.85\nNEAREST CROSS STREET: LUDINGTON ROAD\nESTIMATED UPSET SHERIFF'S SALE BID AMOUNT: $815,000.00 SUBJECT TO ANY FURTHER ORDERS OF ADDITIONAL SUMS EXECUTED BY THE COURT.",
+  "extracted": {
+    "block": "42.03",
+    "lot": "116"
+  },
+  "fields": {
+    "Address": "5 OVERLOOK AVENUE\nWEST ORANGE NJ 07052",
+    "Approx. Upset*": "$700,053.92",
+    "Attorney": "HLADIK, ONORATO & FEDERMAN, LLP",
+    "Attorney Phone": "",
+    "Court Case #": "F00480225",
+    "Defendant": "KIMA WALKER-WILLIS; ET AL.",
+    "Description": "LOT: 116 BLOCK: 42.03\nAPPROXIMATE DIMENSIONS: 110 X 51.85 X 110 X 51.85\nNEAREST CROSS STREET: LUDINGTON ROAD\nESTIMATED UPSET SHERIFF'S SALE BID AMOUNT: $815,000.00 SUBJECT TO ANY FURTHER ORDERS OF ADDITIONAL SUMS EXECUTED BY THE COURT.",
+    "Parcel #": "",
+    "Plaintiff": "NEWREZ LLC D/B/A SHELLPOINT MORTGAGE SERVICING",
+    "Property Note": "",
+    "Sales Date": "2/2/2027",
+    "Sheriff #": "F-25004105"
+  },
+  "first_seen": "2026-12-28",
+  "listing": {
+    "address": "5 OVERLOOK AVENUE WEST ORANGE NJ 07052",
+    "defendant": "KIMA WALKER-WILLIS; ET AL.",
+    "listing_status": null,
+    "plaintiff": "NEWREZ LLC D/B/A SHELLPOINT MORTGAGE SERVICING",
+    "sale_date": "2027-02-02"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Essex County, NJ)",
+  "parcel": null,
+  "plaintiff": "NEWREZ LLC D/B/A SHELLPOINT MORTGAGE SERVICING",
+  "property_note": null,
+  "sale_date": "2027-02-02",
+  "sheriff_number": "F-25004105",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=2",
+  "status_history": [
+    {
+      "date": "2026-01-20",
+      "status": "Scheduled"
+    },
+    {
+      "date": "2026-02-17",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2026-03-17",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2026-03-17",
+      "status": "Bankruptcy"
+    },
+    {
+      "date": "2027-02-02",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 700053.92,
+  "upset_amount_label": "Approx. Upset*"
+}
