@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "F00416026",
-  "current_status": "Scheduled",
+  "current_status": "Plaintiff Adjournment",
   "defendant": "MARGARET TIMMINS AKA MARGARET T. TIMMINS, AKA MARGARET SHEERIN; KATHRYN SHEERIN; MARLTON PLAZA ASSOCIATES II LP BY ITS AGENT CENTRO PROPERTIES GROUP; DISCOVER BANK; HOLY CROSS ACADEMY",
   "extracted": {},
   "fields": {
@@ -18,7 +18,7 @@
     "Parcel #": "Block 437.03 Lot 1 C1001 Township of Cherry Hill; County of Camden",
     "Plaintiff": "PENNYMAC LOAN SERVICES, LLC",
     "Property Note": "Taxes due in the approximate amount of $1679.93 as of 10/7/26\nSale may be subject to subsequent taxes, liens, utilities and interest since 10/7/26\nWater/Sewer due and owing in the approximate amount of $279.00 as of 10/7/26",
-    "Sales Date": "1/6/2027",
+    "Sales Date": "3/3/2027",
     "Sheriff #": "FR-26002710"
   },
   "first_seen": "2026-10-28",
@@ -27,7 +27,7 @@
     "defendant": "MARGARET TIMMINS AKA MARGARET T. TIMMINS, AKA MARGARET SHEERIN; KATHRYN SHEERIN; MARLTON PLAZA ASSOCIATES II LP BY ITS AGENT CENTRO PROPERTIES GROUP; DISCOVER BANK; HOLY CROSS ACADEMY",
     "listing_status": null,
     "plaintiff": "PENNYMAC LOAN SERVICES, LLC",
-    "sale_date": "2027-01-06"
+    "sale_date": "2027-03-03"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -35,13 +35,21 @@
   "parcel": "Block 437.03 Lot 1 C1001 Township of Cherry Hill; County of Camden",
   "plaintiff": "PENNYMAC LOAN SERVICES, LLC",
   "property_note": "Taxes due in the approximate amount of $1679.93 as of 10/7/26\nSale may be subject to subsequent taxes, liens, utilities and interest since 10/7/26\nWater/Sewer due and owing in the approximate amount of $279.00 as of 10/7/26",
-  "sale_date": "2027-01-06",
+  "sale_date": "2027-03-03",
   "sheriff_number": "FR-26002710",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
     {
       "date": "2027-01-06",
       "status": "Scheduled"
+    },
+    {
+      "date": "2027-02-03",
+      "status": "Plaintiff Adjournment"
+    },
+    {
+      "date": "2027-03-03",
+      "status": "Plaintiff Adjournment"
     }
   ],
   "upset_amount": 320072.8,

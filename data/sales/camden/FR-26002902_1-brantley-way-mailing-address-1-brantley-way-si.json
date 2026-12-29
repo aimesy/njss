@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "SWCF01108325",
-  "current_status": "Scheduled",
+  "current_status": "Plaintiff Adjournment",
   "defendant": "KIMBERLEY P. LAWRENCE; UNITED STATES OF AMERICA",
   "extracted": {},
   "fields": {
@@ -18,7 +18,7 @@
     "Parcel #": "Lot(s) 19, Block 15602, Township of Gloucester, Camden County",
     "Plaintiff": "NATIONSTAR MORTGAGE LLC",
     "Property Note": "",
-    "Sales Date": "1/6/2027",
+    "Sales Date": "2/3/2027",
     "Sheriff #": "FR-26002902"
   },
   "first_seen": "2026-11-19",
@@ -27,7 +27,7 @@
     "defendant": "KIMBERLEY P. LAWRENCE; UNITED STATES OF AMERICA",
     "listing_status": null,
     "plaintiff": "NATIONSTAR MORTGAGE LLC",
-    "sale_date": "2027-01-06"
+    "sale_date": "2027-02-03"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -35,13 +35,17 @@
   "parcel": "Lot(s) 19, Block 15602, Township of Gloucester, Camden County",
   "plaintiff": "NATIONSTAR MORTGAGE LLC",
   "property_note": null,
-  "sale_date": "2027-01-06",
+  "sale_date": "2027-02-03",
   "sheriff_number": "FR-26002902",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
     {
       "date": "2027-01-06",
       "status": "Scheduled"
+    },
+    {
+      "date": "2027-02-03",
+      "status": "Plaintiff Adjournment"
     }
   ],
   "upset_amount": 311676.37,

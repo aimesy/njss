@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "F00747026",
-  "current_status": "Scheduled",
+  "current_status": "Plaintiff Adjournment",
   "defendant": "BRIAN R. DALLMAN, ET AL.",
   "extracted": {},
   "fields": {
@@ -18,7 +18,7 @@
     "Parcel #": "BLOCK: 168 LOT: 4",
     "Plaintiff": "PENNYMAC LOAN SERVICES, LLC",
     "Property Note": "RTLF-NJ Il LLC holds a tax sale certificate in the amount of $1,468.56 plus subsequent taxes and interest as of\n10/15/2026.\nContact Hera Property Registry at 321-234-5303 for vacant lot charges due.\nCCMUA holds a claim in the amount of $93.00 and $.60 plus penalty as of 10/15/2026.\nBellmawr Boro holds a claim in the amount of $241.35 plus penalty for property maintenance. Additional fees may be applicable as of 10/15/2026.Full legal description can be found in the Office of the Clerk of Camden County in Mortgage Book 12480 Page 121.\nThe Sheriff hereby reserves the right to adjourn this sale without further notice through publication.",
-    "Sales Date": "1/6/2027",
+    "Sales Date": "2/3/2027",
     "Sheriff #": "FR-26002828"
   },
   "first_seen": "2026-11-12",
@@ -27,7 +27,7 @@
     "defendant": "BRIAN R. DALLMAN, ET AL.",
     "listing_status": null,
     "plaintiff": "PENNYMAC LOAN SERVICES, LLC",
-    "sale_date": "2027-01-06"
+    "sale_date": "2027-02-03"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -35,13 +35,17 @@
   "parcel": "BLOCK: 168 LOT: 4",
   "plaintiff": "PENNYMAC LOAN SERVICES, LLC",
   "property_note": "RTLF-NJ Il LLC holds a tax sale certificate in the amount of $1,468.56 plus subsequent taxes and interest as of\n10/15/2026.\nContact Hera Property Registry at 321-234-5303 for vacant lot charges due.\nCCMUA holds a claim in the amount of $93.00 and $.60 plus penalty as of 10/15/2026.\nBellmawr Boro holds a claim in the amount of $241.35 plus penalty for property maintenance. Additional fees may be applicable as of 10/15/2026.Full legal description can be found in the Office of the Clerk of Camden County in Mortgage Book 12480 Page 121.\nThe Sheriff hereby reserves the right to adjourn this sale without further notice through publication.",
-  "sale_date": "2027-01-06",
+  "sale_date": "2027-02-03",
   "sheriff_number": "FR-26002828",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
     {
       "date": "2027-01-06",
       "status": "Scheduled"
+    },
+    {
+      "date": "2027-02-03",
+      "status": "Plaintiff Adjournment"
     }
   ],
   "upset_amount": 245400.51,

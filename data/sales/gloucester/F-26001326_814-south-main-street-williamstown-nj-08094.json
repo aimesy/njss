@@ -23,7 +23,7 @@
     "Parcel #": "TAX LOT 8.01, BLOCK 3303",
     "Plaintiff": "NEW JERSEY HOUSING AND MORTGAGE FINANCE AGENCY",
     "Property Note": "",
-    "Sales Date": "1/6/2027",
+    "Sales Date": "2/3/2027",
     "Sheriff #": "F-26001326"
   },
   "first_seen": "2026-10-12",
@@ -34,7 +34,7 @@
     "defendant": "PAUL PRESLEY, et al",
     "listing_status": "Defendant Adjourned to",
     "plaintiff": "NEW JERSEY HOUSING AND MORTGAGE FINANCE AGENCY",
-    "sale_date": "2027-01-06"
+    "sale_date": "2027-02-03"
   },
   "listing_status": "Defendant Adjourned to",
   "on_open_list": true,
@@ -42,7 +42,7 @@
   "parcel": "TAX LOT 8.01, BLOCK 3303",
   "plaintiff": "NEW JERSEY HOUSING AND MORTGAGE FINANCE AGENCY",
   "property_note": null,
-  "sale_date": "2027-01-06",
+  "sale_date": "2027-02-03",
   "sheriff_number": "F-26001326",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=19",
   "status_history": [
@@ -52,6 +52,10 @@
     },
     {
       "date": "2027-01-06",
+      "status": "Defendant Adjourned to"
+    },
+    {
+      "date": "2027-02-03",
       "status": "Defendant Adjourned to"
     }
   ]

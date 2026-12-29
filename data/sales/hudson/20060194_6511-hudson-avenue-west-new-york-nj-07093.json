@@ -1,0 +1,67 @@
+{
+  "address": "6511 HUDSON AVENUE WEST NEW YORK NJ 07093",
+  "attorney": "STERN, LAVINTHAL & FRANKENBERG, LLC",
+  "attorney_phone": "973-797-1100",
+  "county": "Hudson County, NJ",
+  "county_id": 10,
+  "court_case_number": "F-000410-20",
+  "current_status": "POST BANKRUPTCY SALE DATE",
+  "defendant": "CARMEN CANELA; FELICIANOMENDOZA; BANK OF AMERICA, N.A.; HACKENSACK UNIVERSITY MEDICAL CENTER; CAPITAL ONE BANK USA NA; CHRIST HOSPITAL AND STATE OF NEW JERSEY",
+  "description": "BLOCK 17, LOT 10\nTHE DIMENSIONS ARE APPROXIMATELY - 24.79' X 90'\nNEAREST CROSS STREET: 66TH STREET\nPROPERTY IS OCCUPIED BY UNKNOWN\nTHE GOOD FAITH ESTIMATE OF THE UPSET BID AMOUNT AS OF 7/31/2025 IS $584,739.29",
+  "extracted": {
+    "block": "17",
+    "lot": "10"
+  },
+  "fields": {
+    "Address": "6511 HUDSON AVENUE\nWEST NEW YORK NJ 07093",
+    "Attorney": "STERN, LAVINTHAL & FRANKENBERG, LLC",
+    "Attorney Phone": "973-797-1100",
+    "Court Case #": "F-000410-20",
+    "Defendant": "CARMEN CANELA; FELICIANOMENDOZA; BANK OF AMERICA, N.A.; HACKENSACK UNIVERSITY MEDICAL CENTER; CAPITAL ONE BANK USA NA; CHRIST HOSPITAL AND STATE OF NEW JERSEY",
+    "Description": "BLOCK 17, LOT 10\nTHE DIMENSIONS ARE APPROXIMATELY - 24.79' X 90'\nNEAREST CROSS STREET: 66TH STREET\nPROPERTY IS OCCUPIED BY UNKNOWN\nTHE GOOD FAITH ESTIMATE OF THE UPSET BID AMOUNT AS OF 7/31/2025 IS $584,739.29",
+    "Good Faith Upset*": "$584,739.29",
+    "Judgment": "$495,181.48",
+    "Plaintiff": "U.S. BANK NATIONAL ASSOCIATION, AS TRUSTEE FOR LEHMAN XS TRUST MORTGAGE PASS-THROUGH CERTIFICATES, SERIES 2006-GP2",
+    "Property Note": "",
+    "Sales Date": "2/18/2027",
+    "Sheriff #": "20060194"
+  },
+  "first_seen": "2026-12-29",
+  "judgment_amount": 495181.48,
+  "judgment_amount_label": "Judgment",
+  "listing": {
+    "address": "6511 HUDSON AVENUE WEST NEW YORK NJ 07093",
+    "defendant": "CARMEN CANELA; FELICIANOMENDOZA; BANK OF AMERICA, N.A.; HACKENSACK UNIVERSITY MEDICAL CENTER; CAPITAL ONE BANK USA NA; CHRIST HOSPITAL AND STATE OF NEW JERSEY",
+    "listing_status": null,
+    "plaintiff": "U.S. BANK NATIONAL ASSOCIATION, AS TRUSTEE FOR LEHMAN XS TRUST MORTGAGE PASS-THROUGH CERTIFICATES, SERIES 2006-GP2",
+    "sale_date": "2027-02-18"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Hudson County, NJ)",
+  "plaintiff": "U.S. BANK NATIONAL ASSOCIATION, AS TRUSTEE FOR LEHMAN XS TRUST MORTGAGE PASS-THROUGH CERTIFICATES, SERIES 2006-GP2",
+  "property_note": null,
+  "sale_date": "2027-02-18",
+  "sheriff_number": "20060194",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=10",
+  "status_history": [
+    {
+      "date": "2025-10-23",
+      "status": "Scheduled"
+    },
+    {
+      "date": "2025-10-23",
+      "status": "BANKRUPTCY HOLD"
+    },
+    {
+      "date": "2025-11-06",
+      "status": "Adjourned - Defendant 1st (4 weeks)"
+    },
+    {
+      "date": "2027-02-18",
+      "status": "POST BANKRUPTCY SALE DATE"
+    }
+  ],
+  "upset_amount": 584739.29,
+  "upset_amount_label": "Good Faith Upset*"
+}

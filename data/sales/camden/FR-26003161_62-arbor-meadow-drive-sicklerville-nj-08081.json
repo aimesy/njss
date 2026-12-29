@@ -1,0 +1,49 @@
+{
+  "address": "62 ARBOR MEADOW DRIVE SICKLERVILLE NJ 08081",
+  "attorney": "HILL WALLACK LLP",
+  "attorney_phone": "(609) 924-0808",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F00451926",
+  "current_status": "Scheduled",
+  "defendant": "DARWIN FABIAN AND MARIA GALSIM;",
+  "extracted": {},
+  "fields": {
+    "Address": "62 ARBOR MEADOW DRIVE\nSICKLERVILLE NJ 08081",
+    "Approx. Upset*": "$351,605.24",
+    "Attorney": "HILL WALLACK LLP",
+    "Attorney Phone": "(609) 924-0808",
+    "Court Case #": "F00451926",
+    "Defendant": "DARWIN FABIAN AND MARIA GALSIM;",
+    "Parcel #": "",
+    "Plaintiff": "CARRINGTON MORTGAGE SERVICES, LLC,",
+    "Property Note": "",
+    "Sales Date": "2/17/2027",
+    "Sheriff #": "FR-26003161"
+  },
+  "first_seen": "2026-12-29",
+  "listing": {
+    "address": "62 ARBOR MEADOW DRIVE SICKLERVILLE NJ 08081",
+    "defendant": "DARWIN FABIAN AND MARIA GALSIM;",
+    "listing_status": null,
+    "plaintiff": "CARRINGTON MORTGAGE SERVICES, LLC,",
+    "sale_date": "2027-02-17"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": null,
+  "plaintiff": "CARRINGTON MORTGAGE SERVICES, LLC,",
+  "property_note": null,
+  "sale_date": "2027-02-17",
+  "sheriff_number": "FR-26003161",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2027-02-17",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 351605.24,
+  "upset_amount_label": "Approx. Upset*"
+}

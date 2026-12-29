@@ -18,7 +18,7 @@
     "Parcel #": "BLOCK:2 LOT:5",
     "Plaintiff": "PENNYMAC LOAN SERVICES, LLC",
     "Property Note": "",
-    "Sales Date": "2/17/2027",
+    "Sales Date": "12/29/2026",
     "Sheriff #": "FR-26001126"
   },
   "first_seen": "2026-10-12",
@@ -27,15 +27,15 @@
     "defendant": "NICHOLAS G. POOLEY, ET AL.",
     "listing_status": null,
     "plaintiff": "PENNYMAC LOAN SERVICES, LLC",
-    "sale_date": "2027-02-17"
+    "sale_date": "2026-12-29"
   },
   "listing_status": null,
-  "on_open_list": true,
+  "on_open_list": false,
   "page_title": "Sales Listing Detail (Camden County, NJ)",
   "parcel": "BLOCK:2 LOT:5",
   "plaintiff": "PENNYMAC LOAN SERVICES, LLC",
   "property_note": null,
-  "sale_date": "2027-02-17",
+  "sale_date": "2026-12-29",
   "sheriff_number": "FR-26001126",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
@@ -58,6 +58,10 @@
     {
       "date": "2026-12-02",
       "status": "Court Adjournment"
+    },
+    {
+      "date": "2026-12-29",
+      "status": "Cancelled"
     },
     {
       "date": "2027-01-06",
