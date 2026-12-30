@@ -1,0 +1,52 @@
+{
+  "address": "1010 PARK AVENUE PLAINFIELD NJ 07060",
+  "attorney": "ARCHER & GREINER PC",
+  "county": "Union County, NJ",
+  "county_id": 15,
+  "court_case_number": "F790126",
+  "current_status": "Scheduled",
+  "defendant": "OUR COMMUNITIES MATTER INC., AND STATE OF NEW JERSEY",
+  "description": "LOTS 2.01-2.09 BLOCK 724",
+  "extracted": {
+    "block": "724",
+    "lot": "S"
+  },
+  "fields": {
+    "Address": "1010 PARK AVENUE\nPLAINFIELD NJ 07060",
+    "Approx. Upset*": "$595,940.11",
+    "Attorney": "ARCHER & GREINER PC",
+    "Court Case #": "F790126",
+    "Defendant": "OUR COMMUNITIES MATTER INC., AND STATE OF NEW JERSEY",
+    "Description": "LOTS 2.01-2.09 BLOCK 724",
+    "Parcel #": "LOTS 2.01-2.09 BLOCK 724",
+    "Plaintiff": "SAXENA PROPERTIES LLC",
+    "Property Note": "",
+    "Sales Date": "2/3/2027",
+    "Sheriff #": "CH-26002933"
+  },
+  "first_seen": "2026-12-30",
+  "listing": {
+    "address": "1010 PARK AVENUE PLAINFIELD NJ 07060",
+    "defendant": "OUR COMMUNITIES MATTER INC., AND STATE OF NEW JERSEY",
+    "listing_status": null,
+    "plaintiff": "SAXENA PROPERTIES LLC",
+    "sale_date": "2027-02-03"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Union County, NJ)",
+  "parcel": "LOTS 2.01-2.09 BLOCK 724",
+  "plaintiff": "SAXENA PROPERTIES LLC",
+  "property_note": null,
+  "sale_date": "2027-02-03",
+  "sheriff_number": "CH-26002933",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=15",
+  "status_history": [
+    {
+      "date": "2027-02-03",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 595940.11,
+  "upset_amount_label": "Approx. Upset*"
+}

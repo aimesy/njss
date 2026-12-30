@@ -1,0 +1,56 @@
+{
+  "address": "10 BROOKSIDE ROAD EDISON NJ 08817",
+  "attorney": "ROBERTSON, ANSCHUTZ, SCHNEID, CRANE & PARTNERS, PLLC",
+  "attorney_file_number": null,
+  "attorney_phone": "(856) 457-4177",
+  "county": "Middlesex County, NJ",
+  "county_id": 73,
+  "court_case_number": "F01399425",
+  "current_status": "Scheduled - Foreclosure",
+  "defendant": "ROBERT M. URBAN, SR. ET ALS.",
+  "description": null,
+  "extracted": {},
+  "fields": {
+    "Approx. Judgment*": "$345,225.15",
+    "Attorney": "ROBERTSON, ANSCHUTZ, SCHNEID, CRANE & PARTNERS, PLLC",
+    "Attorney File #": "",
+    "Attorney Phone": "(856) 457-4177",
+    "Court Case #": "F01399425",
+    "Defendant": "ROBERT M. URBAN, SR. ET ALS.",
+    "Description": "",
+    "Minimum Bid": "",
+    "Parcel #": "LOT 5 BLOCK 265.16 AKA 265.P",
+    "Plaintiff": "LAKEVIEW LOAN SERVICES, LLC",
+    "Property Address": "10 BROOKSIDE ROAD\nEDISON NJ 08817",
+    "Property Note": "",
+    "Sale Date": "3/3/2027",
+    "Sheriff #": "F-26003540"
+  },
+  "first_seen": "2026-12-30",
+  "judgment_amount": 345225.15,
+  "judgment_amount_label": "Approx. Judgment*",
+  "listing": {
+    "address": "10 BROOKSIDE ROAD EDISON NJ 08817",
+    "defendant": "ROBERT M. URBAN, SR. ET ALS.",
+    "listing_status": "Scheduled - Foreclosure",
+    "plaintiff": "LAKEVIEW LOAN SERVICES, LLC",
+    "sale_date": "2027-03-03"
+  },
+  "listing_status": "Scheduled - Foreclosure",
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Middlesex County, NJ)",
+  "parcel": "LOT 5 BLOCK 265.16 AKA 265.P",
+  "plaintiff": "LAKEVIEW LOAN SERVICES, LLC",
+  "property_note": null,
+  "sale_date": "2027-03-03",
+  "sheriff_number": "F-26003540",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=73",
+  "status_history": [
+    {
+      "date": "2027-03-03",
+      "status": "Scheduled - Foreclosure"
+    }
+  ],
+  "upset_amount": null,
+  "upset_amount_label": "Minimum Bid"
+}

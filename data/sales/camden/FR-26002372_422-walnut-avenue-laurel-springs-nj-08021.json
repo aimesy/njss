@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "F00372826",
-  "current_status": "Scheduled",
+  "current_status": "Defendant Adjournment",
   "defendant": "DOROTHY A. RODILOSSO, ET AL.",
   "extracted": {},
   "fields": {
@@ -18,7 +18,7 @@
     "Parcel #": "BLOCK 38, LOT 10",
     "Plaintiff": "CITIZENS BANK, N.A.",
     "Property Note": "",
-    "Sales Date": "1/6/2027",
+    "Sales Date": "2/3/2027",
     "Sheriff #": "FR-26002372"
   },
   "first_seen": "2026-10-12",
@@ -27,7 +27,7 @@
     "defendant": "DOROTHY A. RODILOSSO, ET AL.",
     "listing_status": null,
     "plaintiff": "CITIZENS BANK, N.A.",
-    "sale_date": "2027-01-06"
+    "sale_date": "2027-02-03"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -35,7 +35,7 @@
   "parcel": "BLOCK 38, LOT 10",
   "plaintiff": "CITIZENS BANK, N.A.",
   "property_note": null,
-  "sale_date": "2027-01-06",
+  "sale_date": "2027-02-03",
   "sheriff_number": "FR-26002372",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
@@ -46,6 +46,10 @@
     {
       "date": "2027-01-06",
       "status": "Scheduled"
+    },
+    {
+      "date": "2027-02-03",
+      "status": "Defendant Adjournment"
     }
   ],
   "upset_amount": 107996.7,

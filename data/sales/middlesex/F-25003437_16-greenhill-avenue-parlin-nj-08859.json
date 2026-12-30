@@ -26,7 +26,7 @@
     "Plaintiff": "AMWEST FUNDING CORP",
     "Property Address": "16 GREENHILL AVENUE\nPARLIN NJ 08859",
     "Property Note": "",
-    "Sale Date": "3/25/2026",
+    "Sale Date": "4/7/2027",
     "Sheriff #": "F-25003437"
   },
   "first_seen": "2026-10-12",
@@ -35,20 +35,28 @@
   "listing": {
     "address": "16 GREENHILL AVENUE PARLIN NJ 08859",
     "defendant": "PAMELA FOGLIANI, ET ALS.",
-    "listing_status": "Bankruptcy",
+    "listing_status": "Scheduled - Foreclosure",
     "plaintiff": "AMWEST FUNDING CORP",
-    "sale_date": "2026-03-25"
+    "sale_date": "2027-04-07"
   },
-  "listing_status": "Bankruptcy",
-  "on_open_list": false,
+  "listing_status": "Scheduled - Foreclosure",
+  "on_open_list": true,
   "page_title": "Sales Listing Detail (Middlesex County, NJ)",
   "parcel": "LOT 7 BLOCK 209.03",
   "plaintiff": "AMWEST FUNDING CORP",
   "property_note": null,
-  "sale_date": "2026-03-25",
+  "sale_date": "2027-04-07",
   "sheriff_number": "F-25003437",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=73",
   "status_history": [
+    {
+      "date": "2027-04-07",
+      "status": "Scheduled - Foreclosure"
+    },
+    {
+      "date": "2026-03-25",
+      "status": "Bankruptcy Dismissed"
+    },
     {
       "date": "2026-03-25",
       "status": "Bankruptcy"

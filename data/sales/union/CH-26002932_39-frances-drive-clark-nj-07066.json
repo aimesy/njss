@@ -1,0 +1,52 @@
+{
+  "address": "39 FRANCES DRIVE CLARK NJ 07066",
+  "attorney": "LOGS LEGAL GROUP LLP",
+  "county": "Union County, NJ",
+  "county_id": 15,
+  "court_case_number": "F00312224",
+  "current_status": "Scheduled",
+  "defendant": "ANTONIO SIEIRA AND ESTHER M. SIEIRA-ALVAREZ, HUSBAND AND WIFE; JUAN J. ALVAREZ; STATE OF NEW JERSEY",
+  "description": "LOT 23 BLOCK 52",
+  "extracted": {
+    "block": "52",
+    "lot": "23"
+  },
+  "fields": {
+    "Address": "39 FRANCES DRIVE\nCLARK NJ 07066",
+    "Approx. Upset*": "$450,080.07",
+    "Attorney": "LOGS LEGAL GROUP LLP",
+    "Court Case #": "F00312224",
+    "Defendant": "ANTONIO SIEIRA AND ESTHER M. SIEIRA-ALVAREZ, HUSBAND AND WIFE; JUAN J. ALVAREZ; STATE OF NEW JERSEY",
+    "Description": "LOT 23 BLOCK 52",
+    "Parcel #": "LOT 23 BLOCK 52",
+    "Plaintiff": "SUN WEST MORTGAGE COMPANY, INC.",
+    "Property Note": "",
+    "Sales Date": "2/3/2027",
+    "Sheriff #": "CH-26002932"
+  },
+  "first_seen": "2026-12-30",
+  "listing": {
+    "address": "39 FRANCES DRIVE CLARK NJ 07066",
+    "defendant": "ANTONIO SIEIRA AND ESTHER M. SIEIRA-ALVAREZ, HUSBAND AND WIFE; JUAN J. ALVAREZ; STATE OF NEW JERSEY",
+    "listing_status": null,
+    "plaintiff": "SUN WEST MORTGAGE COMPANY, INC.",
+    "sale_date": "2027-02-03"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Union County, NJ)",
+  "parcel": "LOT 23 BLOCK 52",
+  "plaintiff": "SUN WEST MORTGAGE COMPANY, INC.",
+  "property_note": null,
+  "sale_date": "2027-02-03",
+  "sheriff_number": "CH-26002932",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=15",
+  "status_history": [
+    {
+      "date": "2027-02-03",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 450080.07,
+  "upset_amount_label": "Approx. Upset*"
+}

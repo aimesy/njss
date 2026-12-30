@@ -1,0 +1,52 @@
+{
+  "address": "140 WASHINGTON AVENUE ELIZABETH NJ 07202",
+  "attorney": "ROBERTSON, ANSCHUTZ, SCHNEID, CRANE & PARTNERS, PLLC",
+  "county": "Union County, NJ",
+  "county_id": 15,
+  "court_case_number": "F00848426",
+  "current_status": "Scheduled",
+  "defendant": "LUIS A. SOTO; MRS. SOTO, SPOUSE OF LUIS A. SOTO; UNITED STATES OF AMERICA, ACTING ON BEHALF OF THE SECRETARY OF HOUSING AND URBAN DEVELOPMENT; NEW JERSEY PROPERTY-LIABILITY INSURANCE GUARANTY ASSOCIATION",
+  "description": "LOT 11 F/K/A 6 BLOCK 448 F/K/A 1485",
+  "extracted": {
+    "block": "448",
+    "lot": "11"
+  },
+  "fields": {
+    "Address": "140 WASHINGTON AVENUE\nELIZABETH NJ 07202",
+    "Approx. Upset*": "$247,807.59",
+    "Attorney": "ROBERTSON, ANSCHUTZ, SCHNEID, CRANE & PARTNERS, PLLC",
+    "Court Case #": "F00848426",
+    "Defendant": "LUIS A. SOTO; MRS. SOTO, SPOUSE OF LUIS A. SOTO; UNITED STATES OF AMERICA, ACTING ON BEHALF OF THE SECRETARY OF HOUSING AND URBAN DEVELOPMENT; NEW JERSEY PROPERTY-LIABILITY INSURANCE GUARANTY ASSOCIATION",
+    "Description": "LOT 11 F/K/A 6 BLOCK 448 F/K/A 1485",
+    "Parcel #": "LOT 11 F/K/A 6 BLOCK 448 F/K/A 1485",
+    "Plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
+    "Property Note": "",
+    "Sales Date": "2/3/2027",
+    "Sheriff #": "CH-26002931"
+  },
+  "first_seen": "2026-12-30",
+  "listing": {
+    "address": "140 WASHINGTON AVENUE ELIZABETH NJ 07202",
+    "defendant": "LUIS A. SOTO; MRS. SOTO, SPOUSE OF LUIS A. SOTO; UNITED STATES OF AMERICA, ACTING ON BEHALF OF THE SECRETARY OF HOUSING AND URBAN DEVELOPMENT; NEW JERSEY PROPERTY-LIABILITY INSURANCE GUARANTY ASSOCIATION",
+    "listing_status": null,
+    "plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
+    "sale_date": "2027-02-03"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Union County, NJ)",
+  "parcel": "LOT 11 F/K/A 6 BLOCK 448 F/K/A 1485",
+  "plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
+  "property_note": null,
+  "sale_date": "2027-02-03",
+  "sheriff_number": "CH-26002931",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=15",
+  "status_history": [
+    {
+      "date": "2027-02-03",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 247807.59,
+  "upset_amount_label": "Approx. Upset*"
+}

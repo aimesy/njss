@@ -1,0 +1,56 @@
+{
+  "address": "107 KENSINGTON AVENUE UNIT 102 JERSEY CITY NJ 07304",
+  "attorney": "FSKS",
+  "attorney_phone": "(973)538-4700",
+  "county": "Hudson County, NJ",
+  "county_id": 10,
+  "court_case_number": "F-6607-26",
+  "current_status": "Scheduled",
+  "defendant": "ADIMA TANDRIAN, ET ALS.",
+  "description": "TAX LOT NO. 11 C0102 IN BLOCK NO. 17601\nDIMENSION OF LOT APPROXIMATELY: 100 X 137.5\nNEAREST CROSS STREET: JOHN F. KENNEDY BLVD\nTHE OCCUPANCY STATUS OF THE PROPERTY BEING FORECLOSED HEREIN IS PRESENTLY UNKNOWN.\nGOOD FAITH ESTIMATE OF UPSET PRICE: $268,638.00",
+  "extracted": {
+    "block": "NO",
+    "lot": "NO",
+    "upset_amount": 268638.0
+  },
+  "fields": {
+    "Address": "107 KENSINGTON AVENUE UNIT 102\nJERSEY CITY NJ 07304",
+    "Attorney": "FSKS",
+    "Attorney Phone": "(973)538-4700",
+    "Court Case #": "F-6607-26",
+    "Defendant": "ADIMA TANDRIAN, ET ALS.",
+    "Description": "TAX LOT NO. 11 C0102 IN BLOCK NO. 17601\nDIMENSION OF LOT APPROXIMATELY: 100 X 137.5\nNEAREST CROSS STREET: JOHN F. KENNEDY BLVD\nTHE OCCUPANCY STATUS OF THE PROPERTY BEING FORECLOSED HEREIN IS PRESENTLY UNKNOWN.\nGOOD FAITH ESTIMATE OF UPSET PRICE: $268,638.00",
+    "Good Faith Upset*": "$268,638.00",
+    "Judgment": "$251,424.68",
+    "Plaintiff": "SUN WEST MORTGAGE COMPANY, INC.,",
+    "Property Note": "",
+    "Sales Date": "2/18/2027",
+    "Sheriff #": "20065260"
+  },
+  "first_seen": "2026-12-30",
+  "judgment_amount": 251424.68,
+  "judgment_amount_label": "Judgment",
+  "listing": {
+    "address": "107 KENSINGTON AVENUE UNIT 102 JERSEY CITY NJ 07304",
+    "defendant": "ADIMA TANDRIAN, ET ALS.",
+    "listing_status": null,
+    "plaintiff": "SUN WEST MORTGAGE COMPANY, INC.,",
+    "sale_date": "2027-02-18"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Hudson County, NJ)",
+  "plaintiff": "SUN WEST MORTGAGE COMPANY, INC.,",
+  "property_note": null,
+  "sale_date": "2027-02-18",
+  "sheriff_number": "20065260",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=10",
+  "status_history": [
+    {
+      "date": "2027-02-18",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 268638.0,
+  "upset_amount_label": "Good Faith Upset*"
+}

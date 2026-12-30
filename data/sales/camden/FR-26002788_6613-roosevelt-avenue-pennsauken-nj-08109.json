@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "F00821524",
-  "current_status": "Scheduled",
+  "current_status": "Plaintiff Adjournment",
   "defendant": "ALLEN JONES AND THE STATE OF NEW JERSEY,",
   "extracted": {},
   "fields": {
@@ -18,7 +18,7 @@
     "Parcel #": "Lot 4 fka 8.A, Block 5836 fka 407",
     "Plaintiff": "M&T BANK,",
     "Property Note": "Tax Sate Certificate No. 26-00409 in the amount of $528.50.\n2026 4th Quarter Taxes in the amount of $1,474.48, open plus penalty.",
-    "Sales Date": "1/6/2027",
+    "Sales Date": "2/3/2027",
     "Sheriff #": "FR-26002788"
   },
   "first_seen": "2026-11-09",
@@ -27,7 +27,7 @@
     "defendant": "ALLEN JONES AND THE STATE OF NEW JERSEY,",
     "listing_status": null,
     "plaintiff": "M&T BANK,",
-    "sale_date": "2027-01-06"
+    "sale_date": "2027-02-03"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -35,13 +35,17 @@
   "parcel": "Lot 4 fka 8.A, Block 5836 fka 407",
   "plaintiff": "M&T BANK,",
   "property_note": "Tax Sate Certificate No. 26-00409 in the amount of $528.50.\n2026 4th Quarter Taxes in the amount of $1,474.48, open plus penalty.",
-  "sale_date": "2027-01-06",
+  "sale_date": "2027-02-03",
   "sheriff_number": "FR-26002788",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
     {
       "date": "2027-01-06",
       "status": "Scheduled"
+    },
+    {
+      "date": "2027-02-03",
+      "status": "Plaintiff Adjournment"
     }
   ],
   "upset_amount": 161519.96,

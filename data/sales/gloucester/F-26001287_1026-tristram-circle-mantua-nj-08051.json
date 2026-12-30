@@ -23,7 +23,7 @@
     "Parcel #": "LOT: 1C1026, BLOCK 61",
     "Plaintiff": "THE VILLAGES AT BERKLEY CONDOMINIUM ASSOCIATION, INC",
     "Property Note": "",
-    "Sales Date": "1/6/2027",
+    "Sales Date": "2/3/2027",
     "Sheriff #": "F-26001287"
   },
   "first_seen": "2026-10-12",
@@ -34,7 +34,7 @@
     "defendant": "LARAE CARTER",
     "listing_status": "Defendant Adjourned to",
     "plaintiff": "THE VILLAGES AT BERKLEY CONDOMINIUM ASSOCIATION, INC",
-    "sale_date": "2027-01-06"
+    "sale_date": "2027-02-03"
   },
   "listing_status": "Defendant Adjourned to",
   "on_open_list": true,
@@ -42,7 +42,7 @@
   "parcel": "LOT: 1C1026, BLOCK 61",
   "plaintiff": "THE VILLAGES AT BERKLEY CONDOMINIUM ASSOCIATION, INC",
   "property_note": null,
-  "sale_date": "2027-01-06",
+  "sale_date": "2027-02-03",
   "sheriff_number": "F-26001287",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=19",
   "status_history": [
@@ -52,6 +52,10 @@
     },
     {
       "date": "2027-01-06",
+      "status": "Defendant Adjourned to"
+    },
+    {
+      "date": "2027-02-03",
       "status": "Defendant Adjourned to"
     }
   ]
