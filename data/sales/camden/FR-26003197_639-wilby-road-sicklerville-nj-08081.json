@@ -1,0 +1,49 @@
+{
+  "address": "639 WILBY ROAD SICKLERVILLE NJ 08081",
+  "attorney": "HLADIK, ONORATO & FEDERMAN, LLP",
+  "attorney_phone": "856-352-4905 chews landing office",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F00561626",
+  "current_status": "Scheduled",
+  "defendant": "CLARENCE BAILEY, ADRIENNE BAILEY, UNITED STATES OF AMERICA",
+  "extracted": {},
+  "fields": {
+    "Address": "639 WILBY ROAD\nSICKLERVILLE NJ 08081",
+    "Approx. Upset*": "$98,248.85",
+    "Attorney": "HLADIK, ONORATO & FEDERMAN, LLP",
+    "Attorney Phone": "856-352-4905 chews landing office",
+    "Court Case #": "F00561626",
+    "Defendant": "CLARENCE BAILEY, ADRIENNE BAILEY, UNITED STATES OF AMERICA",
+    "Parcel #": "",
+    "Plaintiff": "TOWNE MORTGAGE COMPANY",
+    "Property Note": "",
+    "Sales Date": "2/3/2027",
+    "Sheriff #": "FR-26003197"
+  },
+  "first_seen": "2026-12-31",
+  "listing": {
+    "address": "639 WILBY ROAD SICKLERVILLE NJ 08081",
+    "defendant": "CLARENCE BAILEY, ADRIENNE BAILEY, UNITED STATES OF AMERICA",
+    "listing_status": null,
+    "plaintiff": "TOWNE MORTGAGE COMPANY",
+    "sale_date": "2027-02-03"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": null,
+  "plaintiff": "TOWNE MORTGAGE COMPANY",
+  "property_note": null,
+  "sale_date": "2027-02-03",
+  "sheriff_number": "FR-26003197",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2027-02-03",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 98248.85,
+  "upset_amount_label": "Approx. Upset*"
+}

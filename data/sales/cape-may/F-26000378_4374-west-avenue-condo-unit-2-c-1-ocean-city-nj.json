@@ -27,7 +27,7 @@
     "Plaintiff": "CUSTOMERS BANK, A PENNSYLVANIA STATE CHARTERED BANK",
     "Property Address": "4374 WEST Avenue\nCONDO UNIT 2-C-1\nOcean City NJ 08226",
     "Property Note": "",
-    "Sale Date": "1/20/2027",
+    "Sale Date": "3/17/2027",
     "Sheriff #": "F-26000378"
   },
   "first_seen": "2026-10-12",
@@ -38,7 +38,7 @@
     "defendant": "WILLIAM FITZGERALD, ET AL",
     "listing_status": null,
     "plaintiff": "CUSTOMERS BANK, A PENNSYLVANIA STATE CHARTERED BANK",
-    "sale_date": "2027-01-20"
+    "sale_date": "2027-03-17"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -46,10 +46,18 @@
   "parcel": "LOT 2, QUALIFIER: C43; BLOCK 4304",
   "plaintiff": "CUSTOMERS BANK, A PENNSYLVANIA STATE CHARTERED BANK",
   "property_note": null,
-  "sale_date": "2027-01-20",
+  "sale_date": "2027-03-17",
   "sheriff_number": "F-26000378",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=52",
   "status_history": [
+    {
+      "date": "2027-03-17",
+      "status": "Adjourned - Defendant"
+    },
+    {
+      "date": "2027-02-17",
+      "status": "Adjourned - Defendant"
+    },
     {
       "date": "2027-01-20",
       "status": "Scheduled"

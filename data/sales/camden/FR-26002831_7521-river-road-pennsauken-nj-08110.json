@@ -18,7 +18,7 @@
     "Parcel #": "Tax Lot:9 Tax Block:1311",
     "Plaintiff": "VILLAGE CAPITAL & INVESTMENT LLC",
     "Property Note": "",
-    "Sales Date": "2/3/2027",
+    "Sales Date": "3/3/2027",
     "Sheriff #": "FR-26002831"
   },
   "first_seen": "2026-11-12",
@@ -27,7 +27,7 @@
     "defendant": "MICHAEL HESTER, ET AL.",
     "listing_status": null,
     "plaintiff": "VILLAGE CAPITAL & INVESTMENT LLC",
-    "sale_date": "2027-02-03"
+    "sale_date": "2027-03-03"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -35,7 +35,7 @@
   "parcel": "Tax Lot:9 Tax Block:1311",
   "plaintiff": "VILLAGE CAPITAL & INVESTMENT LLC",
   "property_note": null,
-  "sale_date": "2027-02-03",
+  "sale_date": "2027-03-03",
   "sheriff_number": "FR-26002831",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
@@ -45,6 +45,10 @@
     },
     {
       "date": "2027-02-03",
+      "status": "Defendant Adjournment"
+    },
+    {
+      "date": "2027-03-03",
       "status": "Defendant Adjournment"
     }
   ],

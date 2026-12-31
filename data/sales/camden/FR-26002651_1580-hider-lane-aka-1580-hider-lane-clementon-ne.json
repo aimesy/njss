@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "F00306826",
-  "current_status": "Scheduled",
+  "current_status": "Defendant Adjournment",
   "defendant": "COURTLAND BEAKLEY A/K/A COURTLAND BEAKLEY, JR.; CONSTANCE BEAKLEY -CASBURN; MR./MRS. BEAKLEY-CASBURN, SPOUSE OR CIVIL UNION PARTNER OF CONSTANCE BEAKLEY-CASBURN; ANDY DIAMOND; TESLA, INC.,;",
   "extracted": {},
   "fields": {
@@ -18,7 +18,7 @@
     "Parcel #": "Lot: 1; Block: 20503",
     "Plaintiff": "NEW REZ LLC D/B/A SHELLPOINT MORTGAGE SERVICING,",
     "Property Note": "2026 1 st quarter taxes due 2/1/2026, $4,365.96 OPEN PLUS PENALTY 2026 2 nd quarter taxes due 5/1/2026, $4,365.96 OPEN PLUS PENALTY\n2026 3rd quarter taxes due 8/1/2026, $4,948.88 OPEN PLUS PENALTY\n2026 4th quarter taxes due 11/1/2026, $4,948.88 OPEN\n2027 1st quarter taxes due 2/1/2027, $4,657.42 OPEN\nSewer: Acct. 81439 0, 7/1/2026-9/30/2026, $46.00 OPEN PLUS PENALTY; $46.00 OPEN PLUS PENALTY; OWED IN ARREARS\nCCMUA: Acct. 150181014, 9/1/2026-11/30/2026, $93.00 OPEN AND DUE\n10/15/2026; $279.00 OPEN PLUS PENALTY; OWED IN ARREARS\nSUBJECT TO TAX SALE. SUBJECT TO ADDITIONAL FEES",
-    "Sales Date": "1/6/2027",
+    "Sales Date": "2/3/2027",
     "Sheriff #": "FR-26002651"
   },
   "first_seen": "2026-10-22",
@@ -27,7 +27,7 @@
     "defendant": "COURTLAND BEAKLEY A/K/A COURTLAND BEAKLEY, JR.; CONSTANCE BEAKLEY \n-CASBURN; MR./MRS. BEAKLEY-CASBURN, SPOUSE OR CIVIL UNION PARTNER OF CONSTANCE BEAKLEY-CASBURN; ANDY DIAMOND; TESLA, INC.,;",
     "listing_status": null,
     "plaintiff": "NEW REZ LLC D/B/A SHELLPOINT MORTGAGE SERVICING,",
-    "sale_date": "2027-01-06"
+    "sale_date": "2027-02-03"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -35,13 +35,17 @@
   "parcel": "Lot: 1; Block: 20503",
   "plaintiff": "NEW REZ LLC D/B/A SHELLPOINT MORTGAGE SERVICING,",
   "property_note": "2026 1 st quarter taxes due 2/1/2026, $4,365.96 OPEN PLUS PENALTY 2026 2 nd quarter taxes due 5/1/2026, $4,365.96 OPEN PLUS PENALTY\n2026 3rd quarter taxes due 8/1/2026, $4,948.88 OPEN PLUS PENALTY\n2026 4th quarter taxes due 11/1/2026, $4,948.88 OPEN\n2027 1st quarter taxes due 2/1/2027, $4,657.42 OPEN\nSewer: Acct. 81439 0, 7/1/2026-9/30/2026, $46.00 OPEN PLUS PENALTY; $46.00 OPEN PLUS PENALTY; OWED IN ARREARS\nCCMUA: Acct. 150181014, 9/1/2026-11/30/2026, $93.00 OPEN AND DUE\n10/15/2026; $279.00 OPEN PLUS PENALTY; OWED IN ARREARS\nSUBJECT TO TAX SALE. SUBJECT TO ADDITIONAL FEES",
-  "sale_date": "2027-01-06",
+  "sale_date": "2027-02-03",
   "sheriff_number": "FR-26002651",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
     {
       "date": "2027-01-06",
       "status": "Scheduled"
+    },
+    {
+      "date": "2027-02-03",
+      "status": "Defendant Adjournment"
     }
   ],
   "upset_amount": 145396.0,

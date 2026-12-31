@@ -5,7 +5,7 @@
   "county": "Essex County, NJ",
   "county_id": 2,
   "court_case_number": "F00755825",
-  "current_status": "Scheduled",
+  "current_status": "Adjourned Defendant",
   "defendant": "BOOMERS 810 BROADWAY, LLC; ET AL.",
   "description": "LOT: 24 BLOCK: 821\nAPPROXIMATE DIMENSIONS: 163.1 FEET X 100.1 FEET\nNEAREST CROSS STREET: N/A\nBEGINNING AT THE INTERSECTION OF THE NORTHEASTERLY LINE OF MONTCLAIR AVENUE WITH THE NORTHWESTERLY LINE OF BROADWAY (FORMERLY WASHINGTONAVENUE) AND RUNNING THENCE\n1. ALONG THE NORTHWESTERLY LINE OF BROADWAY (FORMERLY WASHINGTON AVENUE)\nNORTH 30 DEGREES 45 MINUTES 00 SECONDS EAST A DISTANCE OF 163.09 FEET TO A POINT; THENCE\n2. NORTH 58 DEGREES 26 MINUTES 00 SECONDS WEST, A DISTANCE OF 100.00 FEET TO A POINT; THENCE\n3. SOUTH 30 DEGREES 45 MINUTES 00 SECONDS WEST, A DISTANCE OF 159.66 FEET TO A POINT IN THE NORTHWESTERLY LINE OF MONTCLAIR AVENUE; THENCE\n4. ALONG THE NORTHWESTERLY LINE OF MONTCLAIR AVENUE, SOUTH 56 DEGREES 28 MINUTES 00 SECONDS EAST, A DISTANCE OF 100.12 FEET TO A POINT OR PLACE OF BEGINNING.\nThe above advertisement does not constitute a full legal description of the real estate. The full legal\ndescription may be found at the Office of the Sheriff during regular business hours",
   "extracted": {
@@ -23,7 +23,7 @@
     "Parcel #": "",
     "Plaintiff": "GREYSTONE SERVICING COMPANY, LLC",
     "Property Note": "",
-    "Sales Date": "1/5/2027",
+    "Sales Date": "3/2/2027",
     "Sheriff #": "F-26004994"
   },
   "first_seen": "2026-12-04",
@@ -32,7 +32,7 @@
     "defendant": "BOOMERS 810 BROADWAY, LLC; ET AL.",
     "listing_status": null,
     "plaintiff": "GREYSTONE SERVICING COMPANY, LLC",
-    "sale_date": "2027-01-05"
+    "sale_date": "2027-03-02"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -40,13 +40,21 @@
   "parcel": null,
   "plaintiff": "GREYSTONE SERVICING COMPANY, LLC",
   "property_note": null,
-  "sale_date": "2027-01-05",
+  "sale_date": "2027-03-02",
   "sheriff_number": "F-26004994",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=2",
   "status_history": [
     {
       "date": "2027-01-05",
       "status": "Scheduled"
+    },
+    {
+      "date": "2027-02-02",
+      "status": "Adjourned Defendant"
+    },
+    {
+      "date": "2027-03-02",
+      "status": "Adjourned Defendant"
     }
   ],
   "upset_amount": 8474603.4,

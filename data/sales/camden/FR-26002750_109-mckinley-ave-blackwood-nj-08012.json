@@ -5,7 +5,7 @@
   "county": "Camden County, NJ",
   "county_id": 1,
   "court_case_number": "F00111826",
-  "current_status": "Scheduled",
+  "current_status": "Defendant Adjournment",
   "defendant": "TARA M. BELMONTE, ET AL.",
   "extracted": {},
   "fields": {
@@ -18,7 +18,7 @@
     "Parcel #": "Lot 5, Block 8707 on the official Tax Map of the TOWNSHIP OF GLOUCESTER",
     "Plaintiff": "USAA FEDERAL SAVINGS BANK",
     "Property Note": "Subject to a first lien (by virtue of a Subordination of Lien Agreement) held by Mortgage Electronic\nRegistration Systems, In. (\"MERS\"), As Mortgagee, As Nominee for Primary Residential Mortgage, Inc.,\nIts Successors and Assigns, dated March 21, 2017, and recorded on June 13, 2017, in Book 10647, Page, 384. The mortgage originated in the amount of $143,000.00. Purchaser is responsible for obtaining the current payoff. The Subordination of Lien Agreement was recorded on June 13, 2017 in Book 10647, Page 380, Said mortgage has been assigned from Mortgage Electronic Registration Systems, In.\n(\"MERS\"), As Mortgagee, As Nominee for Primary Residential Mortgage, Inc., Its Successors and\nAssigns to MSR ASSET VEHICLE LLC dated October 15, 2024, and Recorded on October 24, 2024, in\nbook 12687 Page 254.",
-    "Sales Date": "1/6/2027",
+    "Sales Date": "2/3/2027",
     "Sheriff #": "FR-26002750"
   },
   "first_seen": "2026-11-02",
@@ -27,7 +27,7 @@
     "defendant": "TARA M. BELMONTE, ET AL.",
     "listing_status": null,
     "plaintiff": "USAA FEDERAL SAVINGS BANK",
-    "sale_date": "2027-01-06"
+    "sale_date": "2027-02-03"
   },
   "listing_status": null,
   "on_open_list": true,
@@ -35,13 +35,17 @@
   "parcel": "Lot 5, Block 8707 on the official Tax Map of the TOWNSHIP OF GLOUCESTER",
   "plaintiff": "USAA FEDERAL SAVINGS BANK",
   "property_note": "Subject to a first lien (by virtue of a Subordination of Lien Agreement) held by Mortgage Electronic\nRegistration Systems, In. (\"MERS\"), As Mortgagee, As Nominee for Primary Residential Mortgage, Inc.,\nIts Successors and Assigns, dated March 21, 2017, and recorded on June 13, 2017, in Book 10647, Page, 384. The mortgage originated in the amount of $143,000.00. Purchaser is responsible for obtaining the current payoff. The Subordination of Lien Agreement was recorded on June 13, 2017 in Book 10647, Page 380, Said mortgage has been assigned from Mortgage Electronic Registration Systems, In.\n(\"MERS\"), As Mortgagee, As Nominee for Primary Residential Mortgage, Inc., Its Successors and\nAssigns to MSR ASSET VEHICLE LLC dated October 15, 2024, and Recorded on October 24, 2024, in\nbook 12687 Page 254.",
-  "sale_date": "2027-01-06",
+  "sale_date": "2027-02-03",
   "sheriff_number": "FR-26002750",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
   "status_history": [
     {
       "date": "2027-01-06",
       "status": "Scheduled"
+    },
+    {
+      "date": "2027-02-03",
+      "status": "Defendant Adjournment"
     }
   ],
   "upset_amount": 42614.44,

@@ -1,0 +1,49 @@
+{
+  "address": "25 SULLIVAN AVENUE BELLMAWR NJ 08031",
+  "attorney": "PADGETT LAW GROUP",
+  "attorney_phone": "850-422-2520",
+  "county": "Camden County, NJ",
+  "county_id": 1,
+  "court_case_number": "F00313226",
+  "current_status": "Scheduled",
+  "defendant": "JOSHUA HAAS, ET AL",
+  "extracted": {},
+  "fields": {
+    "Address": "25 SULLIVAN AVENUE\nBELLMAWR NJ 08031",
+    "Approx. Upset*": "$157,790.31",
+    "Attorney": "PADGETT LAW GROUP",
+    "Attorney Phone": "850-422-2520",
+    "Court Case #": "F00313226",
+    "Defendant": "JOSHUA HAAS, ET AL",
+    "Parcel #": "",
+    "Plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR RCF 2B ACQUISITION TRUST,",
+    "Property Note": "",
+    "Sales Date": "2/17/2027",
+    "Sheriff #": "FR-26003195"
+  },
+  "first_seen": "2026-12-31",
+  "listing": {
+    "address": "25 SULLIVAN AVENUE BELLMAWR NJ 08031",
+    "defendant": "JOSHUA HAAS, ET AL",
+    "listing_status": null,
+    "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR RCF 2B ACQUISITION TRUST,",
+    "sale_date": "2027-02-17"
+  },
+  "listing_status": null,
+  "on_open_list": true,
+  "page_title": "Sales Listing Detail (Camden County, NJ)",
+  "parcel": null,
+  "plaintiff": "U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR RCF 2B ACQUISITION TRUST,",
+  "property_note": null,
+  "sale_date": "2027-02-17",
+  "sheriff_number": "FR-26003195",
+  "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=1",
+  "status_history": [
+    {
+      "date": "2027-02-17",
+      "status": "Scheduled"
+    }
+  ],
+  "upset_amount": 157790.31,
+  "upset_amount_label": "Approx. Upset*"
+}
