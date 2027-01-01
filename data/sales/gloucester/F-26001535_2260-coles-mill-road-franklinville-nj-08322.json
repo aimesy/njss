@@ -23,7 +23,7 @@
     "Parcel #": "LOT 14, BLOCK 1401",
     "Plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
     "Property Note": "",
-    "Sales Date": "3/17/2027",
+    "Sales Date": "4/14/2027",
     "Sheriff #": "F-26001535"
   },
   "first_seen": "2026-10-22",
@@ -34,7 +34,7 @@
     "defendant": "EBONY F. BOUCHE, et al",
     "listing_status": "Defendant Adjourned to",
     "plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
-    "sale_date": "2027-03-17"
+    "sale_date": "2027-04-14"
   },
   "listing_status": "Defendant Adjourned to",
   "on_open_list": true,
@@ -42,7 +42,7 @@
   "parcel": "LOT 14, BLOCK 1401",
   "plaintiff": "LAKEVIEW LOAN SERVICING, LLC",
   "property_note": null,
-  "sale_date": "2027-03-17",
+  "sale_date": "2027-04-14",
   "sheriff_number": "F-26001535",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=19",
   "status_history": [
@@ -52,6 +52,10 @@
     },
     {
       "date": "2027-03-17",
+      "status": "Defendant Adjourned to"
+    },
+    {
+      "date": "2027-04-14",
       "status": "Defendant Adjourned to"
     }
   ]

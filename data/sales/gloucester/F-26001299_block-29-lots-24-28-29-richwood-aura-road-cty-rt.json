@@ -22,7 +22,7 @@
     "Parcel #": "BLOCK: 29 LOTS: 24, 28, 29",
     "Plaintiff": "ROMPSEN MORTGAGE LIMITED PARTNERSHIP",
     "Property Note": "",
-    "Sales Date": "1/6/2027",
+    "Sales Date": "2/3/2027",
     "Sheriff #": "F-26001299"
   },
   "first_seen": "2026-10-12",
@@ -33,7 +33,7 @@
     "defendant": "AURA DEVELOPMENT GROUP LLC; et al",
     "listing_status": "Defendant Adjourned to",
     "plaintiff": "ROMPSEN MORTGAGE LIMITED PARTNERSHIP",
-    "sale_date": "2027-01-06"
+    "sale_date": "2027-02-03"
   },
   "listing_status": "Defendant Adjourned to",
   "on_open_list": true,
@@ -41,7 +41,7 @@
   "parcel": "BLOCK: 29 LOTS: 24, 28, 29",
   "plaintiff": "ROMPSEN MORTGAGE LIMITED PARTNERSHIP",
   "property_note": null,
-  "sale_date": "2027-01-06",
+  "sale_date": "2027-02-03",
   "sheriff_number": "F-26001299",
   "source_listing": "https://salesweb.civilview.com/Sales/SalesSearch?countyId=19",
   "status_history": [
@@ -51,6 +51,10 @@
     },
     {
       "date": "2027-01-06",
+      "status": "Defendant Adjourned to"
+    },
+    {
+      "date": "2027-02-03",
       "status": "Defendant Adjourned to"
     }
   ]
